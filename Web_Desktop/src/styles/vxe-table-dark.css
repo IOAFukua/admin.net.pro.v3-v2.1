@@ -1,0 +1,37 @@
+/* VXE Table 深色主题 - CSS 变量覆盖 */
+
+:root {
+  /* 基础颜色 */
+  --vxe-ui-font-color: rgba(255, 255, 255, 0.92);
+  --vxe-ui-font-primary-color: #0a84ff;
+
+  /* 布局背景 */
+  --vxe-ui-layout-background-color: transparent;
+
+  /* 表格背景 */
+  --vxe-ui-table-header-background-color: rgba(255, 255, 255, 0.08);
+  --vxe-ui-table-body-background-color: transparent;
+
+  /* 表格边框 */
+  --vxe-ui-table-border-color: rgba(255, 255, 255, 0.12);
+  --vxe-ui-table-border-width: 1px;
+
+  /* 行样式 */
+  --vxe-ui-table-row-striped-background-color: rgba(255, 255, 255, 0.04);
+  --vxe-ui-table-row-hover-background-color: rgba(255, 255, 255, 0.12);
+  --vxe-ui-table-row-current-background-color: rgba(10, 132, 255, 0.15);
+  --vxe-ui-table-row-checked-background-color: rgba(10, 132, 255, 0.15);
+
+  /* 输入框 */
+  --vxe-ui-input-background-color: rgba(255, 255, 255, 0.06);
+  --vxe-ui-input-border-color: rgba(255, 255, 255, 0.12);
+  --vxe-ui-input-color: rgba(255, 255, 255, 0.92);
+
+  /* 按钮 */
+  --vxe-ui-button-default-background-color: rgba(255, 255, 255, 0.08);
+  --vxe-ui-button-default-border-color: rgba(255, 255, 255, 0.12);
+  --vxe-ui-button-default-font-color: rgba(255, 255, 255, 0.92);
+
+  /* 加载 */
+  --vxe-ui-loading-background-color: rgba(29, 29, 31, 0.8);
+}

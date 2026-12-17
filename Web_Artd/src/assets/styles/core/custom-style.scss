@@ -1,0 +1,348 @@
+/* Dialog 对话框
+------------------------------- */
+.el-overlay {
+  overflow: hidden;
+
+  .el-overlay-dialog {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: unset !important;
+    width: 100%;
+    height: 100%;
+
+    .el-dialog {
+      padding: 0 !important;
+      margin: 0 auto !important;
+      position: absolute;
+
+      .el-dialog__body {
+        padding: 18px 18px 0 18px !important;
+      }
+    }
+  }
+}
+.el-dialog__header > div {
+  display: flex;
+  align-items: center;
+}
+
+.el-dialog.is-fullscreen {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .el-dialog__body {
+    flex: 1;
+  }
+  .el-dialog__footer {
+    padding: 15px;
+    border-top: 1px solid var(--el-border-color);
+  }
+}
+
+.el-dialog__header {
+  margin-right: 0;
+  background: var(--el-color-primary);
+  border-radius: var(--el-dialog-border-radius) var(--el-dialog-border-radius) 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.el-dialog__footer {
+  padding: 15px;
+  // border-top: 1px solid var(--el-color-primary-light-7);
+}
+.el-dialog__headerbtn {
+  height: 40px !important;
+  width: 40px !important;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.el-dialog__headerbtn:hover .el-dialog__close {
+  color: var(--el-color-danger) !important;
+}
+.el-dialog__header .el-dialog__headerbtn .el-dialog__close {
+  color: #fff !important;
+}
+
+.el-descriptions__title {
+  display: flex;
+  align-items: center;
+}
+/* 页面宽度小于800px
+------------------------------- */
+@media screen and (max-width: 800px) {
+  .el-dialog {
+    width: 90% !important;
+  }
+  .el-dialog.is-fullscreen {
+    width: 100% !important;
+  }
+}
+/* Dialog 对话框
+------------------------------- */
+.el-overlay {
+  overflow: hidden;
+
+  .el-overlay-dialog {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: unset !important;
+    width: 100%;
+    height: 100%;
+
+    .el-dialog {
+      padding: 0 !important;
+      margin: 0 auto !important;
+      position: absolute;
+
+      .el-dialog__body {
+        padding: 18px 18px 0 18px !important;
+      }
+    }
+  }
+}
+
+.el-dialog.is-fullscreen {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .el-dialog__body {
+    max-height: 100% !important;
+    flex: 1;
+  }
+  .el-dialog__footer {
+    padding: 15px;
+    border-top: 1px solid var(--el-border-color);
+  }
+}
+.el-dialog__body {
+  max-height: calc(100vh - 300px) !important;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.el-dialog__header {
+  margin-right: 0;
+  background: var(--el-color-primary);
+  border-radius: var(--el-dialog-border-radius) var(--el-dialog-border-radius) 0 0;
+}
+.el-dialog__header.show-close {
+  padding: 8px !important;
+}
+/* Form 表单
+------------------------------- */
+.el-form {
+  // 用于修改弹窗时表单内容间隔太大问题，如系统设置的新增菜单弹窗里的表单内容
+  .el-form-item:last-of-type {
+    margin-bottom: 0 !important;
+  }
+
+  // 修复行内表单最后一个 el-form-item 位置下移问题
+  &.el-form--inline {
+    .el-form-item--large.el-form-item:last-of-type {
+      margin-bottom: 22px !important;
+    }
+
+    .el-form-item--default.el-form-item:last-of-type,
+    .el-form-item--small.el-form-item:last-of-type {
+      margin-bottom: 18px !important;
+    }
+  }
+
+  // https://gitee.com/lyt-top/vue-next-admin/issues/I5K1PM
+  .el-form-item .el-form-item__label .el-icon {
+    margin-right: 0px;
+  }
+
+  .el-form-item__label {
+    align-items: center !important;
+  }
+}
+/* Drawer 抽屉
+------------------------------- */
+.el-drawer__header > :first-child {
+  display: flex;
+  align-items: center;
+}
+.el-drawer {
+  // --el-drawer-padding-primary: unset !important;
+  .el-drawer__header {
+    padding: 8px !important;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0 !important;
+    border-bottom: 1px solid var(--el-border-color);
+    color: var(--el-color-white);
+    background-color: var(--el-color-primary);
+  }
+
+  .el-drawer__body {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    padding: 0 !important;
+  }
+  .el-drawer__footer {
+    padding: 5px;
+  }
+}
+.el-drawer__close-btn:hover .el-drawer__close {
+  color: var(--el-color-danger) !important;
+}
+/* el-form 表单
+------------------------------- */
+.el-form-item__label {
+  color: var(--el-text-color-primary) !important;
+}
+/* 外边距、内边距全局样式
+------------------------------- */
+@for $i from 1 through 35 {
+  .mg#{$i} {
+    margin: #{$i}px !important;
+  }
+  .mt#{$i} {
+    margin-top: #{$i}px !important;
+  }
+  .mr#{$i} {
+    margin-right: #{$i}px !important;
+  }
+  .mb#{$i} {
+    margin-bottom: #{$i}px !important;
+  }
+  .ml#{$i} {
+    margin-left: #{$i}px !important;
+  }
+  .mx#{$i} {
+    margin: 0 #{$i}px !important;
+  }
+  .my#{$i} {
+    margin: #{$i}px 0 !important;
+  }
+  .pd#{$i} {
+    padding: #{$i}px !important;
+  }
+  .pt#{$i} {
+    padding-top: #{$i}px !important;
+  }
+  .pr#{$i} {
+    padding-right: #{$i}px !important;
+  }
+  .pb#{$i} {
+    padding-bottom: #{$i}px !important;
+  }
+  .pl#{$i} {
+    padding-left: #{$i}px !important;
+  }
+}
+
+/* 宽高百分比定义
+------------------------------- */
+@for $i from 0 through 100 {
+  .w#{$i} {
+    width: $i * 1% !important;
+  }
+  .h#{$i} {
+    height: $i * 1% !important;
+  }
+}
+/* vxe-table 表格
+------------------------------- */
+
+.vxe-toolbar {
+  padding: 0 0 5px 0 !important;
+  --vxe-ui-toolbar-height-mini: 30px !important;
+}
+.el-dialog__header .vxe-table--scroll-x-virtual {
+  height: 8px !important;
+}
+.vxe-table--scroll-x-handle::-webkit-scrollbar {
+  height: 8px !important; /* 横向滚动条高度 */
+}
+.vxe-pager.size--mini {
+  display: flex;
+  align-items: center;
+}
+.vxe-pager.size--mini .vxe-pager--wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.vxe-cell {
+  .el-button {
+    padding: 0 !important;
+  }
+}
+.vxe-pager {
+  .vxe-pager--prev-btn,
+  .vxe-pager--num-btn,
+  .vxe-pager--next-btn {
+    border: 0 !important;
+  }
+  .vxe-pager--num-btn {
+    &:not(.is--disabled) {
+      &.is--active {
+        background-color: var(--el-color-primary) !important;
+        color: var(--el-color-white) !important;
+      }
+      &:focus {
+        box-shadow: none !important;
+      }
+    }
+  }
+  &.size--mini {
+    margin-top: 0px;
+    height: 33px !important;
+    align-items: flex-end;
+  }
+}
+.vxe-button.type--button.theme--primary:not(.is--disabled):hover {
+  background-color: var(--el-color-primary) !important;
+  color: var(--el-color-white) !important;
+}
+// 表格内容颜色
+.vxe-table--render-default {
+  //color: var(--vxe-ui-font-color);
+  color: unset !important;
+}
+
+.vxe-table--header-wrapper {
+  color: unset !important;
+}
+
+// 表格分页颜色
+.vxe-pager {
+  color: unset !important;
+}
+.vxe-modal--header-title > :first-child {
+  display: flex;
+  align-items: center;
+}
+/* wangeditor 富文本编辑器
+------------------------------- */
+.editor-container {
+  z-index: 10; // 用于 wangeditor 点击全屏时
+  .w-e-toolbar {
+    border: 1px solid var(--el-border-color-light, #ebeef5) !important;
+    border-bottom: 1px solid var(--el-border-color-light, #ebeef5) !important;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    z-index: 2 !important;
+  }
+  .w-e-text-container {
+    border: 1px solid var(--el-border-color-light, #ebeef5) !important;
+    border-top: none !important;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    z-index: 1 !important;
+  }
+}
+.el-date-editor {
+  --el-date-editor-width: 100% !important;
+}

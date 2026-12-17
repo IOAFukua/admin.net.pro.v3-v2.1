@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="archivesGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A78BFA"/>
+      <stop offset="50%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 12h20l6-8h22v48H8V12z" fill="url(#archivesGrad)"/>
+  <path d="M8 12h20l6-8H16L8 12z" fill="#C4B5FD"/>
+  <rect x="14" y="22" width="36" height="4" rx="1" fill="#E9D5FF"/>
+  <rect x="14" y="30" width="36" height="4" rx="1" fill="#E9D5FF"/>
+  <rect x="14" y="38" width="36" height="4" rx="1" fill="#E9D5FF"/>
+  <rect x="14" y="46" width="24" height="4" rx="1" fill="#E9D5FF"/>
+</svg>

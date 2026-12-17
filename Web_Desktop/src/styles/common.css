@@ -1,0 +1,126 @@
+/* 公共 CSS 变量定义 */
+
+:root {
+  /* Background Colors */
+  --os-bg-primary: #1d1d1f;
+  --os-bg-secondary: #2d2d2f;
+  --os-bg-tertiary: #3d3d3f;
+  --os-bg-elevated: rgba(45, 45, 47, 0.85);
+
+  /* Glass Effect */
+  --os-glass-bg: rgba(255, 255, 255, 0.08);
+  --os-glass-bg-hover: rgba(255, 255, 255, 0.12);
+  --os-glass-border: rgba(255, 255, 255, 0.12);
+  --os-glass-border-light: rgba(255, 255, 255, 0.06);
+  --os-glass-blur: 24px;
+
+  /* Accent Colors - macOS 26 Style */
+  --os-accent-blue: #0a84ff;
+  --os-accent-blue-rgb: 10, 132, 255;
+  --os-accent-blue-light: #64b5f6;
+  --os-accent-purple: #bf5af2;
+  --os-accent-purple-rgb: 191, 90, 242;
+  --os-accent-green: #30d158;
+  --os-accent-green-rgb: 48, 209, 88;
+  --os-accent-orange: #ff9f0a;
+  --os-accent-orange-rgb: 255, 159, 10;
+  --os-accent-red: #ff453a;
+  --os-accent-red-rgb: 255, 69, 58;
+  --os-accent-yellow: #ffd60a;
+  --os-accent-yellow-rgb: 255, 214, 10;
+  --os-accent-pink: #ff375f;
+  --os-accent-pink-rgb: 255, 55, 95;
+  --os-accent-teal: #64d2ff;
+  --os-accent-teal-rgb: 100, 210, 255;
+
+  /* Text Colors */
+  --os-text-primary: rgba(255, 255, 255, 0.92);
+  --os-text-secondary: rgba(255, 255, 255, 0.64);
+  --os-text-tertiary: rgba(255, 255, 255, 0.44);
+
+  /* Shadows - Glass Effect */
+  --os-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --os-shadow-md: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --os-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --os-shadow-glow-blue: 0 0 20px rgba(10, 132, 255, 0.4);
+  --os-shadow-glow-purple: 0 0 20px rgba(191, 90, 242, 0.4);
+
+  /* Border Radius */
+  --os-radius-sm: 6px;
+  --os-radius-md: 10px;
+  --os-radius-lg: 14px;
+  --os-radius-xl: 20px;
+  --os-radius-full: 9999px;
+
+  /* Spacing */
+  --os-space-xs: 4px;
+  --os-space-sm: 8px;
+  --os-space-md: 12px;
+  --os-space-lg: 16px;
+  --os-space-xl: 24px;
+  --os-space-2xl: 32px;
+
+  /* Typography */
+  --os-font-sans:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  --os-font-mono: 'SF Mono', Monaco, Consolas, monospace;
+
+  /* Layout */
+  --os-menubar-height: 28px;
+  --os-dock-height: 64px;
+  --os-sidebar-width: 240px;
+  --os-titlebar-height: 38px;
+
+  /* Transitions */
+  --os-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --os-transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --os-transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Font Sizes */
+  --os-font-size-xs: 10px;
+  --os-font-size-xs-plus: 11px;
+  --os-font-size-sm: 12px;
+  --os-font-size-md: 13px;
+  --os-font-size-lg: 14px;
+  --os-font-size-xl: 16px;
+
+  /* Border Colors */
+  --os-border: rgba(255, 255, 255, 0.12);
+  --os-border-radius-md: 8px;
+
+  /* Accent Hover Colors */
+  --os-accent-blue-hover: #3091ff;
+  --os-accent-red-hover: #ff6b61;
+}
+
+/* VXE Table CSS 变量覆盖 */
+:root {
+  --vxe-font-family: var(--os-font-sans);
+  --vxe-font-size: 13px;
+  --vxe-border-color: var(--os-glass-border);
+  --vxe-border-radius: var(--os-radius-md);
+
+  /* 背景色 */
+  --vxe-table-header-background-color: var(--os-glass-bg);
+  --vxe-table-body-background-color: transparent;
+  --vxe-table-row-striped-background-color: rgba(255, 255, 255, 0.04);
+  --vxe-table-row-hover-background-color: var(--os-glass-bg-hover);
+  --vxe-table-row-checked-background-color: rgba(10, 132, 255, 0.15);
+
+  /* 文字颜色 */
+  --vxe-font-color: var(--os-text-primary);
+  --vxe-primary-color: var(--os-accent-blue);
+  --vxe-success-color: var(--os-accent-green);
+  --vxe-warning-color: var(--os-accent-orange);
+  --vxe-danger-color: var(--os-accent-red);
+
+  /* 输入框 */
+  --vxe-input-background-color: var(--os-glass-bg);
+  --vxe-input-border-color: var(--os-glass-border);
+  --vxe-input-color: var(--os-text-primary);
+
+  /* 按钮 */
+  --vxe-button-default-background-color: var(--os-glass-bg);
+  --vxe-button-default-border-color: var(--os-glass-border);
+  --vxe-button-default-color: var(--os-text-primary);
+}

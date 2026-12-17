@@ -1,0 +1,23 @@
+{
+  "$schema": "https://gitee.com/dotnetchina/Furion/raw/v4/schemas/v4/furion-schema.json",
+
+  "[openapi:Document]": {
+    "Group": "Document",
+    "Title": "Document",
+    "Description": "通用文档管理，支持多格式文档在线预览、分享与精细化权限管控。",
+    "Version": "1.0.1",
+    "Order": 100
+  },
+  "Document": {
+    "preUrl": "", // 文档预览地址前缀；为空时由前端使用 VITE_API_URL 拼接，后端接口回退为当前请求 Host
+    "Naming": {
+      "NumberPrefix": "DOC",
+      "NumberRule": "{yyyy}{MM}{dd}-{No}"
+    },
+    "Storage": {
+      "BasePath": "upload",
+      "UseCategoryPath": true,
+      "UseDatePath": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <NoWarn>1701;1702;1591;8632</NoWarn>
+    <DocumentationFile></DocumentationFile>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PreserveCompilationContext>true</PreserveCompilationContext>
+    <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <Copyright>Admin.NET</Copyright>
+    <Description>Admin.NET 通用权限开发平台</Description>
+  </PropertyGroup>
+	
+  <ItemGroup>
+    <None Update="Configuration\**">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WorkflowCore" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.DSL" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.Persistence.MySQL" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.Persistence.Oracle" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.Persistence.PostgreSQL" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.Persistence.Sqlite" Version="3.18.0" />
+    <PackageReference Include="WorkflowCore.Persistence.SqlServer" Version="3.18.0" />
+  </ItemGroup>
+	
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+	<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Admin.NET.Core\Admin.NET.Core.csproj" />
+  </ItemGroup>
+
+</Project>

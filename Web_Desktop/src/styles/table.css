@@ -1,0 +1,317 @@
+/* 表格样式 - macOS 风格 */
+
+/* 表格容器 */
+.data-table {
+  flex: 1;
+  overflow: auto;
+  margin-bottom: var(--os-space-md);
+  background: var(--os-glass-bg);
+  border-radius: 8px;
+  border: 1px solid var(--os-glass-border);
+  position: relative;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.table-wrapper {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid var(--os-glass-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table-wrapper table {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+/* 标准表格 */
+.os-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--os-font-size-xs-plus);
+  font-family: var(--os-font-sans);
+}
+
+.os-table th {
+  background: rgba(255, 255, 255, 0.05);
+  padding: var(--os-space-sm) var(--os-space-md);
+  text-align: left;
+  font-weight: 500;
+  color: var(--os-text-primary);
+  border-bottom: 1px solid var(--os-glass-border);
+  font-family: var(--os-font-sans);
+  font-size: var(--os-font-size-xs-plus);
+}
+
+.os-table td {
+  padding: var(--os-space-sm) var(--os-space-md);
+  color: var(--os-text-secondary);
+  border-bottom: 1px solid var(--os-glass-border-light);
+  font-family: var(--os-font-sans);
+  font-size: var(--os-font-size-xs-plus);
+}
+
+.os-table tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.2s ease;
+}
+
+/* 固定表头表格 */
+.os-table.fixed-header {
+  width: 100%;
+  border-collapse: collapse;
+  height: 100%;
+}
+
+.os-table.fixed-header thead {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--os-glass-bg);
+  border-bottom: 1px solid var(--os-glass-border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.os-table.fixed-header th {
+  padding: var(--os-space-sm) var(--os-space-md);
+  text-align: left;
+  font-weight: 500;
+  color: var(--os-text-primary);
+  border-bottom: 1px solid var(--os-glass-border);
+  white-space: nowrap;
+  height: 40px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+}
+
+.os-table.fixed-header tbody {
+  display: block;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.os-table.fixed-header tbody::-webkit-scrollbar {
+  width: 6px;
+}
+
+.os-table.fixed-header tbody::-webkit-scrollbar-track {
+  background: var(--os-glass-bg);
+  border-radius: 3px;
+}
+
+.os-table.fixed-header tbody::-webkit-scrollbar-thumb {
+  background: var(--os-glass-border);
+  border-radius: 3px;
+}
+
+.os-table.fixed-header tbody::-webkit-scrollbar-thumb:hover {
+  background: var(--os-text-tertiary);
+}
+
+.os-table.fixed-header tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.os-table.fixed-header td {
+  padding: var(--os-space-sm) var(--os-space-md);
+  border-bottom: 1px solid var(--os-glass-border-light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: var(--os-font-sans);
+  font-size: var(--os-font-size-xs-plus);
+}
+
+/* 调整列宽 */
+.os-table.fixed-header th:first-child,
+.os-table.fixed-header td:first-child {
+  width: 150px;
+}
+
+.os-table.fixed-header th:nth-child(2),
+.os-table.fixed-header td:nth-child(2) {
+  width: 150px;
+}
+
+.os-table.fixed-header th:nth-last-child(2),
+.os-table.fixed-header td:nth-last-child(2) {
+  width: 60px;
+}
+
+.os-table.fixed-header th:last-child,
+.os-table.fixed-header td:last-child {
+  width: 110px;
+}
+
+/* 表格操作按钮 */
+.table-actions {
+  display: flex;
+  gap: var(--os-space-sm);
+}
+
+/* 操作按钮 */
+.action-buttons .icon-button {
+  background: none;
+  border: none;
+  font-size: var(--os-font-size-sm);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.action-buttons .icon-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.action-buttons .icon-button.danger:hover {
+  background: var(--os-error-bg);
+  color: var(--os-error-text);
+}
+
+/* 状态标签 */
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: var(--os-font-size-xs);
+  font-weight: 500;
+  font-family: var(--os-font-sans);
+}
+
+.status-badge.normal {
+  background: var(--os-success-bg);
+  color: var(--os-success-text);
+}
+
+.status-badge.warning {
+  background: var(--os-warning-bg);
+  color: var(--os-warning-text);
+}
+
+.status-badge.error {
+  background: var(--os-error-bg);
+  color: var(--os-error-text);
+}
+
+.status-badge.active {
+  background: rgba(52, 199, 89, 0.2);
+  color: #34c759;
+}
+
+.status-badge.inactive {
+  background: rgba(255, 69, 58, 0.2);
+  color: #ff453a;
+}
+
+/* 分页 */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--os-space-md);
+  background: var(--os-glass-bg);
+  border-radius: 8px;
+  border: 1px solid var(--os-glass-border);
+  font-size: var(--os-font-size-sm);
+  color: var(--os-text-secondary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.page-buttons {
+  display: flex;
+  align-items: center;
+  gap: var(--os-space-sm);
+}
+
+.page-button {
+  padding: 4px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--os-text-primary);
+  border: 1px solid var(--os-glass-border);
+  border-radius: 6px;
+  font-size: var(--os-font-size-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.page-button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.page-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.page-info {
+  padding: 0 var(--os-space-sm);
+  color: var(--os-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 子单部分样式 */
+.sub-order-section {
+  margin-top: var(--os-space-lg);
+  border-top: 1px solid var(--os-glass-border-light);
+  padding-top: var(--os-space-md);
+}
+
+.sub-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--os-space-md);
+}
+
+.sub-order-header h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--os-text-primary);
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.primary-button.small {
+  padding: var(--os-space-xs) var(--os-space-md);
+  font-size: 11px;
+}
+
+.sub-order-table {
+  margin-top: var(--os-space-sm);
+}
+
+.sub-order-table .os-table {
+  width: 100%;
+}
+
+.sub-order-table .os-table th,
+.sub-order-table .os-table td {
+  padding: var(--os-space-sm) var(--os-space-md);
+  font-size: 11px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

@@ -1,0 +1,425 @@
+/* 设置样式 */
+
+.settings-app {
+  display: flex;
+  height: 100%;
+}
+
+/* Sidebar - macOS风格窄侧边栏 */
+.settings-sidebar {
+  width: 130px;
+  border-right: 1px solid var(--os-glass-border-light);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 6px;
+}
+
+/* 搜索框 */
+.settings-search {
+  padding: 4px 6px;
+  margin-bottom: 8px;
+}
+.settings-search .search-input {
+  width: 100%;
+  padding: 6px 10px;
+  background: var(--os-glass-bg-hover);
+  border: 1px solid var(--os-glass-border);
+  border-radius: 8px;
+  color: var(--os-text-primary);
+  font-size: 12px;
+  outline: none;
+}
+.settings-search .search-input::placeholder {
+  color: var(--os-text-tertiary);
+}
+
+/* 导航项 - macOS风格紧凑图标+文字 */
+.settings-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--os-text-secondary);
+  transition: all var(--os-transition-fast);
+}
+.nav-item:hover {
+  background: var(--os-glass-bg);
+  color: var(--os-text-primary);
+}
+.nav-item.is-active {
+  background: var(--os-accent-blue);
+  color: white;
+}
+.nav-icon {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+}
+
+/* 内容区域 */
+.settings-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.settings-body {
+  flex: 1;
+  padding: var(--os-space-lg);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* 设置组样式 */
+.setting-group {
+  padding: var(--os-space-md);
+  background: var(--os-glass-bg);
+  border-radius: var(--os-radius-md);
+  margin-bottom: var(--os-space-lg);
+}
+
+.setting-group h3 {
+  font-size: var(--os-font-size-lg);
+  font-weight: 600;
+  color: var(--os-text-primary);
+  margin-bottom: var(--os-space-md);
+}
+
+/* 设置项样式 */
+.setting-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--os-space-md);
+  background: var(--os-glass-bg);
+  border-radius: var(--os-radius-md);
+  margin-bottom: var(--os-space-md);
+}
+
+.setting-item:last-child {
+  margin-bottom: 0;
+}
+
+.setting-info h3 {
+  font-size: var(--os-font-size-lg);
+  font-weight: 600;
+  color: var(--os-text-primary);
+  margin-bottom: var(--os-space-md);
+}
+
+.setting-info h4 {
+  font-size: var(--os-font-size-sm);
+  font-weight: 500;
+  color: var(--os-text-primary);
+  margin-bottom: 2px;
+}
+
+.setting-info p {
+  font-size: var(--os-font-size-xs);
+  color: var(--os-text-tertiary);
+}
+
+/* 开关按钮样式 */
+.toggle-switch {
+  width: 44px;
+  height: 24px;
+  background: var(--os-glass-border);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.toggle-switch.is-on {
+  background: var(--os-accent-green);
+}
+
+.toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.toggle-switch.is-on .toggle-knob {
+  transform: translateX(20px);
+}
+
+/* 设置选择框 */
+.setting-select {
+  padding: 6px 10px;
+  background: var(--os-glass-bg);
+  border: 1px solid var(--os-glass-border);
+  border-radius: var(--os-radius-sm);
+  color: var(--os-text-primary);
+  font-size: var(--os-font-size-xs-plus);
+  min-width: 120px;
+}
+
+/* 设置滑块样式 */
+.setting-slider {
+  width: 120px;
+  height: 4px;
+  -webkit-appearance: none;
+  background: var(--os-glass-border);
+  border-radius: 2px;
+}
+
+.setting-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  background: var(--os-accent-blue);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* 主题选择器 */
+.theme-selector {
+  display: flex;
+  gap: var(--os-space-sm);
+  flex-wrap: wrap;
+}
+
+.theme-selector .theme-option {
+  padding: 6px 12px;
+  background: var(--os-glass-bg);
+  border: 1px solid var(--os-glass-border);
+  border-radius: var(--os-radius-md);
+  color: var(--os-text-primary);
+  cursor: pointer;
+  font-size: var(--os-font-size-xs-plus);
+  transition: all var(--os-transition-fast);
+  white-space: nowrap;
+}
+
+.theme-selector .theme-option:hover {
+  background: var(--os-glass-bg-hover);
+}
+
+.theme-selector .theme-option.active {
+  background: var(--os-accent-blue);
+  color: white;
+  border-color: var(--os-accent-blue);
+}
+
+/* 颜色选择器 */
+.color-picker {
+  display: flex;
+  gap: var(--os-space-sm);
+}
+
+.color-picker input[type='color'] {
+  width: 40px;
+  height: 32px;
+  border: 1px solid var(--os-glass-border);
+  border-radius: var(--os-radius-sm);
+  cursor: pointer;
+  background: transparent;
+}
+
+/* 背景选择器 */
+.background-selector {
+  display: flex;
+  gap: var(--os-space-sm);
+  flex-wrap: wrap;
+}
+
+.background-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--os-space-xs);
+  padding: var(--os-space-sm);
+  border-radius: var(--os-radius-md);
+  cursor: pointer;
+  transition: all var(--os-transition-fast);
+  min-width: 80px;
+}
+
+.background-option:hover {
+  background: var(--os-glass-bg-hover);
+}
+
+.background-option.active {
+  box-shadow: 0 0 0 2px var(--os-accent-blue);
+}
+
+.background-preview {
+  width: 60px;
+  height: 40px;
+  border-radius: var(--os-radius-sm);
+  border: 1px solid var(--os-glass-border);
+}
+
+.background-preview.default {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.background-preview.blue {
+  background: linear-gradient(135deg, #667eea 0%, #64b6ff 100%);
+}
+
+.background-preview.green {
+  background: linear-gradient(135deg, #667eea 0%, #00bfa5 100%);
+}
+
+.background-preview.purple {
+  background: linear-gradient(135deg, #667eea 0%, #9c27b0 100%);
+}
+
+.background-preview.dark {
+  background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+}
+
+.background-option span {
+  font-size: var(--os-font-size-xs-plus);
+  color: var(--os-text-secondary);
+}
+
+/* 程序坞设置样式 */
+.dock-apps-section {
+  margin-top: var(--os-space-lg);
+  padding-top: var(--os-space-lg);
+  border-top: 1px solid var(--os-glass-border-light);
+}
+
+.dock-apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: var(--os-space-md);
+  margin-top: var(--os-space-md);
+}
+
+.dock-app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--os-space-xs);
+  padding: var(--os-space-sm);
+  border-radius: var(--os-radius-md);
+  cursor: pointer;
+  transition: background var(--os-transition-fast);
+}
+
+.dock-app-item:hover {
+  background: var(--os-glass-bg-hover);
+}
+
+.dock-app-item input[type='checkbox'] {
+  display: none;
+}
+
+.dock-app-item:has(input:checked) {
+  background: rgba(10, 132, 255, 0.15);
+}
+
+.dock-app-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dock-app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dock-app-name {
+  font-size: var(--os-font-size-xs-plus);
+  color: var(--os-text-secondary);
+  text-align: center;
+  max-width: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dock-app-item:has(input:checked) .dock-app-name {
+  color: var(--os-accent-blue);
+}
+
+/* 桌面图标管理 */
+.desktop-apps-section {
+  margin-top: var(--os-space-lg);
+  padding-top: var(--os-space-lg);
+  border-top: 1px solid var(--os-glass-border-light);
+}
+
+.desktop-apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: var(--os-space-md);
+  margin-top: var(--os-space-md);
+}
+
+.desktop-app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--os-space-xs);
+  padding: var(--os-space-sm);
+  border-radius: var(--os-radius-md);
+  cursor: pointer;
+  transition: background var(--os-transition-fast);
+}
+
+.desktop-app-item:hover {
+  background: var(--os-glass-bg-hover);
+}
+
+.desktop-app-item input[type='checkbox'] {
+  display: none;
+}
+
+.desktop-app-item:has(input:checked) {
+  background: rgba(10, 132, 255, 0.15);
+}
+
+.desktop-app-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desktop-app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.desktop-app-name {
+  font-size: var(--os-font-size-xs-plus);
+  color: var(--os-text-secondary);
+  text-align: center;
+  max-width: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.desktop-app-item:has(input:checked) .desktop-app-name {
+  color: var(--os-accent-blue);
+}

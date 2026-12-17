@@ -1,0 +1,190 @@
+/* 表单样式 - macOS 风格 */
+
+/* 表单容器 */
+.form-container {
+  background: var(--os-glass-bg);
+  border: 1px solid var(--os-glass-border);
+  border-radius: 8px;
+  padding: var(--os-space-md);
+  margin-bottom: var(--os-space-md);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 表单行 */
+.form-row {
+  display: flex;
+  gap: var(--os-space-md);
+  margin-bottom: var(--os-space-md);
+  flex-wrap: wrap;
+}
+
+/* 表单项 */
+.form-item {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: var(--os-space-md);
+}
+
+.form-item label {
+  display: block;
+  font-size: var(--os-font-size-xs-plus);
+  font-weight: 500;
+  color: var(--os-text-primary);
+  margin-bottom: var(--os-space-xs);
+  font-family: var(--os-font-sans);
+}
+
+/* 表单输入框 */
+.form-item input,
+.form-item select,
+.form-item textarea,
+.form-input,
+.form-select {
+  width: 100%;
+  padding: var(--os-space-sm) var(--os-space-md);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  color: var(--os-text-primary);
+  font-size: var(--os-font-size-xs-plus);
+  outline: none;
+  transition: all 0.2s ease;
+  font-family: var(--os-font-sans);
+}
+
+/* input[type="number"] 特殊样式 */
+.form-item input[type='number'],
+.form-input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.form-item input[type='number']::-webkit-outer-spin-button,
+.form-item input[type='number']::-webkit-inner-spin-button,
+.form-input[type='number']::-webkit-outer-spin-button,
+.form-input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* select 特殊样式 - 自定义下拉箭头 */
+.form-item select,
+.form-select {
+  cursor: pointer;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 14px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.form-item input::placeholder,
+.form-item textarea::placeholder,
+.form-input::placeholder {
+  color: var(--os-text-tertiary);
+  font-family: var(--os-font-sans);
+}
+
+/* 表单输入框聚焦状态 */
+.form-item input:focus,
+.form-item select:focus,
+.form-item textarea:focus,
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(10, 132, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.2);
+}
+
+/* 表单输入框悬停状态 */
+.form-item input:hover:not(:focus),
+.form-item select:hover:not(:focus),
+.form-item textarea:hover:not(:focus),
+.form-input:hover:not(:focus),
+.form-select:hover:not(:focus) {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* 表单操作按钮 */
+.form-actions {
+  display: flex;
+  gap: var(--os-space-sm);
+  justify-content: flex-end;
+  margin-top: var(--os-space-lg);
+  padding-top: var(--os-space-md);
+  border-top: 1px solid var(--os-glass-border-light);
+}
+
+/* 全宽表单项 */
+.form-item.full-width {
+  flex: 1;
+  min-width: 100%;
+}
+
+.form-item.full-width textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: var(--os-space-sm);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  color: var(--os-text-primary);
+  resize: vertical;
+  transition: all 0.2s ease;
+  font-family: var(--os-font-sans);
+}
+
+.form-item.full-width textarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(10, 132, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.15);
+}
+
+.form-value {
+  padding: 8px 12px;
+  border: 1px solid var(--os-border);
+  border-radius: 4px;
+  background-color: var(--os-bg-secondary);
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  font-size: var(--os-font-size-xs-plus);
+}
+
+/* 高级查询样式 */
+.advance-query {
+  background: var(--os-bg-secondary);
+  border-radius: 8px;
+  padding: var(--os-space-md);
+  margin-bottom: var(--os-space-md);
+  border: 1px solid var(--os-glass-border-light);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* 统计信息样式 */
+.total-info {
+  border-radius: 8px;
+  padding: var(--os-space-md);
+  margin-bottom: var(--os-space-md);
+  border: 1px solid var(--os-glass-border-light);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.total-item {
+  display: flex;
+  gap: var(--os-space-md);
+  margin-bottom: var(--os-space-sm);
+  flex-wrap: wrap;
+}
+
+.total-item span {
+  font-size: var(--os-font-size-xs-plus);
+  color: var(--os-text-secondary);
+  font-family: var(--os-font-sans);
+}

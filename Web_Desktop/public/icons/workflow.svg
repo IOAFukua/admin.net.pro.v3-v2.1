@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="workflowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#30D158"/>
+      <stop offset="100%" style="stop-color:#0A9F45"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="12" width="48" height="40" rx="8" fill="url(#workflowGrad)"/>
+  <path d="M20 28h8v8h-8zM36 28h8v8h-8zM20 44h8v-8h-8zM36 44h8v-8h-8z" fill="#fff"/>
+  <path d="M28 32h8M28 40v-8" stroke="#fff" stroke-width="2" fill="none"/>
+</svg>

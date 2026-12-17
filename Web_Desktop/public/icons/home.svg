@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="homeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A84FF"/>
+      <stop offset="100%" style="stop-color:#0055D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 12L8 30v24h16V40h16v14h16V30L32 12z" fill="url(#homeGrad)"/>
+  <circle cx="32" cy="36" r="6" fill="#fff"/>
+  <circle cx="32" cy="36" r="3" fill="#0A84FF"/>
+</svg>

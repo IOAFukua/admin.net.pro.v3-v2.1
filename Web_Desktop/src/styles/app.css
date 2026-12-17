@@ -1,0 +1,127 @@
+/*
+ * WebOS Application Styles
+ * 统一的应用样式文件
+ */
+
+/* ===============================
+   基础应用布局
+   =============================== */
+
+.app-container {
+  display: flex;
+  height: 100%;
+}
+
+/* ===============================
+   侧边栏样式
+   =============================== */
+
+.app-sidebar {
+  width: 130px;
+  background: var(--os-glass-bg);
+  border-right: 1px solid var(--os-glass-border-light);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 6px;
+}
+
+/* ===============================
+   导航样式
+   =============================== */
+
+.app-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.app-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--os-text-secondary);
+  transition: all var(--os-transition-fast);
+}
+
+.app-nav-item:hover {
+  background: var(--os-glass-bg);
+  color: var(--os-text-primary);
+}
+
+.app-nav-item.is-active {
+  background: var(--os-accent-blue);
+  color: white;
+}
+
+.app-nav-icon {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+}
+
+/* ===============================
+   内容区域样式
+   =============================== */
+
+.app-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.app-body {
+  flex: 1;
+  padding: var(--os-space-lg);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* ===============================
+   兼容：为了支持旧的类名
+   =============================== */
+
+/* 生产管理 */
+.production-app {
+  display: flex;
+  height: 100%;
+}
+
+/* 档案管理 */
+.archives-app {
+  display: flex;
+  height: 100%;
+}
+
+/* 物料管理 */
+.material-app {
+  display: flex;
+  height: 100%;
+}
+
+/* 质检管理 */
+.quality-app {
+  display: flex;
+  height: 100%;
+}
+
+/* 检验管理 */
+.inspect-app {
+  display: flex;
+  height: 100%;
+}
+
+/* 通用侧边栏 */
+.sidebar {
+  width: 130px;
+  background: var(--os-glass-bg);
+  border-right: 1px solid var(--os-glass-border-light);
+  display: flex;
+  flex-direction: column;
+  padding: 10px 6px;
+}

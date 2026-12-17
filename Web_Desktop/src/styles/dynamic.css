@@ -1,0 +1,64 @@
+.dynamic-app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--os-space-lg);
+  padding: var(--os-space-lg);
+}
+
+.table-wrapper {
+  overflow: auto;
+  max-height: calc(100vh - 350px);
+  border-radius: 8px;
+  border: 1px solid var(--os-glass-border);
+}
+
+.table-wrapper table {
+  width: max-content;
+  min-width: 100%;
+}
+
+.actions-col {
+  position: sticky;
+  right: 0;
+  background: var(--os-glass-bg);
+  z-index: 1;
+}
+
+.actions-header {
+  position: sticky;
+  right: 0;
+  background: rgba(255, 255, 255, 0.05);
+  z-index: 2;
+  text-align: center;
+}
+
+.actions-cell {
+  height: 47px;
+  width: 180px;
+  position: sticky;
+  right: 0;
+  background: var(--os-glass-bg);
+  z-index: 1;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: var(--os-space-sm) var(--os-space-md);
+  border-bottom: 1px solid var(--os-glass-border-light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+}
+
+.table-actions {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.table-actions .btn-icon {
+  margin: 0 2px;
+}

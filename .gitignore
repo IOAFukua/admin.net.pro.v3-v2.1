@@ -1,0 +1,60 @@
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/template_debug/**
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+/Admin.NET/.github
+/Admin.NET/.vs
+/Admin.NET/packages
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/[Uu]pload
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/[Aa]vatar
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/[Ss]ignature
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/[Cc]odeGen
+/Admin.NET/Admin.NET.Web.Entry/wwwroot/is-cache
+/Admin.NET/Admin.NET.Web.Core/Admin.NET.Web.Core.csproj.user
+/Admin.NET/Admin.NET.Web.Entry/Admin.NET.Web.Entry.csproj.user
+/Admin.NET/Admin.NET.Web.Entry/Properties/PublishProfiles
+/Admin.NET/Admin.NET.Web.Entry/publish
+/Admin.NET/Admin.NET.Web.Entry/logs
+/Admin.NET/Admin.NET.Web.Entry/Admin.NET.db
+
+# folders
+dist/
+node_modules/
+/Web/package-lock.json
+/Web/public/config.js
+/Web/stats.html
+/Web/npminstall-debug.log
+.vs
+.svn
+.idea
+.DS_Store
+/Admin.NET.App/unpackage
+/App/unpackage
+.history
+/package-lock.json
+**/.vitepress/cache/**
+
+/App/pnpm-lock.yaml
+/Admin.NET/Admin.NET.Web.Entry/dotnet-tools.json
+/Web_Artd/pnpm-lock.yaml
+/Web/pnpm-workspace.yaml
+Database.Development.json
+
+# Codex 本机配置、日志和截图；仓库只保留无敏感信息的说明
+.codex/*
+!.codex/README.md

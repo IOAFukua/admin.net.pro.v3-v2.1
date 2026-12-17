@@ -1,0 +1,102 @@
+/* 搜索框容器 - 玻璃拟态风格 */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* 搜索输入框 - macOS 风格 */
+.search-input {
+  width: 260px;
+  height: 32px;
+  padding: 0 12px 0 32px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  color: var(--os-text-primary);
+  font-size: var(--os-font-size-md);
+  font-weight: 400;
+  transition: all 0.2s ease;
+  outline: none;
+  font-family: var(--os-font-sans);
+}
+
+/* 搜索图标 */
+.search-box::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.5)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cpath d='m21 21-4.35-4.35'%3E%3C/path%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* 占位符文字样式 */
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: var(--os-font-size-md);
+  font-family: var(--os-font-sans);
+}
+
+/* 聚焦状态 - 发光效果 */
+.search-input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(10, 132, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.15);
+}
+
+/* 悬停状态 */
+.search-input:hover:not(:focus) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+/* 输入状态 */
+.search-input:not(:placeholder-shown) {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.search-button {
+  padding: 0 16px;
+  background: var(--os-glass-bg);
+  border: 1px solid var(--os-glass-border);
+  border-radius: 6px;
+  color: var(--os-text-primary);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: var(--os-font-sans);
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.search-button:hover {
+  background: var(--os-glass-bg-hover);
+  border-color: var(--os-accent-blue);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+  .search-input {
+    width: 200px;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-input {
+    width: 160px;
+    font-size: var(--os-font-size-sm);
+  }
+}

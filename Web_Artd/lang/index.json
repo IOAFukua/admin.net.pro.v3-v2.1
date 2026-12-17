@@ -1,0 +1,9962 @@
+{
+	"ogwh2": {
+		"zh-cn": "账号",
+		"en": "Account"
+	},
+	"pwzuma6": {
+		"zh-cn": "验证码已过期",
+		"en": "Verification code has expired"
+	},
+	"7b32n16": {
+		"zh-cn": "请输入验证码",
+		"en": "Please enter verification code"
+	},
+	"btg6er5": {
+		"zh-cn": " 图例： ",
+		"en": " Legend: "
+	},
+	"apnllr5": {
+		"zh-cn": " 一对多 ",
+		"en": " One-to-Many "
+	},
+	"aplpmh5": {
+		"zh-cn": " 一对一 ",
+		"en": " One-to-One "
+	},
+	"e8622": {
+		"zh-cn": "列】",
+		"en": "Column]"
+	},
+	"ef9y2": {
+		"zh-cn": "列名",
+		"en": "Column Name"
+	},
+	"lnjk2": {
+		"zh-cn": "类型",
+		"en": "Type"
+	},
+	"py4n2": {
+		"zh-cn": "长度",
+		"en": "Length"
+	},
+	"hrlt2": {
+		"zh-cn": "描述",
+		"en": "Description"
+	},
+	"e2x6wj4": {
+		"zh-cn": "注册成功",
+		"en": "Registration successful"
+	},
+	"i4cdsu7": {
+		"zh-cn": "请输入真实姓名",
+		"en": "Please enter real name"
+	},
+	"kp8kv27": {
+		"zh-cn": "请输入手机号码",
+		"en": "Please enter mobile number"
+	},
+	"i6ozfm7": {
+		"zh-cn": "请输入登录密码",
+		"en": "Please enter login password"
+	},
+	"e8i0do5": {
+		"zh-cn": " 注 册 ",
+		"en": " Register "
+	},
+	"bzf9534": {
+		"zh-cn": "实时收入",
+		"en": "Real-time Revenue"
+	},
+	"flcggeb": {
+		"zh-cn": "Echarts组件演示",
+		"en": "Echarts Component Demo"
+	},
+	"e04l2": {
+		"zh-cn": "价格",
+		"en": "Price"
+	},
+	"hnu72": {
+		"zh-cn": "收入",
+		"en": "Revenue"
+	},
+	"am2ogg4": {
+		"zh-cn": "关于项目",
+		"en": "About Project"
+	},
+	"aztb2o6": {
+		"zh-cn": " 关于项目 ",
+		"en": " About Project "
+	},
+	"p7c36q1l": {
+		"zh-cn": " Admin.NET 是一个基于 .NET 8.0 的开源后台管理系统，提供完整的权限管理、工作流、报表等功能。 ",
+		"en": " Admin.NET is an open-source backend management system based on .NET 8.0, providing complete permission management, workflow, reporting, and other functions. "
+	},
+	"jqfmo04": {
+		"zh-cn": "项目进度",
+		"en": "Project Progress"
+	},
+	"cd42gw6": {
+		"zh-cn": " 项目进度 ",
+		"en": " Project Progress "
+	},
+	"cdkvet4": {
+		"zh-cn": "当前进度",
+		"en": "Current Progress"
+	},
+	"v6sh6ja": {
+		"zh-cn": "版本信息原子组件演示",
+		"en": "Version Information Atomic Component Demo"
+	},
+	"euet8y4": {
+		"zh-cn": "版本信息",
+		"en": "Version Information"
+	},
+	"lvlahe6": {
+		"zh-cn": " 版本信息 ",
+		"en": " Version Information "
+	},
+	"y02uvi5": {
+		"zh-cn": "版本信息 ",
+		"en": "Version Information "
+	},
+	"dev07i4": {
+		"zh-cn": "更新日志",
+		"en": "Update Log"
+	},
+	"hn562": {
+		"zh-cn": "提示",
+		"en": "Prompt"
+	},
+	"j8tuusg": {
+		"zh-cn": "生成成功，请重启服务加载最新代码",
+		"en": "Generation successful, please restart the service to load the latest code"
+	},
+	"bdf2h26": {
+		"zh-cn": " 生成实体 ",
+		"en": " Generate Entity "
+	},
+	"caoqm3": {
+		"zh-cn": "取 消",
+		"en": "Cancel"
+	},
+	"hnjoo3": {
+		"zh-cn": "确 定",
+		"en": "Confirm"
+	},
+	"nnvp2": {
+		"zh-cn": "表名",
+		"en": "Table Name"
+	},
+	"wmt0i36": {
+		"zh-cn": "表名不能为空",
+		"en": "Table name cannot be empty"
+	},
+	"bw17084": {
+		"zh-cn": "实体名称",
+		"en": "Entity Name"
+	},
+	"pkgto88": {
+		"zh-cn": "实体名称不能为空",
+		"en": "Entity name cannot be empty"
+	},
+	"fnb52": {
+		"zh-cn": "基类",
+		"en": "Base Class"
+	},
+	"bxzajr4": {
+		"zh-cn": "存放位置",
+		"en": "Storage Location"
+	},
+	"iuu3gk4": {
+		"zh-cn": "配置名称",
+		"en": "Configuration Name"
+	},
+	"18jpqs8": {
+		"zh-cn": "配置名称不能为空",
+		"en": "Configuration name cannot be empty"
+	},
+	"iv1elo4": {
+		"zh-cn": "配置编码",
+		"en": "Configuration Code"
+	},
+	"oojtq48": {
+		"zh-cn": "配置编码不能为空",
+		"en": "Configuration code cannot be empty"
+	},
+	"fuk1": {
+		"zh-cn": "值",
+		"en": "Value"
+	},
+	"v25ol05": {
+		"zh-cn": "值不能为空",
+		"en": "Value cannot be empty"
+	},
+	"eb2c3": {
+		"zh-cn": " 值 ",
+		"en": " Value "
+	},
+	"yxejxap": {
+		"zh-cn": "国密SM2的公匙和私匙之间用英文符号分号';'分隔",
+		"en": "Separate SM2 public key and private key with a semicolon ';'"
+	},
+	"at83sn4": {
+		"zh-cn": "内置参数",
+		"en": "Built-in Parameters"
+	},
+	"cv4oqh8": {
+		"zh-cn": "内置参数不能为空",
+		"en": "Built-in parameters cannot be empty"
+	},
+	"k6n1": {
+		"zh-cn": "是",
+		"en": "Yes"
+	},
+	"gme1": {
+		"zh-cn": "否",
+		"en": "No"
+	},
+	"avmg154": {
+		"zh-cn": "分组编码",
+		"en": "Group Code"
+	},
+	"hge52": {
+		"zh-cn": "排序",
+		"en": "Order"
+	},
+	"fqo12": {
+		"zh-cn": "备注",
+		"en": "Remarks"
+	},
+	"luhs5e7": {
+		"zh-cn": "请输入备注内容",
+		"en": "Please enter remarks"
+	},
+	"azvj8v4": {
+		"zh-cn": "参数配置",
+		"en": "Parameter Configuration"
+	},
+	"gjm02": {
+		"zh-cn": "序号",
+		"en": "No."
+	},
+	"dzufn3": {
+		"zh-cn": "属性值",
+		"en": "Attribute Value"
+	},
+	"aifils4": {
+		"zh-cn": "修改记录",
+		"en": "Modify"
+	},
+	"hkxb2": {
+		"zh-cn": "操作",
+		"en": "Action"
+	},
+	"e86r2e4": {
+		"zh-cn": "添加配置",
+		"en": "Add Configuration"
+	},
+	"gms6yk4": {
+		"zh-cn": "编辑配置",
+		"en": "Edit Configuration"
+	},
+	"x42gwp8": {
+		"zh-cn": "确定删除配置：【",
+		"en": "Confirm delete configuration: ["
+	},
+	"kzjg2": {
+		"zh-cn": "确定",
+		"en": "Confirm"
+	},
+	"ev022": {
+		"zh-cn": "取消",
+		"en": "Cancel"
+	},
+	"azeh8z4": {
+		"zh-cn": "删除成功",
+		"en": "Delete successful"
+	},
+	"gg26b4": {
+		"zh-cn": " 查询 ",
+		"en": " Search "
+	},
+	"miwv34": {
+		"zh-cn": " 重置 ",
+		"en": " Reset "
+	},
+	"fvpaq4": {
+		"zh-cn": " 新增 ",
+		"en": " Add "
+	},
+	"mekb2": {
+		"zh-cn": "编辑",
+		"en": "Edit"
+	},
+	"eslg2": {
+		"zh-cn": "删除",
+		"en": "Delete"
+	},
+	"c0gmkr5": {
+		"zh-cn": " 增加列 ",
+		"en": " Add Column "
+	},
+	"k93toz6": {
+		"zh-cn": "名称不能为空",
+		"en": "Name cannot be empty"
+	},
+	"cftne3": {
+		"zh-cn": "列名称",
+		"en": "Column Name"
+	},
+	"reeys16": {
+		"zh-cn": "描述不能为空",
+		"en": "Description cannot be empty"
+	},
+	"e4ib2": {
+		"zh-cn": "主键",
+		"en": "Primary Key"
+	},
+	"ml102": {
+		"zh-cn": "自增",
+		"en": "Auto Increment"
+	},
+	"ey5n2": {
+		"zh-cn": "可空",
+		"en": "Nullable"
+	},
+	"dz4183": {
+		"zh-cn": "小数位",
+		"en": "Decimal Places"
+	},
+	"nxrsg3": {
+		"zh-cn": "默认值",
+		"en": "Default Value"
+	},
+	"vql2vy7": {
+		"zh-cn": "请选择存放位置",
+		"en": "Please select storage location"
+	},
+	"ds2louh": {
+		"zh-cn": "生成成功，请重启项目以加载最新代码",
+		"en": "Generation successful, please restart the project to load the latest code"
+	},
+	"n8xxldn": {
+		"zh-cn": " 生成种子数据【生成实体后必须重启服务才生效】",
+		"en": " Generate Seed Data [Must restart service after generating entities for it to take effect]"
+	},
+	"ezsi2": {
+		"zh-cn": "后缀",
+		"en": "Suffix"
+	},
+	"kais9x6": {
+		"zh-cn": "过滤重复数据",
+		"en": "Filter Duplicate Data"
+	},
+	"lnidgj8": {
+		"zh-cn": " 时间数据配置 ",
+		"en": " Time Data Configuration "
+	},
+	"dhfpu94": {
+		"zh-cn": "时间格式",
+		"en": "Time Format"
+	},
+	"nelrmp8": {
+		"zh-cn": "时间格式不能为空",
+		"en": "Time format cannot be empty"
+	},
+	"bdmju65": {
+		"zh-cn": " 列编辑 ",
+		"en": " Column Edit "
+	},
+	"bk78ck4": {
+		"zh-cn": "备份信息",
+		"en": "Backup Information"
+	},
+	"d4z7rm4": {
+		"zh-cn": "文件名称",
+		"en": "File Name"
+	},
+	"d4zx3r4": {
+		"zh-cn": "文件大小",
+		"en": "File Size"
+	},
+	"bkba504": {
+		"zh-cn": "备份时间",
+		"en": "Backup Time"
+	},
+	"2elw335": {
+		"zh-cn": "请选择库名",
+		"en": "Please select database name"
+	},
+	"ht4rcv9": {
+		"zh-cn": "确定要新增备份吗？",
+		"en": "Confirm to add backup?"
+	},
+	"ghg0yj9": {
+		"zh-cn": "确定要删除备份：【",
+		"en": "Confirm to delete backup: ["
+	},
+	"7h5mh3": {
+		"zh-cn": "】吗？",
+		"en": "]?"
+	},
+	"6h3qjl9": {
+		"zh-cn": "确定要压缩备份：【",
+		"en": "Confirm to compress backup: ["
+	},
+	"gjq22": {
+		"zh-cn": "库名",
+		"en": "Database Name"
+	},
+	"db22k4": {
+		"zh-cn": " 删除 ",
+		"en": " Delete "
+	},
+	"dekzm4": {
+		"zh-cn": " 压缩 ",
+		"en": " Compress "
+	},
+	"cocxa4": {
+		"zh-cn": " 下载 ",
+		"en": " Download "
+	},
+	"bw410z4": {
+		"zh-cn": "实体数据",
+		"en": "Entity Data"
+	},
+	"chtjso4": {
+		"zh-cn": "库表名称",
+		"en": "Database Table Name"
+	},
+	"byweo44": {
+		"zh-cn": "字段个数",
+		"en": "Number of Fields"
+	},
+	"tvc3uk5": {
+		"zh-cn": "所属程序集",
+		"en": "Assembly"
+	},
+	"u3zuk56": {
+		"zh-cn": "请先选择库名",
+		"en": "Please select database name first"
+	},
+	"6em9kc9": {
+		"zh-cn": "请至少选择一个实体",
+		"en": "Please select at least one entity"
+	},
+	"sxbj4ha": {
+		"zh-cn": "初始化表结构操作成功",
+		"en": "Initialize table structure operation successful"
+	},
+	"sxcpvwa": {
+		"zh-cn": "初始化表结构操作失败",
+		"en": "Initialize table structure operation failed"
+	},
+	"fqx4dd4": {
+		"zh-cn": "种子数据",
+		"en": "Seed Data"
+	},
+	"fquacm4": {
+		"zh-cn": "种子名称",
+		"en": "Seed Name"
+	},
+	"czi7ru4": {
+		"zh-cn": "执行顺序",
+		"en": "Execution Order"
+	},
+	"fqt6954": {
+		"zh-cn": "种子个数",
+		"en": "Number of Seeds"
+	},
+	"ovlar4a": {
+		"zh-cn": "生成种子数据操作成功",
+		"en": "Generate seed data operation successful"
+	},
+	"ovk3zpa": {
+		"zh-cn": "生成种子数据操作失败",
+		"en": "Generate seed data operation failed"
+	},
+	"pl84gzc": {
+		"zh-cn": "初始化库表结构及种子数据",
+		"en": "Initialize Database Table Structure and Seed Data"
+	},
+	"bz8df37": {
+		"zh-cn": " 初始化表结构",
+		"en": " Initialize Table Structure "
+	},
+	"i65s8n8": {
+		"zh-cn": " 初始化种子数据",
+		"en": " Initialize Seed Data "
+	},
+	"agc8nj4": {
+		"zh-cn": "代码生成",
+		"en": "Code Generation"
+	},
+	"bucdi3": {
+		"zh-cn": "业务名",
+		"en": "Business Name"
+	},
+	"dth7cj4": {
+		"zh-cn": "模板场景",
+		"en": "Template Scenario"
+	},
+	"afn0le4": {
+		"zh-cn": "主表实体",
+		"en": "Main Table Entity"
+	},
+	"b0ji0a4": {
+		"zh-cn": "命名空间",
+		"en": "Namespace"
+	},
+	"f6nsav4": {
+		"zh-cn": "生成方式",
+		"en": "Generation Method"
+	},
+	"ajj1qb4": {
+		"zh-cn": "作者姓名",
+		"en": "Author Name"
+	},
+	"l6kb0o6": {
+		"zh-cn": "确定删除吗?",
+		"en": "Confirm deletion?"
+	},
+	"d1spvi4": {
+		"zh-cn": "操作成功",
+		"en": "Operation successful"
+	},
+	"ebwqfq6": {
+		"zh-cn": "确定要生成【",
+		"en": "Confirm to generate ["
+	},
+	"7fra13": {
+		"zh-cn": "】吗?",
+		"en": "]?"
+	},
+	"jt358i4": {
+		"zh-cn": "预览代码",
+		"en": "Preview Code"
+	},
+	"gmfmme5": {
+		"zh-cn": "数据库表名",
+		"en": "Database Table Name"
+	},
+	"kgk12": {
+		"zh-cn": "生成",
+		"en": "Generate"
+	},
+	"qp502": {
+		"zh-cn": "预览",
+		"en": "Preview"
+	},
+	"fljd2": {
+		"zh-cn": "复制",
+		"en": "Copy"
+	},
+	"fcm32i4": {
+		"zh-cn": "相关文件",
+		"en": "Related Files"
+	},
+	"d4yd6l4": {
+		"zh-cn": "文件信息",
+		"en": "File Information"
+	},
+	"a6ftzo4": {
+		"zh-cn": "上传时间",
+		"en": "Upload Time"
+	},
+	"eyrn2": {
+		"zh-cn": "名称",
+		"en": "Name"
+	},
+	"e7i79u6": {
+		"zh-cn": "大小(KB)",
+		"en": "Size (KB)"
+	},
+	"xehxlo6": {
+		"zh-cn": "MIME类型",
+		"en": "MIME Type"
+	},
+	"buyqs14": {
+		"zh-cn": "存储位置",
+		"en": "Storage Location"
+	},
+	"bv30mn4": {
+		"zh-cn": "存储标识",
+		"en": "Storage Identifier"
+	},
+	"lmhc2": {
+		"zh-cn": "类别",
+		"en": "Category"
+	},
+	"efr62": {
+		"zh-cn": "别名",
+		"en": "Alias"
+	},
+	"n9hwg6": {
+		"zh-cn": "业务数据ID",
+		"en": "Business Data ID"
+	},
+	"a6esth4": {
+		"zh-cn": "上传成功",
+		"en": "Upload successful"
+	},
+	"w76pdh8": {
+		"zh-cn": "确定删除文件：【",
+		"en": "Confirm delete file: ["
+	},
+	"jt50ig4": {
+		"zh-cn": "预览失败",
+		"en": "Preview failed"
+	},
+	"cd0k3t4": {
+		"zh-cn": "开始时间",
+		"en": "Start Time"
+	},
+	"gfi7qi4": {
+		"zh-cn": "结束时间",
+		"en": "End Time"
+	},
+	"cde224": {
+		"zh-cn": " 上传 ",
+		"en": " Upload "
+	},
+	"e28i2": {
+		"zh-cn": "下载",
+		"en": "Download"
+	},
+	"ogvwjp6": {
+		"zh-cn": " 上传文件 ",
+		"en": " Upload File "
+	},
+	"wxrovq7": {
+		"zh-cn": "请选择文件类型",
+		"en": "Please select file type"
+	},
+	"cglen44": {
+		"zh-cn": "归档文件",
+		"en": "Archive File"
+	},
+	"wlobrhh": {
+		"zh-cn": "请上传大小不超过 10MB 的文件",
+		"en": "Please upload a file no larger than 10MB"
+	},
+	"39e3899": {
+		"zh-cn": "将文件拖到此处，或",
+		"en": "Drag file here, or"
+	},
+	"ek7w3c4": {
+		"zh-cn": "点击上传",
+		"en": "Click to Upload"
+	},
+	"gmkhca4": {
+		"zh-cn": "编辑文件",
+		"en": "Edit File"
+	},
+	"bv36104": {
+		"zh-cn": "字典名称",
+		"en": "Dictionary Name"
+	},
+	"jgkthw8": {
+		"zh-cn": "字典名称不能为空",
+		"en": "Dictionary name cannot be empty"
+	},
+	"bvah644": {
+		"zh-cn": "字典编码",
+		"en": "Dictionary Code"
+	},
+	"s4j4hw8": {
+		"zh-cn": "字典编码不能为空",
+		"en": "Dictionary code cannot be empty"
+	},
+	"k1e32": {
+		"zh-cn": "状态",
+		"en": "Status"
+	},
+	"1vh5yu9": {
+		"zh-cn": "修改文件信息成功！",
+		"en": "File information modified successfully!"
+	},
+	"1whzk29": {
+		"zh-cn": "修改文件信息失败：",
+		"en": "Failed to modify file information: "
+	},
+	"84cbtq8": {
+		"zh-cn": "文件名称不能为空",
+		"en": "File name cannot be empty"
+	},
+	"d55wjj4": {
+		"zh-cn": "文件类型",
+		"en": "File Type"
+	},
+	"n9hxc6": {
+		"zh-cn": "业务数据Id",
+		"en": "Business Data ID"
+	},
+	"h316gob": {
+		"zh-cn": "请先输入JSON字符串",
+		"en": "Please enter JSON string first"
+	},
+	"kvt2iy9": {
+		"zh-cn": "JSON格式化成功",
+		"en": "JSON formatting successful"
+	},
+	"2retupf": {
+		"zh-cn": "JSON格式不正确，请检查输入",
+		"en": "JSON format is incorrect, please check input"
+	},
+	"dehsu94": {
+		"zh-cn": "显示文本",
+		"en": "Display Text"
+	},
+	"ha9vlb8": {
+		"zh-cn": "显示文本不能为空",
+		"en": "Display text cannot be empty"
+	},
+	"drxi33": {
+		"zh-cn": "字典值",
+		"en": "Dictionary Value"
+	},
+	"shlhpn7": {
+		"zh-cn": "字典值不能为空",
+		"en": "Dictionary value cannot be empty"
+	},
+	"m9wr2": {
+		"zh-cn": "编码",
+		"en": "Code"
+	},
+	"dn1ddz4": {
+		"zh-cn": "标签类型",
+		"en": "Tag Type"
+	},
+	"c76fp3": {
+		"zh-cn": "主题色",
+		"en": "Theme Color"
+	},
+	"ai56i09": {
+		"zh-cn": "样式(Style)",
+		"en": "Style"
+	},
+	"2slpa99": {
+		"zh-cn": "样式(Class)",
+		"en": "Class"
+	},
+	"cuqp284": {
+		"zh-cn": "拓展数据",
+		"en": "Extended Data"
+	},
+	"kocbsn7": {
+		"zh-cn": "请输入拓展数据",
+		"en": "Please enter extended data"
+	},
+	"k9ccxh7": {
+		"zh-cn": "格式化JSON",
+		"en": "Format JSON"
+	},
+	"chsp7n4": {
+		"zh-cn": "库表信息",
+		"en": "Database Table Information"
+	},
+	"dwexb3": {
+		"zh-cn": "字段名",
+		"en": "Field Name"
+	},
+	"d7r5da4": {
+		"zh-cn": "数据类型",
+		"en": "Data Type"
+	},
+	"lqjs2": {
+		"zh-cn": "精度",
+		"en": "Precision"
+	},
+	"1o7nrz9": {
+		"zh-cn": "请选择库名和表名!",
+		"en": "Please select database name and table name!"
+	},
+	"3jqknk6": {
+		"zh-cn": "请选择库名!",
+		"en": "Please select database name!"
+	},
+	"3dlzsr6": {
+		"zh-cn": "请选择表名!",
+		"en": "Please select table name!"
+	},
+	"h4limq7": {
+		"zh-cn": "确定删除表：【",
+		"en": "Confirm delete table: ["
+	},
+	"nx2e9x5": {
+		"zh-cn": "表删除成功",
+		"en": "Table deleted successfully"
+	},
+	"hcjxcz7": {
+		"zh-cn": "确定删除列：【",
+		"en": "Confirm delete column: ["
+	},
+	"n79f2u5": {
+		"zh-cn": "列删除成功",
+		"en": "Column deleted successfully"
+	},
+	"671g4fa": {
+		"zh-cn": "已处于首位，无法上移",
+		"en": "Already at the top, cannot move up"
+	},
+	"p8k43a": {
+		"zh-cn": "已处于末位，无法下移",
+		"en": "Already at the bottom, cannot move down"
+	},
+	"eeehal5": {
+		"zh-cn": "确定将列【",
+		"en": "Confirm moving column ["
+	},
+	"dxyp2": {
+		"zh-cn": "上移",
+		"en": "Move Up"
+	},
+	"dxzk2": {
+		"zh-cn": "下移",
+		"en": "Move Down"
+	},
+	"d1wu3p4": {
+		"zh-cn": "操作确认",
+		"en": "Operation Confirmation"
+	},
+	"mw9mju6": {
+		"zh-cn": "列位置已更新",
+		"en": "Column position updated"
+	},
+	"wd0g7r6": {
+		"zh-cn": "操作失败: ",
+		"en": "Operation failed: "
+	},
+	"diprg14": {
+		"zh-cn": "未知错误",
+		"en": "Unknown error"
+	},
+	"w6yay25": {
+		"zh-cn": "库表可视化",
+		"en": "Database Table Visualization"
+	},
+	"c0pv6i5": {
+		"zh-cn": " 增加表 ",
+		"en": " Add Table "
+	},
+	"h4bec35": {
+		"zh-cn": " 编辑表 ",
+		"en": " Edit Table "
+	},
+	"bh5yqk5": {
+		"zh-cn": " 删除表 ",
+		"en": " Delete Table "
+	},
+	"s6q6n54": {
+		"zh-cn": "🔔提示",
+		"en": "🔔 Prompt"
+	},
+	"4pdwk9p": {
+		"zh-cn": "如果是刚刚生成的实体，请重启后台服务后再生成种子。",
+		"en": "If the entity was just generated, please restart the backend service before generating seeds."
+	},
+	"b8xvec6": {
+		"zh-cn": " 生成种子 ",
+		"en": " Generate Seeds "
+	},
+	"4msy0ze": {
+		"zh-cn": " 初始化库表结构及种子数据 ",
+		"en": " Initialize Table Structure and Seed Data "
+	},
+	"m1r4ci9": {
+		"zh-cn": " 库表关系可视化 ",
+		"en": " Table Relationship Visualization "
+	},
+	"dlo9054": {
+		"zh-cn": "查看文件",
+		"en": "View File"
+	},
+	"oa8ud36": {
+		"zh-cn": " 上传配置 ",
+		"en": " Upload Configuration "
+	},
+	"j7uq234": {
+		"zh-cn": "链接预览",
+		"en": "Link Preview"
+	},
+	"sma1o78": {
+		"zh-cn": "链接下载不能为空",
+		"en": "Link download cannot be empty"
+	},
+	"j7luzw4": {
+		"zh-cn": "链接文本",
+		"en": "Link Text"
+	},
+	"w4j7lo8": {
+		"zh-cn": "链接文本不能为空",
+		"en": "Link text cannot be empty"
+	},
+	"l6wdl3": {
+		"zh-cn": "请输入",
+		"en": "Please enter"
+	},
+	"bg88484": {
+		"zh-cn": "图片文件",
+		"en": "Image File"
+	},
+	"os8w608": {
+		"zh-cn": "图片文件不能为空",
+		"en": "Image file cannot be empty"
+	},
+	"i898fx5": {
+		"zh-cn": " 表编辑 ",
+		"en": " Table Edit "
+	},
+	"ke8dn3": {
+		"zh-cn": "表名称",
+		"en": "Table Name"
+	},
+	"acifrw4": {
+		"zh-cn": "作业集群",
+		"en": "Job Cluster"
+	},
+	"jjww5b4": {
+		"zh-cn": "集群编号",
+		"en": "Cluster ID"
+	},
+	"egwgr4": {
+		"zh-cn": " 宕机 ",
+		"en": " Down "
+	},
+	"cnxdze5": {
+		"zh-cn": " 工作中 ",
+		"en": " Working "
+	},
+	"z7pntv7": {
+		"zh-cn": " 等待被唤醒 ",
+		"en": " Waiting to be Woken "
+	},
+	"devbay4": {
+		"zh-cn": "更新时间",
+		"en": "Update Time"
+	},
+	"ltpmi67": {
+		"zh-cn": " 树选择配置 ",
+		"en": " Tree Select Configuration "
+	},
+	"rqsmfb6": {
+		"zh-cn": " 外键配置 ",
+		"en": " Foreign Key Configuration "
+	},
+	"cb8ajm4": {
+		"zh-cn": "库定位器",
+		"en": "Database Locator"
+	},
+	"ffhj028": {
+		"zh-cn": "库定位器不能为空",
+		"en": "Database locator cannot be empty"
+	},
+	"d7mbw34": {
+		"zh-cn": "数据库表",
+		"en": "Database Table"
+	},
+	"6een9f8": {
+		"zh-cn": "数据库表不能为空",
+		"en": "Database table cannot be empty"
+	},
+	"deg3cq4": {
+		"zh-cn": "显示字段",
+		"en": "Display Field"
+	},
+	"qui5fa8": {
+		"zh-cn": "显示字段不能为空",
+		"en": "Display field cannot be empty"
+	},
+	"c77963": {
+		"zh-cn": "值字段",
+		"en": "Value Field"
+	},
+	"kajd6y7": {
+		"zh-cn": "值字段不能为空",
+		"en": "Value field cannot be empty"
+	},
+	"exl54f4": {
+		"zh-cn": "父级字段",
+		"en": "Parent Field"
+	},
+	"dook9n4": {
+		"zh-cn": "查询字段",
+		"en": "Query Field"
+	},
+	"d8qtl24": {
+		"zh-cn": "是否多选",
+		"en": "Multiple Selection"
+	},
+	"ltijpy8": {
+		"zh-cn": "是否多选不能为空",
+		"en": "Multiple selection cannot be empty"
+	},
+	"cirwws4": {
+		"zh-cn": "快捷设置",
+		"en": "Quick Settings"
+	},
+	"22w7i37": {
+		"zh-cn": "组织机构选择器",
+		"en": "Organization Selector"
+	},
+	"dlwq6l7": {
+		"zh-cn": "系统账号选择器",
+		"en": "System Account Selector"
+	},
+	"c8wsiu4": {
+		"zh-cn": "差异日志",
+		"en": "Difference Log"
+	},
+	"d1tr1p4": {
+		"zh-cn": "操作时间",
+		"en": "Operation Time"
+	},
+	"a76rv34": {
+		"zh-cn": "业务对象",
+		"en": "Business Object"
+	},
+	"d1x8m74": {
+		"zh-cn": "操作类型",
+		"en": "Operation Type"
+	},
+	"1cdk925": {
+		"zh-cn": "Sql语句",
+		"en": "SQL Statement"
+	},
+	"esxa2": {
+		"zh-cn": "参数",
+		"en": "Parameters"
+	},
+	"dfyfru6": {
+		"zh-cn": "耗时(ms)",
+		"en": "Duration (ms)"
+	},
+	"g3c92": {
+		"zh-cn": "导入",
+		"en": "Import"
+	},
+	"obrz2": {
+		"zh-cn": "详情",
+		"en": "Details"
+	},
+	"1h6y76": {
+		"zh-cn": " 日志详情 ",
+		"en": " Log Details "
+	},
+	"loyxgd5": {
+		"zh-cn": "操作前记录",
+		"en": "Record Before Operation"
+	},
+	"lopoik5": {
+		"zh-cn": "操作后记录",
+		"en": "Record After Operation"
+	},
+	"ij5d2": {
+		"zh-cn": "标题",
+		"en": "Title"
+	},
+	"4cmfpd6": {
+		"zh-cn": "标题不能为空",
+		"en": "Title cannot be empty"
+	},
+	"r5k1og6": {
+		"zh-cn": "类型不能为空",
+		"en": "Type cannot be empty"
+	},
+	"p62z2": {
+		"zh-cn": "通知",
+		"en": "Notification"
+	},
+	"eb8e2": {
+		"zh-cn": "公告",
+		"en": "Announcement"
+	},
+	"edas2": {
+		"zh-cn": "内容",
+		"en": "Content"
+	},
+	"lhkgdg6": {
+		"zh-cn": "内容不能为空",
+		"en": "Content cannot be empty"
+	},
+	"ac67ho4": {
+		"zh-cn": "作业信息",
+		"en": "Job Information"
+	},
+	"ace63j4": {
+		"zh-cn": "作业编号",
+		"en": "Job ID"
+	},
+	"1zj28h8": {
+		"zh-cn": "作业编号不能为空",
+		"en": "Job ID cannot be empty"
+	},
+	"izebr3": {
+		"zh-cn": "组名称",
+		"en": "Group Name"
+	},
+	"7bzbvb7": {
+		"zh-cn": "组名称不能为空",
+		"en": "Group name cannot be empty"
+	},
+	"arblyn4": {
+		"zh-cn": "创建类型",
+		"en": "Creation Type"
+	},
+	"ekcp2": {
+		"zh-cn": "内置",
+		"en": "Built-in"
+	},
+	"mixe2": {
+		"zh-cn": "脚本",
+		"en": "Script"
+	},
+	"z3acrx6": {
+		"zh-cn": "Http请求",
+		"en": "Http Request"
+	},
+	"cz9l2z4": {
+		"zh-cn": "执行方式",
+		"en": "Execution Mode"
+	},
+	"gtcm2": {
+		"zh-cn": "并行",
+		"en": "Parallel"
+	},
+	"e1qy2": {
+		"zh-cn": "串行",
+		"en": "Serial"
+	},
+	"lag3gn7": {
+		"zh-cn": " 扫描触发器 ",
+		"en": " Scan Triggers "
+	},
+	"mi9shkt": {
+		"zh-cn": "此参数只在新增作业时生效<br/>扫描定义在作业上的触发器",
+		"en": "This parameter only takes effect when adding a job<br/>Scan triggers defined on the job"
+	},
+	"d6o19r4": {
+		"zh-cn": "描述信息",
+		"en": "Description"
+	},
+	"jmi28n4": {
+		"zh-cn": "额外数据",
+		"en": "Additional Data"
+	},
+	"i3t4e34": {
+		"zh-cn": "请求地址",
+		"en": "Request URL"
+	},
+	"i3vpnr4": {
+		"zh-cn": "请求方法",
+		"en": "Request Method"
+	},
+	"xyu51ya": {
+		"zh-cn": " 超时时间(ms) ",
+		"en": " Timeout (ms) "
+	},
+	"d4hcb211": {
+		"zh-cn": "设为 -1 表示无限等待，留空默认值是 100,000 毫秒（100 秒）",
+		"en": "Set to -1 for infinite wait, default is 100,000 ms (100 seconds) if left empty"
+	},
+	"707ufq8": {
+		"zh-cn": "超时时间(ms)",
+		"en": "Timeout (ms)"
+	},
+	"6x2dq25": {
+		"zh-cn": "请求报文体",
+		"en": "Request Body"
+	},
+	"gppc284": {
+		"zh-cn": "脚本代码",
+		"en": "Script Code"
+	},
+	"gzbk2v4": {
+		"zh-cn": "菜单信息",
+		"en": "Menu Information"
+	},
+	"gzcenw4": {
+		"zh-cn": "菜单名称",
+		"en": "Menu Name"
+	},
+	"gzj3ft4": {
+		"zh-cn": "菜单类型",
+		"en": "Menu Type"
+	},
+	"iebehj4": {
+		"zh-cn": "路由路径",
+		"en": "Route Path"
+	},
+	"gbuf8n4": {
+		"zh-cn": "组件路径",
+		"en": "Component Path"
+	},
+	"dneg984": {
+		"zh-cn": "权限标识",
+		"en": "Permission Identifier"
+	},
+	"e8481q4": {
+		"zh-cn": "添加菜单",
+		"en": "Add Menu"
+	},
+	"gmpnxw4": {
+		"zh-cn": "编辑菜单",
+		"en": "Edit Menu"
+	},
+	"bl0tqa4": {
+		"zh-cn": "复制菜单",
+		"en": "Copy Menu"
+	},
+	"oldz5f6": {
+		"zh-cn": "确认删除菜单",
+		"en": "Confirm delete menu"
+	},
+	"fpbc2": {
+		"zh-cn": "吗？",
+		"en": "?"
+	},
+	"kr3b2": {
+		"zh-cn": "目录",
+		"en": "Directory"
+	},
+	"mvw92": {
+		"zh-cn": "菜单",
+		"en": "Menu"
+	},
+	"hnt12": {
+		"zh-cn": "按钮",
+		"en": "Button"
+	},
+	"31i99n6": {
+		"zh-cn": " 全部展开 ",
+		"en": " Expand All "
+	},
+	"30n4qw6": {
+		"zh-cn": " 全部折叠 ",
+		"en": " Collapse All "
+	},
+	"i3vo594": {
+		"zh-cn": "请求日志",
+		"en": "Request Log"
+	},
+	"ar84e54": {
+		"zh-cn": "创建时间",
+		"en": "Creation Time"
+	},
+	"cx87z34": {
+		"zh-cn": "接口描述",
+		"en": "API Description"
+	},
+	"dwk3e3": {
+		"zh-cn": "客户端",
+		"en": "Client"
+	},
+	"fyxkn3": {
+		"zh-cn": "模块名",
+		"en": "Module Name"
+	},
+	"i3vmxt4": {
+		"zh-cn": "请求方式",
+		"en": "Request Method"
+	},
+	"d8s0bq4": {
+		"zh-cn": "是否成功",
+		"en": "Success"
+	},
+	"b6cvap5": {
+		"zh-cn": "响应状态码",
+		"en": "Response Status Code"
+	},
+	"ozibl36": {
+		"zh-cn": "耗时（毫秒）",
+		"en": "Duration (ms)"
+	},
+	"araf7y4": {
+		"zh-cn": "创建用户",
+		"en": "Created By"
+	},
+	"d9bmb84": {
+		"zh-cn": "日志统计",
+		"en": "Log Statistics"
+	},
+	"dph4215": {
+		"zh-cn": " 数据量：",
+		"en": " Data Volume: "
+	},
+	"dtzc2": {
+		"zh-cn": "一月",
+		"en": "January"
+	},
+	"dxbw2": {
+		"zh-cn": "二月",
+		"en": "February"
+	},
+	"du732": {
+		"zh-cn": "三月",
+		"en": "March"
+	},
+	"fc7h2": {
+		"zh-cn": "四月",
+		"en": "April"
+	},
+	"dxis2": {
+		"zh-cn": "五月",
+		"en": "May"
+	},
+	"eeyj2": {
+		"zh-cn": "六月",
+		"en": "June"
+	},
+	"du1x2": {
+		"zh-cn": "七月",
+		"en": "July"
+	},
+	"eewt2": {
+		"zh-cn": "八月",
+		"en": "August"
+	},
+	"dw7f2": {
+		"zh-cn": "九月",
+		"en": "September"
+	},
+	"eq5j2": {
+		"zh-cn": "十月",
+		"en": "October"
+	},
+	"cktu13": {
+		"zh-cn": "十一月",
+		"en": "November"
+	},
+	"ckx6l3": {
+		"zh-cn": "十二月",
+		"en": "December"
+	},
+	"g1trbs6": {
+		"zh-cn": "没有日志数据",
+		"en": "No log data"
+	},
+	"3k300t6": {
+		"zh-cn": "请选择客户端",
+		"en": "Please select client"
+	},
+	"7ifhqq6": {
+		"zh-cn": "请输入模块名",
+		"en": "Please enter module name"
+	},
+	"klusvs7": {
+		"zh-cn": "请输入接口描述",
+		"en": "Please enter API description"
+	},
+	"ff7dx27": {
+		"zh-cn": "请输入请求方式",
+		"en": "Please enter request method"
+	},
+	"ff9wgs7": {
+		"zh-cn": "请输入请求地址",
+		"en": "Please enter request URL"
+	},
+	"l0vpk3": {
+		"zh-cn": "请求体",
+		"en": "Request Body"
+	},
+	"7ddjlt6": {
+		"zh-cn": "请输入请求体",
+		"en": "Please enter request body"
+	},
+	"euq7ra8": {
+		"zh-cn": "请输入响应状态码",
+		"en": "Please enter response status code"
+	},
+	"cvob03": {
+		"zh-cn": "响应体",
+		"en": "Response Body"
+	},
+	"7lir0d6": {
+		"zh-cn": "请输入响应体",
+		"en": "Please enter response body"
+	},
+	"cdl4f84": {
+		"zh-cn": "异常信息",
+		"en": "Exception Info"
+	},
+	"l5hwfn7": {
+		"zh-cn": "请输入异常信息",
+		"en": "Please enter exception info"
+	},
+	"cd0ag54": {
+		"zh-cn": "开始日期",
+		"en": "Start Date"
+	},
+	"gfhy2u4": {
+		"zh-cn": "结束日期",
+		"en": "End Date"
+	},
+	"i1y32": {
+		"zh-cn": "昵称",
+		"en": "Nickname"
+	},
+	"j01h4b6": {
+		"zh-cn": "昵称不能为空",
+		"en": "Nickname cannot be empty"
+	},
+	"gjqm6z7": {
+		"zh-cn": "请输入菜单名称",
+		"en": "Please enter menu name"
+	},
+	"6q6nsce": {
+		"zh-cn": "长度在 2 到 20 个字符",
+		"en": "Length between 2 and 20 characters"
+	},
+	"f50z8l7": {
+		"zh-cn": "请输入路由地址",
+		"en": "Please enter route address"
+	},
+	"nanbia6": {
+		"zh-cn": "输入权限标识",
+		"en": "Enter permission identifier"
+	},
+	"jvs2g77": {
+		"zh-cn": "请输入权限名称",
+		"en": "Please enter permission name"
+	},
+	"jvokln7": {
+		"zh-cn": "请输入权限标识",
+		"en": "Please enter permission identifier"
+	},
+	"ie21ma4": {
+		"zh-cn": "路由地址",
+		"en": "Route Address"
+	},
+	"dmm4ac1m": {
+		"zh-cn": "一级菜单：以 / 开头的绝对路径（如 /dashboard）\n二级及以下：相对路径（如 console、user）",
+		"en": "Top-level menu: absolute path starting with / (e.g., /dashboard)\nSecond-level and below: relative path (e.g., console, user)"
+	},
+	"pmi8zam": {
+		"zh-cn": "如：/dashboard 或 console",
+		"en": "e.g., /dashboard or console"
+	},
+	"fhwj7h6": {
+		"zh-cn": "如：User",
+		"en": "e.g., User"
+	},
+	"lghidf1o": {
+		"zh-cn": "一级父级菜单：填写 /index/index\n具体页面：填写组件路径（如 /system/user）\n目录菜单：留空",
+		"en": "Top-level parent menu: fill in /index/index\nSpecific page: fill in component path (e.g., /system/user)\nDirectory menu: leave empty"
+	},
+	"1ftuwbi": {
+		"zh-cn": "如：/system/user 或留空",
+		"en": "e.g., /system/user or leave empty"
+	},
+	"fd8p2": {
+		"zh-cn": "图标",
+		"en": "Icon"
+	},
+	"w1yvije": {
+		"zh-cn": "如：ri:user-line",
+		"en": "e.g., ri:user-line"
+	},
+	"hxen9p4": {
+		"zh-cn": "角色权限",
+		"en": "Role Permissions"
+	},
+	"rbwslb1c": {
+		"zh-cn": "仅用于前端权限模式：配置角色标识（如 R_SUPER、R_ADMIN）\n后端权限模式：无需配置",
+		"en": "Only for frontend permission mode: configure role identifiers (e.g., R_SUPER, R_ADMIN)\nBackend permission mode: no configuration needed"
+	},
+	"h78rsyk": {
+		"zh-cn": "输入角色标识后按回车，如：R_SUPER",
+		"en": "Enter role identifier and press Enter, e.g., R_SUPER"
+	},
+	"gzewae4": {
+		"zh-cn": "菜单排序",
+		"en": "Menu Order"
+	},
+	"bug60p4": {
+		"zh-cn": "外部链接",
+		"en": "External Link"
+	},
+	"d8kvew4": {
+		"zh-cn": "文本徽章",
+		"en": "Text Badge"
+	},
+	"bzovyk9": {
+		"zh-cn": "如：New、Hot",
+		"en": "e.g., New, Hot"
+	},
+	"ek3jn44": {
+		"zh-cn": "激活路径",
+		"en": "Active Path"
+	},
+	"gyr9ww1a": {
+		"zh-cn": "用于详情页等隐藏菜单，指定高亮显示的父级菜单路径\n例如：用户详情页高亮显示\"用户管理\"菜单",
+		"en": "For hidden menus like detail pages, specify the parent menu path to highlight\nExample: Highlight \"User Management\" menu on user detail page"
+	},
+	"tezzt8e": {
+		"zh-cn": "如：/system/user",
+		"en": "e.g., /system/user"
+	},
+	"d8pu5s4": {
+		"zh-cn": "是否启用",
+		"en": "Enabled"
+	},
+	"jv1bsi4": {
+		"zh-cn": "页面缓存",
+		"en": "Page Cache"
+	},
+	"jjvqt44": {
+		"zh-cn": "隐藏菜单",
+		"en": "Hide Menu"
+	},
+	"d8p94u4": {
+		"zh-cn": "是否内嵌",
+		"en": "Embedded"
+	},
+	"degxa74": {
+		"zh-cn": "显示徽章",
+		"en": "Show Badge"
+	},
+	"bcursn4": {
+		"zh-cn": "固定标签",
+		"en": "Fixed Tab"
+	},
+	"dn628m4": {
+		"zh-cn": "标签隐藏",
+		"en": "Hide Tab"
+	},
+	"anwcs44": {
+		"zh-cn": "全屏页面",
+		"en": "Fullscreen Page"
+	},
+	"dnayeo4": {
+		"zh-cn": "权限名称",
+		"en": "Permission Name"
+	},
+	"1r47v3a": {
+		"zh-cn": "如：新增、编辑、删除",
+		"en": "e.g., Add, Edit, Delete"
+	},
+	"8p3ex6h": {
+		"zh-cn": "如：add、edit、delete",
+		"en": "e.g., add, edit, delete"
+	},
+	"dndg164": {
+		"zh-cn": "权限排序",
+		"en": "Permission Order"
+	},
+	"htfu2": {
+		"zh-cn": "新建",
+		"en": "New"
+	},
+	"h4sv2": {
+		"zh-cn": "成功",
+		"en": "Success"
+	},
+	"hs6m2": {
+		"zh-cn": "新增",
+		"en": "Add"
+	},
+	"saih5ac": {
+		"zh-cn": "表单校验失败，请检查输入",
+		"en": "Form validation failed, please check input"
+	},
+	"adj5w64": {
+		"zh-cn": "上级菜单",
+		"en": "Parent Menu"
+	},
+	"u64y8d7": {
+		"zh-cn": "请选择上级菜单",
+		"en": "Please select parent menu"
+	},
+	"6do1ix8": {
+		"zh-cn": "菜单类型不能为空",
+		"en": "Menu type cannot be empty"
+	},
+	"is6gk8": {
+		"zh-cn": "菜单名称不能为空",
+		"en": "Menu name cannot be empty"
+	},
+	"ie1p9h4": {
+		"zh-cn": "路由名称",
+		"en": "Route Name"
+	},
+	"gzct4y4": {
+		"zh-cn": "菜单图标",
+		"en": "Menu Icon"
+	},
+	"lsuh03": {
+		"zh-cn": "重定向",
+		"en": "Redirect"
+	},
+	"dqkb4k5": {
+		"zh-cn": "重定向地址",
+		"en": "Redirect Address"
+	},
+	"j7jc1j4": {
+		"zh-cn": "链接地址",
+		"en": "Link Address"
+	},
+	"m8o4w1a": {
+		"zh-cn": "外链/内嵌时链接地址",
+		"en": "Link address for external link/embed"
+	},
+	"d917x24": {
+		"zh-cn": "是否隐藏",
+		"en": "Hidden"
+	},
+	"qce72": {
+		"zh-cn": "隐藏",
+		"en": "Hide"
+	},
+	"c5wjw3": {
+		"zh-cn": "不隐藏",
+		"en": "Show"
+	},
+	"d8wzp84": {
+		"zh-cn": "是否缓存",
+		"en": "Cache"
+	},
+	"m46d2": {
+		"zh-cn": "缓存",
+		"en": "Cache"
+	},
+	"c1oc23": {
+		"zh-cn": "不缓存",
+		"en": "No Cache"
+	},
+	"d8q67r4": {
+		"zh-cn": "是否固定",
+		"en": "Fixed"
+	},
+	"faow2": {
+		"zh-cn": "固定",
+		"en": "Fixed"
+	},
+	"buuul3": {
+		"zh-cn": "不固定",
+		"en": "Not Fixed"
+	},
+	"edlz2": {
+		"zh-cn": "内嵌",
+		"en": "Embed"
+	},
+	"btxro3": {
+		"zh-cn": "不内嵌",
+		"en": "No Embed"
+	},
+	"eymx2": {
+		"zh-cn": "启用",
+		"en": "Enable"
+	},
+	"buism3": {
+		"zh-cn": "不启用",
+		"en": "Disabled"
+	},
+	"i8znc14": {
+		"zh-cn": "访问日志",
+		"en": "Access Log"
+	},
+	"d97ftc4": {
+		"zh-cn": "日志时间",
+		"en": "Log Time"
+	},
+	"deexj34": {
+		"zh-cn": "显示名称",
+		"en": "Display Name"
+	},
+	"da8ngf4": {
+		"zh-cn": "方法名称",
+		"en": "Method Name"
+	},
+	"i5m5lg4": {
+		"zh-cn": "账号名称",
+		"en": "Account Name"
+	},
+	"1rkhj4": {
+		"zh-cn": "IP地址",
+		"en": "IP Address"
+	},
+	"fcd7wj4": {
+		"zh-cn": "登录地点",
+		"en": "Login Location"
+	},
+	"m37b2": {
+		"zh-cn": "经度",
+		"en": "Longitude"
+	},
+	"m2d62": {
+		"zh-cn": "纬度",
+		"en": "Latitude"
+	},
+	"goai73": {
+		"zh-cn": "浏览器",
+		"en": "Browser"
+	},
+	"d1xjg34": {
+		"zh-cn": "操作系统",
+		"en": "Operating System"
+	},
+	"gde3i58": {
+		"zh-cn": "确定要清空日志?",
+		"en": "Confirm to clear logs?"
+	},
+	"edyzqc4": {
+		"zh-cn": "清空成功",
+		"en": "Clear successful"
+	},
+	"39ol5y6": {
+		"zh-cn": "访问者热力图",
+		"en": "Visitor Heatmap"
+	},
+	"fy1g2": {
+		"zh-cn": "失败",
+		"en": "Failed"
+	},
+	"mchr2": {
+		"zh-cn": "耗时",
+		"en": "Duration"
+	},
+	"dgbihy6": {
+		"zh-cn": "耗时>?MS",
+		"en": "Duration > ? MS"
+	},
+	"f2uw9c5": {
+		"zh-cn": " 热力图 ",
+		"en": " Heatmap "
+	},
+	"h9ea34": {
+		"zh-cn": " 清空 ",
+		"en": " Clear "
+	},
+	"6mnzbz6": {
+		"zh-cn": "开发接口身份",
+		"en": "Development API Identity"
+	},
+	"ibvsnl4": {
+		"zh-cn": "身份标识",
+		"en": "Identity Identifier"
+	},
+	"gfbz2": {
+		"zh-cn": "密钥",
+		"en": "Secret Key"
+	},
+	"o6fi5z6": {
+		"zh-cn": "绑定用户账号",
+		"en": "Bound User Account"
+	},
+	"nlab4s6": {
+		"zh-cn": "绑定租户名称",
+		"en": "Bound Tenant Name"
+	},
+	"sf35oz8": {
+		"zh-cn": "添加开放接口身份",
+		"en": "Add Open API Identity"
+	},
+	"4xma158": {
+		"zh-cn": "编辑开放接口身份",
+		"en": "Edit Open API Identity"
+	},
+	"pxp7f0c": {
+		"zh-cn": "确定删除开放接口身份：【",
+		"en": "Confirm delete open API identity: ["
+	},
+	"ljrfq4": {
+		"zh-cn": " 说明 ",
+		"en": " Description "
+	},
+	"f6rffk4": {
+		"zh-cn": "生成签名",
+		"en": "Generate Signature"
+	},
+	"58u9up8": {
+		"zh-cn": "身份标识不能为空",
+		"en": "Identity identifier cannot be empty"
+	},
+	"4q8tld6": {
+		"zh-cn": "密钥不能为空",
+		"en": "Secret key cannot be empty"
+	},
+	"f6mdyo4": {
+		"zh-cn": "生成密钥",
+		"en": "Generate Secret Key"
+	},
+	"gdtza94": {
+		"zh-cn": "绑定租户",
+		"en": "Bind Tenant"
+	},
+	"d33amn8": {
+		"zh-cn": "绑定租户不能为空",
+		"en": "Bind tenant cannot be empty"
+	},
+	"gdt6ew4": {
+		"zh-cn": "绑定用户",
+		"en": "Bind User"
+	},
+	"gbkoqg8": {
+		"zh-cn": "绑定用户不能为空",
+		"en": "Bind user cannot be empty"
+	},
+	"adeejr4": {
+		"zh-cn": "上级机构",
+		"en": "Parent Organization"
+	},
+	"u606vy7": {
+		"zh-cn": "请选择上级机构",
+		"en": "Please select parent organization"
+	},
+	"dgag7h4": {
+		"zh-cn": "机构名称",
+		"en": "Organization Name"
+	},
+	"n77xul8": {
+		"zh-cn": "机构名称不能为空",
+		"en": "Organization name cannot be empty"
+	},
+	"dghrcl4": {
+		"zh-cn": "机构编码",
+		"en": "Organization Code"
+	},
+	"odw0578": {
+		"zh-cn": "机构编码不能为空",
+		"en": "Organization code cannot be empty"
+	},
+	"lzs42": {
+		"zh-cn": "级别",
+		"en": "Level"
+	},
+	"dgh4ze4": {
+		"zh-cn": "机构类型",
+		"en": "Organization Type"
+	},
+	"lb5z2": {
+		"zh-cn": "禁用",
+		"en": "Disable"
+	},
+	"a9wnkx4": {
+		"zh-cn": "三方账号",
+		"en": "Third-party Account"
+	},
+	"c9r4zx4": {
+		"zh-cn": "平台类型",
+		"en": "Platform Type"
+	},
+	"fm6z2": {
+		"zh-cn": "头像",
+		"en": "Avatar"
+	},
+	"gt0k2": {
+		"zh-cn": "性别",
+		"en": "Gender"
+	},
+	"ctufzt4": {
+		"zh-cn": "手机号码",
+		"en": "Mobile Number"
+	},
+	"fb4g2": {
+		"zh-cn": "地址",
+		"en": "Address"
+	},
+	"6c91446": {
+		"zh-cn": "编辑三方账号",
+		"en": "Edit Third-party Account"
+	},
+	"s3qfspa": {
+		"zh-cn": "确定删除三方账号：【",
+		"en": "Confirm delete third-party account: ["
+	},
+	"cen9u64": {
+		"zh-cn": "微信昵称",
+		"en": "WeChat Nickname"
+	},
+	"ui3x1j7": {
+		"zh-cn": " 微信公众号 ",
+		"en": " WeChat Official Account "
+	},
+	"w0qwv47": {
+		"zh-cn": " 微信小程序 ",
+		"en": " WeChat Mini Program "
+	},
+	"g8t454": {
+		"zh-cn": " 未知 ",
+		"en": " Unknown "
+	},
+	"n5j1": {
+		"zh-cn": "男",
+		"en": "Male"
+	},
+	"ho31": {
+		"zh-cn": "女",
+		"en": "Female"
+	},
+	"dghqq54": {
+		"zh-cn": "机构组织",
+		"en": "Organization"
+	},
+	"e7zgpb4": {
+		"zh-cn": "添加机构",
+		"en": "Add Organization"
+	},
+	"gmkwlh4": {
+		"zh-cn": "编辑机构",
+		"en": "Edit Organization"
+	},
+	"bkw2dv4": {
+		"zh-cn": "复制机构",
+		"en": "Copy Organization"
+	},
+	"ol97t06": {
+		"zh-cn": "确认删除机构",
+		"en": "Confirm delete organization"
+	},
+	"iftp2": {
+		"zh-cn": "查询",
+		"en": "Search"
+	},
+	"phz52": {
+		"zh-cn": "重置",
+		"en": "Reset"
+	},
+	"avb5xn4": {
+		"zh-cn": "全部展开",
+		"en": "Expand All"
+	},
+	"avc62w4": {
+		"zh-cn": "全部折叠",
+		"en": "Collapse All"
+	},
+	"cqnlf3": {
+		"zh-cn": "发布者",
+		"en": "Publisher"
+	},
+	"ayuphs4": {
+		"zh-cn": "发布时间",
+		"en": "Publish Time"
+	},
+	"yggje66": {
+		"zh-cn": "添加通知公告",
+		"en": "Add Notification/Announcement"
+	},
+	"223zvo6": {
+		"zh-cn": "编辑通知公告",
+		"en": "Edit Notification/Announcement"
+	},
+	"gsaw27a": {
+		"zh-cn": "确定删除通知公告：【",
+		"en": "Confirm delete notification/announcement: ["
+	},
+	"jejmk79": {
+		"zh-cn": "确定发布通知公告【",
+		"en": "Confirm publish notification/announcement ["
+	},
+	"p19jhi7": {
+		"zh-cn": "】，不可撤销?",
+		"en": "], irreversible?"
+	},
+	"aytobl4": {
+		"zh-cn": "发布成功",
+		"en": "Publish successful"
+	},
+	"e656s3": {
+		"zh-cn": "已发布",
+		"en": "Published"
+	},
+	"fir5o3": {
+		"zh-cn": "未发布",
+		"en": "Unpublished"
+	},
+	"erte2": {
+		"zh-cn": "发布",
+		"en": "Publish"
+	},
+	"likox4": {
+		"zh-cn": " 详情 ",
+		"en": " Details "
+	},
+	"83ldczb": {
+		"zh-cn": "请正确编写 C# 代码",
+		"en": "Please write correct C# code"
+	},
+	"cx7bwy4": {
+		"zh-cn": "插件信息",
+		"en": "Plugin Information"
+	},
+	"aygjsx4": {
+		"zh-cn": "功能名称",
+		"en": "Function Name"
+	},
+	"n4vbv58": {
+		"zh-cn": "功能名称不能为空",
+		"en": "Function name cannot be empty"
+	},
+	"11vase5": {
+		"zh-cn": "C# 代码",
+		"en": "C# Code"
+	},
+	"f1ow2": {
+		"zh-cn": "发送",
+		"en": "Send"
+	},
+	"f7jne3": {
+		"zh-cn": "收件人",
+		"en": "Recipient"
+	},
+	"rjkimj6": {
+		"zh-cn": "上级行政Id",
+		"en": "Parent Administrative ID"
+	},
+	"krcl3va": {
+		"zh-cn": "上级行政Id不能为空",
+		"en": "Parent administrative ID cannot be empty"
+	},
+	"tpezndh": {
+		"zh-cn": "上级行政Id或上级行政代码或默认0",
+		"en": "Parent administrative ID or parent administrative code, or default 0"
+	},
+	"hm48c64": {
+		"zh-cn": "行政名称",
+		"en": "Administrative Name"
+	},
+	"sdotru8": {
+		"zh-cn": "行政名称不能为空",
+		"en": "Administrative name cannot be empty"
+	},
+	"hm3cc14": {
+		"zh-cn": "行政代码",
+		"en": "Administrative Code"
+	},
+	"mleuyn8": {
+		"zh-cn": "行政代码不能为空",
+		"en": "Administrative code cannot be empty"
+	},
+	"em7x2": {
+		"zh-cn": "区号",
+		"en": "Area Code"
+	},
+	"p6kpuz8": {
+		"zh-cn": "努力同步中...",
+		"en": "Syncing..."
+	},
+	"f6n3fk4": {
+		"zh-cn": "生成成功",
+		"en": "Generation successful"
+	},
+	"dhg3b3": {
+		"zh-cn": "天地图",
+		"en": "Tianditu"
+	},
+	"xmaxbu7": {
+		"zh-cn": "区划名称或编码",
+		"en": "Division Name or Code"
+	},
+	"mnqp0qb": {
+		"zh-cn": "区划名称或编码不能为空",
+		"en": "Division name or code cannot be empty"
+	},
+	"gih1n87": {
+		"zh-cn": "下级行政区级数",
+		"en": "Subordinate Division Level"
+	},
+	"44cng48": {
+		"zh-cn": "不返回下级行政区",
+		"en": "Do not return subordinate divisions"
+	},
+	"jioq2p8": {
+		"zh-cn": "返回下一级行政区",
+		"en": "Return next level divisions"
+	},
+	"iyw4pp8": {
+		"zh-cn": "返回下两级行政区",
+		"en": "Return next two levels divisions"
+	},
+	"jdqkqg8": {
+		"zh-cn": "返回下三级行政区",
+		"en": "Return next three levels divisions"
+	},
+	"igal3l4": {
+		"zh-cn": "输入密钥",
+		"en": "Enter Secret Key"
+	},
+	"girikm4": {
+		"zh-cn": "职位管理",
+		"en": "Position Management"
+	},
+	"giktdw4": {
+		"zh-cn": "职位名称",
+		"en": "Position Name"
+	},
+	"gis4j04": {
+		"zh-cn": "职位编码",
+		"en": "Position Code"
+	},
+	"girh3l4": {
+		"zh-cn": "职位类别",
+		"en": "Position Category"
+	},
+	"bix7oa4": {
+		"zh-cn": "在职人数",
+		"en": "Current Employees"
+	},
+	"aabmc64": {
+		"zh-cn": "人员明细",
+		"en": "Personnel Details"
+	},
+	"e83lfq4": {
+		"zh-cn": "添加职位",
+		"en": "Add Position"
+	},
+	"gmp1bw4": {
+		"zh-cn": "编辑职位",
+		"en": "Edit Position"
+	},
+	"bl074a4": {
+		"zh-cn": "复制职位",
+		"en": "Copy Position"
+	},
+	"oldcjf6": {
+		"zh-cn": "确认删除职位",
+		"en": "Confirm delete position"
+	},
+	"g3ge2": {
+		"zh-cn": "导出",
+		"en": "Export"
+	},
+	"afwb804": {
+		"zh-cn": "下载模板",
+		"en": "Download Template"
+	},
+	"yrk0lm5": {
+		"zh-cn": "人员明细 ",
+		"en": "Personnel Details "
+	},
+	"fqmy2": {
+		"zh-cn": "姓名",
+		"en": "Full Name"
+	},
+	"icraqmf": {
+		"zh-cn": "将文件拖到此处，或【点击上传】",
+		"en": "Drag file here, or [Click to Upload]"
+	},
+	"cr2dpn4": {
+		"zh-cn": "打印信息",
+		"en": "Print Information"
+	},
+	"ai9edl4": {
+		"zh-cn": "修改时间",
+		"en": "Modification Time"
+	},
+	"sjdqo06": {
+		"zh-cn": "添加打印模板",
+		"en": "Add Print Template"
+	},
+	"3uysui6": {
+		"zh-cn": "编辑打印模板",
+		"en": "Edit Print Template"
+	},
+	"bkv2mw4": {
+		"zh-cn": "复制成功",
+		"en": "Copy successful"
+	},
+	"b9mfkxa": {
+		"zh-cn": "确定删除打印模板：【",
+		"en": "Confirm delete print template: ["
+	},
+	"dtgrr54": {
+		"zh-cn": "模板名称",
+		"en": "Template Name"
+	},
+	"agiwnt4": {
+		"zh-cn": "保存模板",
+		"en": "Save Template"
+	},
+	"f2tvjj8": {
+		"zh-cn": "模板名称不能为空",
+		"en": "Template name cannot be empty"
+	},
+	"cr9x2l4": {
+		"zh-cn": "打印类型",
+		"en": "Print Type"
+	},
+	"iy9aek5": {
+		"zh-cn": "浏览器打印",
+		"en": "Browser Print"
+	},
+	"g11b5j5": {
+		"zh-cn": "客户端打印",
+		"en": "Client Print"
+	},
+	"9fpibm7": {
+		"zh-cn": "客户端服务地址",
+		"en": "Client Service Address"
+	},
+	"cr32gb4": {
+		"zh-cn": "打印参数",
+		"en": "Print Parameters"
+	},
+	"krzyek7": {
+		"zh-cn": "请输入打印参数",
+		"en": "Please enter print parameters"
+	},
+	"ncxgks8": {
+		"zh-cn": "职位名称不能为空",
+		"en": "Position name cannot be empty"
+	},
+	"32nek8": {
+		"zh-cn": "职位编码不能为空",
+		"en": "Position code cannot be empty"
+	},
+	"dl7xi3": {
+		"zh-cn": "天津市",
+		"en": "Tianjin"
+	},
+	"u60lzmi": {
+		"zh-cn": "请正确输入高德地图开发者 Key 值",
+		"en": "Please enter the correct AMap Developer Key"
+	},
+	"n9i1wz6": {
+		"zh-cn": "高德开发平台",
+		"en": "AMap Developer Platform"
+	},
+	"nxw7afq": {
+		"zh-cn": " 此操作会更新行政区划表所有数据，请慎重操作！！！ ",
+		"en": " This operation will update all data in the administrative division table, please operate with caution!!! "
+	},
+	"wx4o7sa": {
+		"zh-cn": "高德地图开发者Key",
+		"en": "AMap Developer Key"
+	},
+	"4kppw8e": {
+		"zh-cn": "高德地图开发者Key不能为空",
+		"en": "AMap Developer Key cannot be empty"
+	},
+	"qnj5tcs": {
+		"zh-cn": "查询关键字（行政区名称、citycode、adcode）",
+		"en": "Search Keyword (division name, citycode, adcode)"
+	},
+	"1yrh295": {
+		"zh-cn": "查询关键字",
+		"en": "Search Keyword"
+	},
+	"ldnpt8c": {
+		"zh-cn": "行政区级数（不支持村级）",
+		"en": "Division Level (village level not supported)"
+	},
+	"m7c8vk5": {
+		"zh-cn": "行政区级数",
+		"en": "Division Level"
+	},
+	"u4enyr9": {
+		"zh-cn": "国家地名信息库数据",
+		"en": "National Place Name Database Data"
+	},
+	"cxetiw4": {
+		"zh-cn": "接口说明",
+		"en": "API Description"
+	},
+	"ru014yl": {
+		"zh-cn": "指定区划代码 (0或不输入，导入全部数据)",
+		"en": "Specify Division Code (0 or empty to import all data)"
+	},
+	"cnq0sp6": {
+		"zh-cn": "指定区划代码",
+		"en": "Specify Division Code"
+	},
+	"hymp3ls": {
+		"zh-cn": "行政区级数（最大查询深度，最多支持2级深度，不支持村级）",
+		"en": "Administrative Division Level (Max query depth: 2 levels, village level not supported)"
+	},
+	"hxb80z4": {
+		"zh-cn": "角色名称",
+		"en": "Role Name"
+	},
+	"xnzawj8": {
+		"zh-cn": "角色名称不能为空",
+		"en": "Role name cannot be empty"
+	},
+	"hxij634": {
+		"zh-cn": "角色编码",
+		"en": "Role Code"
+	},
+	"dx4n398": {
+		"zh-cn": "角色编码不能为空",
+		"en": "Role code cannot be empty"
+	},
+	"crzuss7": {
+		"zh-cn": "动态程序集名称",
+		"en": "Dynamic Assembly Name"
+	},
+	"qm1o8y6": {
+		"zh-cn": "添加动态插件",
+		"en": "Add Dynamic Plugin"
+	},
+	"5sav9k6": {
+		"zh-cn": "编辑动态插件",
+		"en": "Edit Dynamic Plugin"
+	},
+	"77fb1fa": {
+		"zh-cn": "确定删除动态插件：【",
+		"en": "Confirm delete dynamic plugin: ["
+	},
+	"7vsb7fb": {
+		"zh-cn": "设置角色接口黑名单 【",
+		"en": "Set role API blacklist ["
+	},
+	"dr9p17j": {
+		"zh-cn": "非超管角色禁止授权系统核心模块接口资源",
+		"en": "Non-admin roles are prohibited from authorizing system core module API resources"
+	},
+	"11vzx85": {
+		"zh-cn": "API路由",
+		"en": "API Route"
+	},
+	"8jv7ud9": {
+		"zh-cn": "行政区域数据错误！",
+		"en": "Administrative region data error!"
+	},
+	"jv765f8": {
+		"zh-cn": "努力生成中...",
+		"en": "Generating..."
+	},
+	"9ntzurs": {
+		"zh-cn": " 只会更新和新增组织架构，不会删除已有的组织架构数据！ ",
+		"en": " Will only update and add organizational structure, will not delete existing organizational structure data! "
+	},
+	"iky9454": {
+		"zh-cn": "选择层级",
+		"en": "Select Level"
+	},
+	"2em1us5": {
+		"zh-cn": "请选择层级",
+		"en": "Please select level"
+	},
+	"flrstw7": {
+		"zh-cn": "请输入角色名称",
+		"en": "Please enter role name"
+	},
+	"flkhos7": {
+		"zh-cn": "请输入角色编码",
+		"en": "Please enter role code"
+	},
+	"5b1slre": {
+		"zh-cn": "长度在 2 到 50 个字符",
+		"en": "Length between 2 and 50 characters"
+	},
+	"flozzq7": {
+		"zh-cn": "请输入角色描述",
+		"en": "Please enter role description"
+	},
+	"d76ha54": {
+		"zh-cn": "新增成功",
+		"en": "Add successful"
+	},
+	"ai8d7e4": {
+		"zh-cn": "修改成功",
+		"en": "Modification successful"
+	},
+	"d7di6m4": {
+		"zh-cn": "新增角色",
+		"en": "Add Role"
+	},
+	"gmqxqz4": {
+		"zh-cn": "编辑角色",
+		"en": "Edit Role"
+	},
+	"heqc2": {
+		"zh-cn": "提交",
+		"en": "Submit"
+	},
+	"muu7e95": {
+		"zh-cn": "报表数据源",
+		"en": "Report Data Source"
+	},
+	"gmhmyj5": {
+		"zh-cn": "数据库类型",
+		"en": "Database Type"
+	},
+	"785aik5": {
+		"zh-cn": "连接字符串",
+		"en": "Connection String"
+	},
+	"usq1ue7": {
+		"zh-cn": "添加报表数据源",
+		"en": "Add Report Data Source"
+	},
+	"ub5yus7": {
+		"zh-cn": "编辑报表数据源",
+		"en": "Edit Report Data Source"
+	},
+	"efhx5d5": {
+		"zh-cn": "确定删除？",
+		"en": "Confirm deletion?"
+	},
+	"o5pc2": {
+		"zh-cn": "角色",
+		"en": "Role"
+	},
+	"d7s98v4": {
+		"zh-cn": "数据范围",
+		"en": "Data Scope"
+	},
+	"d8pfvk4": {
+		"zh-cn": "是否内置",
+		"en": "Built-in"
+	},
+	"fs66d74": {
+		"zh-cn": "租户名称",
+		"en": "Tenant Name"
+	},
+	"e85hut4": {
+		"zh-cn": "添加角色",
+		"en": "Add Role"
+	},
+	"olf8yi6": {
+		"zh-cn": "确认删除角色",
+		"en": "Confirm delete role"
+	},
+	"p6vucf6": {
+		"zh-cn": "确认复制角色",
+		"en": "Confirm copy role"
+	},
+	"avcqke4": {
+		"zh-cn": "全部数据",
+		"en": "All Data"
+	},
+	"wlp4yq8": {
+		"zh-cn": "本部门及以下数据",
+		"en": "Current Department and Below"
+	},
+	"3vvdg65": {
+		"zh-cn": "本部门数据",
+		"en": "Current Department Data"
+	},
+	"xtjdwv5": {
+		"zh-cn": "仅本人数据",
+		"en": "Personal Data Only"
+	},
+	"mmp4475": {
+		"zh-cn": "自定义数据",
+		"en": "Custom Data"
+	},
+	"czozjo4": {
+		"zh-cn": "授权菜单",
+		"en": "Authorize Menu"
+	},
+	"czjwft4": {
+		"zh-cn": "授权数据",
+		"en": "Authorize Data"
+	},
+	"g834vv5": {
+		"zh-cn": "字段黑名单",
+		"en": "Field Blacklist"
+	},
+	"pc81lx5": {
+		"zh-cn": "接口黑名单",
+		"en": "API Blacklist"
+	},
+	"czqkjw4": {
+		"zh-cn": "授权账号",
+		"en": "Authorize Account"
+	},
+	"8oyoyz9": {
+		"zh-cn": "数据库类型不能为空",
+		"en": "Database type cannot be empty"
+	},
+	"hl6ft89": {
+		"zh-cn": "连接字符串不能为空",
+		"en": "Connection string cannot be empty"
+	},
+	"6y2lsra": {
+		"zh-cn": "编辑时置空则不更新值",
+		"en": "Leave empty during edit to keep current value"
+	},
+	"av5v0z4": {
+		"zh-cn": "区域信息",
+		"en": "Region Information"
+	},
+	"xeardp6": {
+		"zh-cn": "添加行政区域",
+		"en": "Add Administrative Region"
+	},
+	"zy7v76": {
+		"zh-cn": "编辑行政区域",
+		"en": "Edit Administrative Region"
+	},
+	"7gd4w2a": {
+		"zh-cn": "确定删除行政区域：【",
+		"en": "Confirm delete administrative region: ["
+	},
+	"rj570a6": {
+		"zh-cn": "同步高德地图",
+		"en": "Sync with AMap"
+	},
+	"brosmv9": {
+		"zh-cn": "同步天地图行政区划",
+		"en": "Sync Tianditu Administrative Divisions"
+	},
+	"tvvdai9": {
+		"zh-cn": "同步国家地名信息库",
+		"en": "Sync National Place Name Database"
+	},
+	"a474ox6": {
+		"zh-cn": "菜单选择有误",
+		"en": "Menu selection error"
+	},
+	"uci7jlb": {
+		"zh-cn": "生成/更新系统组织架构",
+		"en": "Generate/Update System Organization Structure"
+	},
+	"cm2kle5": {
+		"zh-cn": "同步天地图",
+		"en": "Sync Tianditu"
+	},
+	"9z4sa49": {
+		"zh-cn": "同步民政部行政区划",
+		"en": "Sync Ministry of Civil Affairs Administrative Divisions"
+	},
+	"pwt0at7": {
+		"zh-cn": " 从云端同步 ",
+		"en": " Sync from Cloud "
+	},
+	"bcgo0u8": {
+		"zh-cn": " 生成组织架构 ",
+		"en": " Generate Organization Structure "
+	},
+	"ym8qjqa": {
+		"zh-cn": "授权角色数据范围 【",
+		"en": "Authorized Role Data Scope ["
+	},
+	"dga7234": {
+		"zh-cn": "机构列表",
+		"en": "Organization List"
+	},
+	"q9eckp6": {
+		"zh-cn": "权限保存成功",
+		"en": "Permissions saved successfully"
+	},
+	"nmsf8rg": {
+		"zh-cn": "已输出选中数据到控制台，共选中 ",
+		"en": "Selected data output to console, total selected "
+	},
+	"cneo14": {
+		"zh-cn": " 个节点",
+		"en": " nodes"
+	},
+	"gzftwm4": {
+		"zh-cn": "菜单权限",
+		"en": "Menu Permissions"
+	},
+	"pqzigv6": {
+		"zh-cn": "获取选中数据",
+		"en": "Get Selected Data"
+	},
+	"avcxhd4": {
+		"zh-cn": "全部收起",
+		"en": "Collapse All"
+	},
+	"b147f74": {
+		"zh-cn": "取消全选",
+		"en": "Deselect All"
+	},
+	"avjzb44": {
+		"zh-cn": "全部选择",
+		"en": "Select All"
+	},
+	"e32z2": {
+		"zh-cn": "保存",
+		"en": "Save"
+	},
+	"g6pdv08": {
+		"zh-cn": "请选择使用分类！",
+		"en": "Please select usage category!"
+	},
+	"xc8y5x7": {
+		"zh-cn": "请选择格式化！",
+		"en": "Please select formatting!"
+	},
+	"7bcvhp8": {
+		"zh-cn": "请选择重置方式！",
+		"en": "Please select reset method!"
+	},
+	"k5hxtv7": {
+		"zh-cn": "请输入最小值！",
+		"en": "Please enter minimum value!"
+	},
+	"k5x9ij7": {
+		"zh-cn": "请输入最大值！",
+		"en": "Please enter maximum value!"
+	},
+	"gytlu64": {
+		"zh-cn": "获取成功",
+		"en": "Retrieval successful"
+	},
+	"e911r3": {
+		"zh-cn": "序列号",
+		"en": "Serial Number"
+	},
+	"7k5e9m6": {
+		"zh-cn": "请输入序列号",
+		"en": "Please enter serial number"
+	},
+	"aij0ce4": {
+		"zh-cn": "使用分类",
+		"en": "Usage Category"
+	},
+	"emut2": {
+		"zh-cn": "分类",
+		"en": "Category"
+	},
+	"ko8l53": {
+		"zh-cn": "表达式",
+		"en": "Expression"
+	},
+	"ch3lew12": {
+		"zh-cn": "表达式样例：R{yyyy}{MM}{dd}{HH}{mm}{ss}{SEQ}",
+		"en": "Expression example: R{yyyy}{MM}{dd}{HH}{mm}{ss}{SEQ}"
+	},
+	"fot854": {
+		"zh-cn": " 插槽 ",
+		"en": " Slot "
+	},
+	"fj7rh3": {
+		"zh-cn": "最小值",
+		"en": "Minimum"
+	},
+	"7iv7jw6": {
+		"zh-cn": "请输入最小值",
+		"en": "Please enter minimum value"
+	},
+	"fipyt3": {
+		"zh-cn": "最大值",
+		"en": "Maximum"
+	},
+	"7ivpck6": {
+		"zh-cn": "请输入最大值",
+		"en": "Please enter maximum value"
+	},
+	"ixf6zl4": {
+		"zh-cn": "重置间隔",
+		"en": "Reset Interval"
+	},
+	"2j8ot65": {
+		"zh-cn": "请输入排序",
+		"en": "Please enter order"
+	},
+	"2jaeja5": {
+		"zh-cn": "请输入备注",
+		"en": "Please enter remarks"
+	},
+	"hxe0v54": {
+		"zh-cn": "角色描述",
+		"en": "Role Description"
+	},
+	"hxganf4": {
+		"zh-cn": "角色状态",
+		"en": "Role Status"
+	},
+	"2eief25": {
+		"zh-cn": "请选择状态",
+		"en": "Please select status"
+	},
+	"ar7uqh4": {
+		"zh-cn": "创建日期",
+		"en": "Creation Date"
+	},
+	"x307s27": {
+		"zh-cn": "请选择日期范围",
+		"en": "Please select date range"
+	},
+	"po31": {
+		"zh-cn": "至",
+		"en": "to"
+	},
+	"dyl72": {
+		"zh-cn": "今日",
+		"en": "Today"
+	},
+	"dl4oop4": {
+		"zh-cn": "最近一周",
+		"en": "Last 7 Days"
+	},
+	"4znkgj5": {
+		"zh-cn": "最近一个月",
+		"en": "Last 30 Days"
+	},
+	"f2552": {
+		"zh-cn": "合计",
+		"en": "Total"
+	},
+	"d0e92h4": {
+		"zh-cn": "报表查看",
+		"en": "Report View"
+	},
+	"eeeyuj5": {
+		"zh-cn": "确定导出?",
+		"en": "Confirm export?"
+	},
+	"efepu4": {
+		"zh-cn": " 导出 ",
+		"en": " Export "
+	},
+	"giyis3": {
+		"zh-cn": "流水号",
+		"en": "Serial Number"
+	},
+	"sc55o55": {
+		"zh-cn": "当前序列号",
+		"en": "Current Sequence No."
+	},
+	"fl3fk3": {
+		"zh-cn": "有效期",
+		"en": "Validity Period"
+	},
+	"eps3dr5": {
+		"zh-cn": "添加流水号",
+		"en": "Add Serial Number"
+	},
+	"i94q3t5": {
+		"zh-cn": "编辑流水号",
+		"en": "Edit Serial Number"
+	},
+	"j0duba7": {
+		"zh-cn": "确认删除流水号",
+		"en": "Confirm delete serial number"
+	},
+	"48ksr88": {
+		"zh-cn": " 接口压测参数 ",
+		"en": " API Stress Test Parameters "
+	},
+	"zq12t8": {
+		"zh-cn": "请求地址不能为空",
+		"en": "Request URL cannot be empty"
+	},
+	"fk90tt8": {
+		"zh-cn": "请求方式不能为空",
+		"en": "Request method cannot be empty"
+	},
+	"b01dk24": {
+		"zh-cn": "压测轮数",
+		"en": "Number of Test Rounds"
+	},
+	"tpainm8": {
+		"zh-cn": "压测轮数不能为空",
+		"en": "Number of test rounds cannot be empty"
+	},
+	"e0nsue5": {
+		"zh-cn": "每轮请求数",
+		"en": "Requests per Round"
+	},
+	"tvzv129": {
+		"zh-cn": "每轮请求数不能为空",
+		"en": "Requests per round cannot be empty"
+	},
+	"btf33n5": {
+		"zh-cn": "最大并发量",
+		"en": "Max Concurrency"
+	},
+	"ciodcuc": {
+		"zh-cn": "请求头(Headers)",
+		"en": "Request Headers"
+	},
+	"crd9b3": {
+		"zh-cn": "参数名",
+		"en": "Parameter Name"
+	},
+	"crci63": {
+		"zh-cn": "参数值",
+		"en": "Parameter Value"
+	},
+	"xdpgxz9": {
+		"zh-cn": "请求体(Body)",
+		"en": "Request Body"
+	},
+	"otsx1ba": {
+		"zh-cn": "路径参数(Path)",
+		"en": "Path Parameters"
+	},
+	"sr988ub": {
+		"zh-cn": "查询参数(Query)",
+		"en": "Query Parameters"
+	},
+	"jw8no28": {
+		"zh-cn": " 系统更新日志 ",
+		"en": " System Update Log "
+	},
+	"ou06q5e": {
+		"zh-cn": "密码已修改，请重新登录系统！",
+		"en": "Password has been changed, please log in again!"
+	},
+	"r2psvc8": {
+		"zh-cn": "两次密码不一致！",
+		"en": "Passwords do not match!"
+	},
+	"ai7i2u4": {
+		"zh-cn": "修改密码",
+		"en": "Change Password"
+	},
+	"ux2rmm12": {
+		"zh-cn": "密码安全策略：必须包含大小写字母、数字和特殊字符的组合，长度在6-16之间。",
+		"en": "Password security policy: must contain a mix of uppercase letters, lowercase letters, numbers, and special characters, length between 6-16."
+	},
+	"cdc5hx4": {
+		"zh-cn": "当前密码",
+		"en": "Current Password"
+	},
+	"i3pilh8": {
+		"zh-cn": "当前密码不能为空",
+		"en": "Current password cannot be empty"
+	},
+	"fcgq33": {
+		"zh-cn": "新密码",
+		"en": "New Password"
+	},
+	"vcj2dh7": {
+		"zh-cn": "新密码不能为空",
+		"en": "New password cannot be empty"
+	},
+	"frqaup4": {
+		"zh-cn": "确认密码",
+		"en": "Confirm Password"
+	},
+	"fscv544": {
+		"zh-cn": "租户类型",
+		"en": "Tenant Type"
+	},
+	"e1q3wo8": {
+		"zh-cn": "租户类型不能为空",
+		"en": "Tenant type cannot be empty"
+	},
+	"22aki4": {
+		"zh-cn": "ID隔离",
+		"en": "ID Isolation"
+	},
+	"ekyuy3": {
+		"zh-cn": "库隔离",
+		"en": "Database Isolation"
+	},
+	"cs5cfc4": {
+		"zh-cn": "所属机构",
+		"en": "Organization"
+	},
+	"ky6bw58": {
+		"zh-cn": "租户名称不能为空",
+		"en": "Tenant name cannot be empty"
+	},
+	"fw5os34": {
+		"zh-cn": "租管账号",
+		"en": "Tenant Admin Account"
+	},
+	"uwrxoj8": {
+		"zh-cn": "租管账号不能为空",
+		"en": "Tenant admin account cannot be empty"
+	},
+	"fvwyik4": {
+		"zh-cn": "租管姓名",
+		"en": "Tenant Admin Name"
+	},
+	"a1c3zo8": {
+		"zh-cn": "租管姓名不能为空",
+		"en": "Tenant admin name cannot be empty"
+	},
+	"kpc82": {
+		"zh-cn": "电话",
+		"en": "Phone"
+	},
+	"8y7ewy8": {
+		"zh-cn": "电话号码不能为空",
+		"en": "Phone number cannot be empty"
+	},
+	"padf2": {
+		"zh-cn": "邮箱",
+		"en": "Email"
+	},
+	"gdo4af4": {
+		"zh-cn": "绑定域名",
+		"en": "Bound Domain"
+	},
+	"ikg3cm4": {
+		"zh-cn": "过期时间",
+		"en": "Expiration Time"
+	},
+	"f6ukdq4": {
+		"zh-cn": "用户数量",
+		"en": "User Count"
+	},
+	"b60xda6": {
+		"zh-cn": " 用户数量 ",
+		"en": " User Count "
+	},
+	"mw0fhod": {
+		"zh-cn": "空或者0表示用户数量不限制",
+		"en": "Empty or 0 means unlimited user count"
+	},
+	"yi3key5": {
+		"zh-cn": "从库连接串",
+		"en": "Slave Database Connection String"
+	},
+	"vnh1wm7": {
+		"zh-cn": " 从库连接串 ",
+		"en": " Slave DB Connection String "
+	},
+	"ebemat2e": {
+		"zh-cn": "格式：[{\"HitRate\":10, \"ConnectionString\":\"xxx\"},{\"HitRate\":10, \"ConnectionString\":\"xxx\"}]",
+		"en": "Format: [{\"HitRate\":10, \"ConnectionString\":\"xxx\"},{\"HitRate\":10, \"ConnectionString\":\"xxx\"}]"
+	},
+	"fs5bs64": {
+		"zh-cn": "租户信息",
+		"en": "Tenant Information"
+	},
+	"e82ltp4": {
+		"zh-cn": "添加租户",
+		"en": "Add Tenant"
+	},
+	"gmo1pv4": {
+		"zh-cn": "编辑租户",
+		"en": "Edit Tenant"
+	},
+	"yudnz28": {
+		"zh-cn": "确定删除租户：【",
+		"en": "Confirm delete tenant: ["
+	},
+	"877ek3e": {
+		"zh-cn": "确定创建/更新租户数据库：【",
+		"en": "Confirm create/update tenant database: ["
+	},
+	"379crkc": {
+		"zh-cn": "创建/更新租户数据库成功",
+		"en": "Create/update tenant database successful"
+	},
+	"8vp7xwd": {
+		"zh-cn": "确定创建/更新租户数据：【",
+		"en": "Confirm create/update tenant data: ["
+	},
+	"dunn81b": {
+		"zh-cn": "创建/更新租户数据成功",
+		"en": "Create/update tenant data successful"
+	},
+	"kuohmm8": {
+		"zh-cn": "租户状态设置成功",
+		"en": "Tenant status set successfully"
+	},
+	"bvqllu8": {
+		"zh-cn": "确定重置密码：【",
+		"en": "Confirm reset password: ["
+	},
+	"z05ndh8": {
+		"zh-cn": "密码重置成功为：",
+		"en": "Password reset successful to: "
+	},
+	"lw01owc": {
+		"zh-cn": "确定同步所有租户数据库?",
+		"en": "Confirm to synchronize all tenant databases?"
+	},
+	"b1twyw4": {
+		"zh-cn": "同步成功",
+		"en": "Synchronization successful"
+	},
+	"gpkj3j4": {
+		"zh-cn": "联系电话",
+		"en": "Contact Phone"
+	},
+	"xzpe3pb": {
+		"zh-cn": " 同步所有租户数据库 ",
+		"en": " Sync All Tenant Databases "
+	},
+	"gahy4t4": {
+		"zh-cn": "系统图标",
+		"en": "System Icon"
+	},
+	"fs9o7r4": {
+		"zh-cn": "租户标识",
+		"en": "Tenant Identifier"
+	},
+	"fs6m9y4": {
+		"zh-cn": "租户域名",
+		"en": "Tenant Domain"
+	},
+	"bz1f03": {
+		"zh-cn": "主标题",
+		"en": "Main Title"
+	},
+	"cl7a83": {
+		"zh-cn": "副标题",
+		"en": "Subtitle"
+	},
+	"dzxgnk4": {
+		"zh-cn": "水印内容",
+		"en": "Watermark Content"
+	},
+	"eupj9x4": {
+		"zh-cn": "版权说明",
+		"en": "Copyright Statement"
+	},
+	"z10pj46": {
+		"zh-cn": "ICP备案号",
+		"en": "ICP License No."
+	},
+	"gme9us5": {
+		"zh-cn": "数据库连接",
+		"en": "Database Connection"
+	},
+	"acdarw4": {
+		"zh-cn": "从库连接",
+		"en": "Slave Database Connection"
+	},
+	"ix54os4": {
+		"zh-cn": "重置密码",
+		"en": "Reset Password"
+	},
+	"j6fvl78": {
+		"zh-cn": " 创建租户数据 ",
+		"en": " Create Tenant Data "
+	},
+	"j5lz6c8": {
+		"zh-cn": " 创建租户库表 ",
+		"en": " Create Tenant Database Tables "
+	},
+	"8apt9w6": {
+		"zh-cn": " 授权菜单 ",
+		"en": " Authorize Menu "
+	},
+	"vps2t77": {
+		"zh-cn": " 接口黑名单 ",
+		"en": " API Blacklist "
+	},
+	"vgymtu6": {
+		"zh-cn": "系统更新日志",
+		"en": "System Update Log"
+	},
+	"1m4f558": {
+		"zh-cn": "添加系统更新日志",
+		"en": "Add System Update Log"
+	},
+	"p3lasz8": {
+		"zh-cn": "编辑系统更新日志",
+		"en": "Edit System Update Log"
+	},
+	"lbtwqgc": {
+		"zh-cn": "确定删除系统更新日志：【",
+		"en": "Confirm delete system update log: ["
+	},
+	"7grhuz6": {
+		"zh-cn": "请输入用户名",
+		"en": "Please enter username"
+	},
+	"7ji3y96": {
+		"zh-cn": "请输入手机号",
+		"en": "Please enter mobile number"
+	},
+	"47h4yzb": {
+		"zh-cn": "请输入正确的手机号格式",
+		"en": "Please enter a valid mobile number format"
+	},
+	"2elmsl5": {
+		"zh-cn": "请选择性别",
+		"en": "Please select gender"
+	},
+	"2eea3t5": {
+		"zh-cn": "请选择角色",
+		"en": "Please select roles"
+	},
+	"e7ygyc4": {
+		"zh-cn": "添加成功",
+		"en": "Add successful"
+	},
+	"deua4r4": {
+		"zh-cn": "更新成功",
+		"en": "Update successful"
+	},
+	"e81syc4": {
+		"zh-cn": "添加用户",
+		"en": "Add User"
+	},
+	"gmn8ui4": {
+		"zh-cn": "编辑用户",
+		"en": "Edit User"
+	},
+	"hmxge3": {
+		"zh-cn": "用户名",
+		"en": "Username"
+	},
+	"ewbd43": {
+		"zh-cn": "手机号",
+		"en": "Mobile Number"
+	},
+	"fiqf2": {
+		"zh-cn": "在线",
+		"en": "Online"
+	},
+	"leg42": {
+		"zh-cn": "离线",
+		"en": "Offline"
+	},
+	"gody2": {
+		"zh-cn": "异常",
+		"en": "Exception"
+	},
+	"jcbc2": {
+		"zh-cn": "注销",
+		"en": "Logout"
+	},
+	"2j0utw5": {
+		"zh-cn": "请输入邮箱",
+		"en": "Please enter email"
+	},
+	"d9knle4": {
+		"zh-cn": "方案名称",
+		"en": "Scheme Name"
+	},
+	"s8ejr28": {
+		"zh-cn": "方案名称不能为空",
+		"en": "Scheme name cannot be empty"
+	},
+	"km7eqe4": {
+		"zh-cn": "默认机构",
+		"en": "Default Organization"
+	},
+	"hcy926": {
+		"zh-cn": "机构不能为空",
+		"en": "Organization cannot be empty"
+	},
+	"kmdfvw4": {
+		"zh-cn": "默认角色",
+		"en": "Default Role"
+	},
+	"yzlo9c6": {
+		"zh-cn": "角色不能为空",
+		"en": "Role cannot be empty"
+	},
+	"kmbjgt4": {
+		"zh-cn": "默认职位",
+		"en": "Default Position"
+	},
+	"vbql1t6": {
+		"zh-cn": "职位不能为空",
+		"en": "Position cannot be empty"
+	},
+	"hxmd424": {
+		"zh-cn": "角色集合",
+		"en": "Role Collection"
+	},
+	"gfjm2": {
+		"zh-cn": "工号",
+		"en": "Employee ID"
+	},
+	"i5sudd4": {
+		"zh-cn": "账号类型",
+		"en": "Account Type"
+	},
+	"e85t1y4": {
+		"zh-cn": "添加账号",
+		"en": "Add Account"
+	},
+	"gmr8y44": {
+		"zh-cn": "编辑账号",
+		"en": "Edit Account"
+	},
+	"bl2eqi4": {
+		"zh-cn": "复制账号",
+		"en": "Copy Account"
+	},
+	"td3viz8": {
+		"zh-cn": "账号状态设置成功",
+		"en": "Account status set successfully"
+	},
+	"8pnsm58": {
+		"zh-cn": "解除登录锁定成功",
+		"en": "Login lock removed successfully"
+	},
+	"i7ej2": {
+		"zh-cn": "未知",
+		"en": "Unknown"
+	},
+	"fschw3": {
+		"zh-cn": "未说明",
+		"en": "Not Specified"
+	},
+	"7z3p2n5": {
+		"zh-cn": "系统管理员",
+		"en": "System Administrator"
+	},
+	"divpbx4": {
+		"zh-cn": "普通账号",
+		"en": "General Account"
+	},
+	"dx1a2": {
+		"zh-cn": "会员",
+		"en": "Member"
+	},
+	"eae82": {
+		"zh-cn": "其他",
+		"en": "Other"
+	},
+	"i0u4pm4": {
+		"zh-cn": "解除锁定",
+		"en": "Unlock"
+	},
+	"9dn8ov7": {
+		"zh-cn": "确定进行退款：",
+		"en": "Confirm refund: "
+	},
+	"8o1e529": {
+		"zh-cn": "元？请输入退款理由",
+		"en": "yuan? Please enter refund reason"
+	},
+	"xm0wce7": {
+		"zh-cn": "】退款申请成功",
+		"en": "] Refund application successful"
+	},
+	"b175ep4": {
+		"zh-cn": "取消操作",
+		"en": "Cancel Operation"
+	},
+	"kuwys3": {
+		"zh-cn": "订单号",
+		"en": "Order No."
+	},
+	"7djicl6": {
+		"zh-cn": "请输入订单号",
+		"en": "Please enter order number"
+	},
+	"ujtwqc7": {
+		"zh-cn": "请选择创建时间",
+		"en": "Please select creation time"
+	},
+	"tl22n56": {
+		"zh-cn": "添加模拟数据",
+		"en": "Add Mock Data"
+	},
+	"8rq8kt5": {
+		"zh-cn": "商户订单号",
+		"en": "Merchant Order No."
+	},
+	"k1apqd5": {
+		"zh-cn": "支付订单号",
+		"en": "Payment Order No."
+	},
+	"pn1o2": {
+		"zh-cn": "金额",
+		"en": "Amount"
+	},
+	"efu644": {
+		"zh-cn": " 完成 ",
+		"en": " Completed "
+	},
+	"m5zeq4": {
+		"zh-cn": " 退款 ",
+		"en": " Refund "
+	},
+	"dx7srx5": {
+		"zh-cn": " 未支付 ",
+		"en": " Unpaid "
+	},
+	"dvw95e5": {
+		"zh-cn": " 未完成 ",
+		"en": " Incomplete "
+	},
+	"jask224": {
+		"zh-cn": "附加信息",
+		"en": "Additional Info"
+	},
+	"a7c0hj4": {
+		"zh-cn": "业务类型",
+		"en": "Business Type"
+	},
+	"byjphe4": {
+		"zh-cn": "完成时间",
+		"en": "Completion Time"
+	},
+	"a6qeqq4": {
+		"zh-cn": "业务ID",
+		"en": "Business ID"
+	},
+	"ehpnl97": {
+		"zh-cn": " 付款二维码 ",
+		"en": " Payment QR Code "
+	},
+	"dlvmo44": {
+		"zh-cn": "查看退款",
+		"en": "View Refund"
+	},
+	"awonqr4": {
+		"zh-cn": "全额退款",
+		"en": "Full Refund"
+	},
+	"ejix2": {
+		"zh-cn": "刷新",
+		"en": "Refresh"
+	},
+	"7c5zgh8": {
+		"zh-cn": " 添加模拟数据 ",
+		"en": " Add Mock Data "
+	},
+	"b40v0e4": {
+		"zh-cn": "商品名称",
+		"en": "Product Name"
+	},
+	"8gvbw28": {
+		"zh-cn": "商品名称不能为空",
+		"en": "Product name cannot be empty"
+	},
+	"l5gsdb5": {
+		"zh-cn": "金额(分)",
+		"en": "Amount (cents)"
+	},
+	"sddntd9": {
+		"zh-cn": "金额(分)不能为空",
+		"en": "Amount (cents) cannot be empty"
+	},
+	"cbaf2v8": {
+		"zh-cn": "填数字,单位是分",
+		"en": "Enter number, unit is cent"
+	},
+	"nsyq6s6": {
+		"zh-cn": " 退款信息 ",
+		"en": " Refund Information "
+	},
+	"8qz55k5": {
+		"zh-cn": "商户退款号",
+		"en": "Merchant Refund No."
+	},
+	"ilyr4v4": {
+		"zh-cn": "退款原因",
+		"en": "Refund Reason"
+	},
+	"l9o82": {
+		"zh-cn": "租户",
+		"en": "Tenant"
+	},
+	"2g8auj6": {
+		"zh-cn": "增加注册方案",
+		"en": "Add Registration Scheme"
+	},
+	"2j7r3m6": {
+		"zh-cn": "编辑注册方案",
+		"en": "Edit Registration Scheme"
+	},
+	"l8eghf8": {
+		"zh-cn": "确认删除注册方案",
+		"en": "Confirm delete registration scheme"
+	},
+	"unwsxa8": {
+		"zh-cn": "时钟原子组件演示",
+		"en": "Clock Atomic Component Demo"
+	},
+	"cde1so4": {
+		"zh-cn": "当前时间",
+		"en": "Current Time"
+	},
+	"ri4viw6": {
+		"zh-cn": " 当前时间 ",
+		"en": " Current Time "
+	},
+	"2jaekd5": {
+		"zh-cn": "请输入姓名",
+		"en": "Please enter name"
+	},
+	"d219f3": {
+		"zh-cn": "复 制",
+		"en": "Copy"
+	},
+	"dd30184": {
+		"zh-cn": "日程演示",
+		"en": "Schedule Demo"
+	},
+	"c7un3t6": {
+		"zh-cn": " 我的日程 ",
+		"en": " My Schedule "
+	},
+	"tu736d6": {
+		"zh-cn": " 添加日程 ",
+		"en": " Add Schedule "
+	},
+	"anvjiw5": {
+		"zh-cn": " 上个月 ",
+		"en": " Previous Month "
+	},
+	"cj1vl4": {
+		"zh-cn": " 今天 ",
+		"en": " Today "
+	},
+	"anw6if5": {
+		"zh-cn": " 下个月 ",
+		"en": " Next Month "
+	},
+	"y437xq8": {
+		"zh-cn": "点个星星支持一下",
+		"en": "Star to support"
+	},
+	"a168o25": {
+		"zh-cn": "请分配角色",
+		"en": "Please assign roles"
+	},
+	"blh1h04": {
+		"zh-cn": "基础信息",
+		"en": "Basic Information"
+	},
+	"t9m19g8": {
+		"zh-cn": "账号名称不能为空",
+		"en": "Account name cannot be empty"
+	},
+	"k2phxl8": {
+		"zh-cn": "手机号码不能为空",
+		"en": "Mobile number cannot be empty"
+	},
+	"euib7b8": {
+		"zh-cn": "真实姓名不能为空",
+		"en": "Real name cannot be empty"
+	},
+	"yv1sq78": {
+		"zh-cn": "账号类型不能为空",
+		"en": "Account type cannot be empty"
+	},
+	"asvc814": {
+		"zh-cn": "入职日期",
+		"en": "Date of Employment"
+	},
+	"n6pohk8": {
+		"zh-cn": "所属机构不能为空",
+		"en": "Organization cannot be empty"
+	},
+	"djt803": {
+		"zh-cn": "域账号",
+		"en": "Domain Account"
+	},
+	"jcbxr84": {
+		"zh-cn": "附属机构",
+		"en": "Affiliated Organizations"
+	},
+	"2t5pba6": {
+		"zh-cn": "增加附属机构",
+		"en": "Add Affiliated Organization"
+	},
+	"nbdvv0d": {
+		"zh-cn": "具有相应组织机构的数据权限",
+		"en": "Has data permissions for corresponding organizations"
+	},
+	"dcv57g4": {
+		"zh-cn": "暂无数据",
+		"en": "No data available"
+	},
+	"hxdr4r4": {
+		"zh-cn": "角色授权",
+		"en": "Role Authorization"
+	},
+	"flh7p3": {
+		"zh-cn": "未授权",
+		"en": "Unauthorized"
+	},
+	"e8v8t3": {
+		"zh-cn": "已授权",
+		"en": "Authorized"
+	},
+	"dlna2b4": {
+		"zh-cn": "档案信息",
+		"en": "Profile Information"
+	},
+	"hyqi6d4": {
+		"zh-cn": "证件类型",
+		"en": "ID Type"
+	},
+	"lahjj3": {
+		"zh-cn": "身份证",
+		"en": "ID Card"
+	},
+	"hef72": {
+		"zh-cn": "护照",
+		"en": "Passport"
+	},
+	"cky643": {
+		"zh-cn": "出生证",
+		"en": "Birth Certificate"
+	},
+	"n7o6ir6": {
+		"zh-cn": "港澳台通行证",
+		"en": "Mainland Travel Permit for HK/Macau/Taiwan"
+	},
+	"3d5d8m6": {
+		"zh-cn": "外国人居留证",
+		"en": "Foreigner Residence Permit"
+	},
+	"hyjshr4": {
+		"zh-cn": "证件号码",
+		"en": "ID Number"
+	},
+	"atvjsv4": {
+		"zh-cn": "出生日期",
+		"en": "Date of Birth"
+	},
+	"gxw02": {
+		"zh-cn": "年龄",
+		"en": "Age"
+	},
+	"ixum2": {
+		"zh-cn": "民族",
+		"en": "Ethnicity"
+	},
+	"dxiexs4": {
+		"zh-cn": "毕业学校",
+		"en": "Graduation School"
+	},
+	"d5ra224": {
+		"zh-cn": "文化程度",
+		"en": "Education Level"
+	},
+	"g5rr2": {
+		"zh-cn": "小学",
+		"en": "Primary School"
+	},
+	"ee9c2": {
+		"zh-cn": "初中",
+		"en": "Junior High School"
+	},
+	"diy01t4": {
+		"zh-cn": "普通高中",
+		"en": "Regular High School"
+	},
+	"ctg97k4": {
+		"zh-cn": "技工学校",
+		"en": "Technical School"
+	},
+	"gihgzr4": {
+		"zh-cn": "职业教育",
+		"en": "Vocational Education"
+	},
+	"giqalf4": {
+		"zh-cn": "职业高中",
+		"en": "Vocational High School"
+	},
+	"adeti24": {
+		"zh-cn": "中等专科",
+		"en": "Secondary Specialized School"
+	},
+	"bmkxod4": {
+		"zh-cn": "大学专科",
+		"en": "Associate Degree"
+	},
+	"bmp7d04": {
+		"zh-cn": "大学本科",
+		"en": "Bachelor's Degree"
+	},
+	"f00tq15": {
+		"zh-cn": "硕士研究生",
+		"en": "Master's Degree"
+	},
+	"hj4z5g5": {
+		"zh-cn": "博士研究生",
+		"en": "Doctoral Degree"
+	},
+	"d8drra4": {
+		"zh-cn": "政治面貌",
+		"en": "Political Status"
+	},
+	"armtzq4": {
+		"zh-cn": "办公电话",
+		"en": "Office Phone"
+	},
+	"4sia515": {
+		"zh-cn": "紧急联系人",
+		"en": "Emergency Contact"
+	},
+	"kn62gr5": {
+		"zh-cn": "联系人电话",
+		"en": "Contact Phone"
+	},
+	"kn0o8z5": {
+		"zh-cn": "联系人地址",
+		"en": "Contact Address"
+	},
+	"jfldyia": {
+		"zh-cn": "项目特色以及文档链接",
+		"en": "Project Features and Documentation Links"
+	},
+	"j0fg2": {
+		"zh-cn": "欢迎",
+		"en": "Welcome"
+	},
+	"gxswk4": {
+		"zh-cn": " 欢迎 ",
+		"en": " Welcome "
+	},
+	"b6essr5": {
+		"zh-cn": "欢迎使用 ",
+		"en": "Welcome to "
+	},
+	"tmiudng": {
+		"zh-cn": "左侧菜单可展开收起，支持多级嵌套",
+		"en": "Left menu can be expanded/collapsed, supports multi-level nesting"
+	},
+	"ie9712d": {
+		"zh-cn": "顶部可切换主题、语言和布局",
+		"en": "Top bar can switch themes, languages, and layouts"
+	},
+	"e197s4a": {
+		"zh-cn": "更多功能等待您的探索",
+		"en": "More features await your exploration"
+	},
+	"dloe0y4": {
+		"zh-cn": "查看文档",
+		"en": "View Docs"
+	},
+	"df1fj54": {
+		"zh-cn": "更新记录",
+		"en": "Update Records"
+	},
+	"cypf748": {
+		"zh-cn": "当前项目更新记录",
+		"en": "Current Project Update Records"
+	},
+	"4wzy9r6": {
+		"zh-cn": " 更新记录 ",
+		"en": " Update Records "
+	},
+	"lrmwt3": {
+		"zh-cn": "重命名",
+		"en": "Rename"
+	},
+	"wsypz06": {
+		"zh-cn": "后端连接失败",
+		"en": "Backend connection failed"
+	},
+	"7hzsvy9": {
+		"zh-cn": "正在准备思考...",
+		"en": "Preparing to think..."
+	},
+	"pp33mv6": {
+		"zh-cn": "切换模型失败",
+		"en": "Switch model failed"
+	},
+	"bktvvh4": {
+		"zh-cn": "复制失败",
+		"en": "Copy failed"
+	},
+	"j686i86": {
+		"zh-cn": "浏览器不支持",
+		"en": "Browser not supported"
+	},
+	"wuehzu9": {
+		"zh-cn": "确定删除聊天记录：",
+		"en": "Confirm delete chat history: "
+	},
+	"o6902": {
+		"zh-cn": "警告",
+		"en": "Warning"
+	},
+	"5j9p7t8": {
+		"zh-cn": "删除历史记录失败",
+		"en": "Failed to delete history"
+	},
+	"u4t3ke8": {
+		"zh-cn": "获取模型列表失败",
+		"en": "Failed to get model list"
+	},
+	"d896uh4": {
+		"zh-cn": "新建聊天",
+		"en": "New Chat"
+	},
+	"cskxuv4": {
+		"zh-cn": "折叠聊天",
+		"en": "Collapse Chat"
+	},
+	"dgtijm4": {
+		"zh-cn": "智能聊天",
+		"en": "Smart Chat"
+	},
+	"c1s1pm4": {
+		"zh-cn": "展开聊天",
+		"en": "Expand Chat"
+	},
+	"adipu94": {
+		"zh-cn": "你好, ",
+		"en": "Hello, "
+	},
+	"ob6nfd": {
+		"zh-cn": " 有什么可以帮到你的吗？ ",
+		"en": " How can I help you? "
+	},
+	"cczfyp4": {
+		"zh-cn": "开始思考",
+		"en": "Start Thinking"
+	},
+	"ep0873": {
+		"zh-cn": "思考中",
+		"en": "Thinking"
+	},
+	"cnm0ay4": {
+		"zh-cn": "思考完成",
+		"en": "Thinking Complete"
+	},
+	"cnlue24": {
+		"zh-cn": "思考失败",
+		"en": "Thinking Failed"
+	},
+	"127acha": {
+		"zh-cn": "请输入您的问题...",
+		"en": "Please enter your question..."
+	},
+	"e9jehn4": {
+		"zh-cn": "深度思考",
+		"en": "Deep Think"
+	},
+	"in1ck4": {
+		"zh-cn": " 确定 ",
+		"en": " Confirm "
+	},
+	"juf8en4": {
+		"zh-cn": "页面 \"",
+		"en": "Page \""
+	},
+	"6bku26a": {
+		"zh-cn": "\" 已在新窗口中打开",
+		"en": "\" opened in a new window"
+	},
+	"k3ll846": {
+		"zh-cn": "立即前往体验",
+		"en": "Experience Now"
+	},
+	"ol1n7s9": {
+		"zh-cn": "温度0℃,湿度0%",
+		"en": "Temp 0°C, Humidity 0%"
+	},
+	"xxa654d": {
+		"zh-cn": "|超出重连接次数，停止重试",
+		"en": "| Exceeded reconnection attempts, stopping retry"
+	},
+	"ej5upm7": {
+		"zh-cn": "|连接服务成功",
+		"en": "| Connection successful"
+	},
+	"octhdy6": {
+		"zh-cn": "|发生错误：",
+		"en": "| Error occurred: "
+	},
+	"adplds5": {
+		"zh-cn": "更新时间:",
+		"en": "Update time: "
+	},
+	"gkz0d3": {
+		"zh-cn": "温度:",
+		"en": "Temp: "
+	},
+	"ci3z865": {
+		"zh-cn": "℃,湿度:",
+		"en": "°C, Humidity: "
+	},
+	"feiqn18": {
+		"zh-cn": "|发布消息错误.",
+		"en": "| Publish message error."
+	},
+	"5ok4mk8": {
+		"zh-cn": "尚未连接到服务!",
+		"en": "Not connected to service yet!"
+	},
+	"flqsk47": {
+		"zh-cn": "|连接已断开.",
+		"en": "| Connection disconnected."
+	},
+	"4zvvpc": {
+		"zh-cn": "MQTTX在线测试客户端",
+		"en": "MQTTX Online Test Client"
+	},
+	"c0qg4aj": {
+		"zh-cn": "连接参数(Configuration)",
+		"en": "Connection Configuration"
+	},
+	"obx9xw8": {
+		"zh-cn": "协议|主机|端口",
+		"en": "Protocol|Host|Port"
+	},
+	"q3pjskg": {
+		"zh-cn": "标识(Client ID)唯一性",
+		"en": "Client ID Uniqueness"
+	},
+	"yof84kc": {
+		"zh-cn": "账号(Username)",
+		"en": "Username"
+	},
+	"lhs82pc": {
+		"zh-cn": "密码(Password)",
+		"en": "Password"
+	},
+	"wco664f": {
+		"zh-cn": "设备包名(Regpacket)",
+		"en": "Device Package Name"
+	},
+	"anxh0kj": {
+		"zh-cn": "共享传感器(dhtRegpacket)",
+		"en": "Shared Sensor"
+	},
+	"mgeo6ne": {
+		"zh-cn": "已连接(Connected)",
+		"en": "Connected"
+	},
+	"ggrilcb": {
+		"zh-cn": "连接(Connect)",
+		"en": "Connect"
+	},
+	"g1jku0g": {
+		"zh-cn": " 断开(Disconnect) ",
+		"en": " Disconnect "
+	},
+	"h0ojdod": {
+		"zh-cn": "订阅(Subscribe)",
+		"en": "Subscribe"
+	},
+	"vxaq2qb": {
+		"zh-cn": "订阅主题(Topic)",
+		"en": "Subscribe Topic"
+	},
+	"b1zwha9": {
+		"zh-cn": "订阅质量(QoS)",
+		"en": "Subscribe QoS"
+	},
+	"v1vaqw6": {
+		"zh-cn": "0 至多一次",
+		"en": "0 At most once"
+	},
+	"uke1jm6": {
+		"zh-cn": "1 至少一次",
+		"en": "1 At least once"
+	},
+	"yffkkv6": {
+		"zh-cn": "2 仅仅一次",
+		"en": "2 Exactly once"
+	},
+	"fyxmjgf": {
+		"zh-cn": "已订阅(Subscribed)",
+		"en": "Subscribed"
+	},
+	"5zjhbmh": {
+		"zh-cn": " 取消(Unsubscribe) ",
+		"en": " Unsubscribe "
+	},
+	"1b3e40b": {
+		"zh-cn": "发布(Publish)",
+		"en": "Publish"
+	},
+	"fd49cdb": {
+		"zh-cn": "发布主题(Topic)",
+		"en": "Publish Topic"
+	},
+	"1wjpdv9": {
+		"zh-cn": "发布质量(QoS)",
+		"en": "Publish QoS"
+	},
+	"ax5ml2c": {
+		"zh-cn": "发布保留(Retain)",
+		"en": "Publish Retain"
+	},
+	"w94psk9": {
+		"zh-cn": "false 不保留",
+		"en": "false Do not retain"
+	},
+	"usuo9j8": {
+		"zh-cn": "true 不保留",
+		"en": "true Retain"
+	},
+	"jk1lhld": {
+		"zh-cn": "操作指令(Payload)",
+		"en": "Payload"
+	},
+	"ikz54t4": {
+		"zh-cn": "选择指令",
+		"en": "Select Command"
+	},
+	"evfkrs4": {
+		"zh-cn": "状态查询",
+		"en": "Status Query"
+	},
+	"avc6ml4": {
+		"zh-cn": "全部打开",
+		"en": "All On"
+	},
+	"av9m564": {
+		"zh-cn": "全部关闭",
+		"en": "All Off"
+	},
+	"aff2qq4": {
+		"zh-cn": "一路开关",
+		"en": "Switch 1"
+	},
+	"ahwgwm4": {
+		"zh-cn": "二路开关",
+		"en": "Switch 2"
+	},
+	"afktmh4": {
+		"zh-cn": "三路开关",
+		"en": "Switch 3"
+	},
+	"bjmm074": {
+		"zh-cn": "四路开关",
+		"en": "Switch 4"
+	},
+	"rc8mq8d": {
+		"zh-cn": " 发布(Publish) ",
+		"en": " Publish "
+	},
+	"4th4mw8": {
+		"zh-cn": "点击清空历史记录",
+		"en": "Click to clear history"
+	},
+	"6ns8irb": {
+		"zh-cn": "接收(Receive)",
+		"en": "Receive"
+	},
+	"czsl0g4": {
+		"zh-cn": "接收次数",
+		"en": "Receive Count"
+	},
+	"h7sa2": {
+		"zh-cn": "收 ",
+		"en": "Rx "
+	},
+	"xa27dj7": {
+		"zh-cn": "设备已工作时长",
+		"en": "Device Uptime"
+	},
+	"otu2": {
+		"zh-cn": " 秒",
+		"en": " seconds"
+	},
+	"aw6h554": {
+		"zh-cn": "关闭一路",
+		"en": "Switch 1 Off"
+	},
+	"eod62": {
+		"zh-cn": "关闭",
+		"en": "Close"
+	},
+	"csra2k4": {
+		"zh-cn": "打开一路",
+		"en": "Switch 1 On"
+	},
+	"h8ul2": {
+		"zh-cn": "打开",
+		"en": "On"
+	},
+	"aw6khp4": {
+		"zh-cn": "关闭二路",
+		"en": "Switch 2 Off"
+	},
+	"csrdf44": {
+		"zh-cn": "打开二路",
+		"en": "Switch 2 On"
+	},
+	"aw6hcw4": {
+		"zh-cn": "关闭三路",
+		"en": "Switch 3 Off"
+	},
+	"csraab4": {
+		"zh-cn": "打开三路",
+		"en": "Switch 3 On"
+	},
+	"aw7zda4": {
+		"zh-cn": "关闭四路",
+		"en": "Switch 4 Off"
+	},
+	"csssap4": {
+		"zh-cn": "打开四路",
+		"en": "Switch 4 On"
+	},
+	"cp02xa6": {
+		"zh-cn": "四路全部关闭",
+		"en": "All 4 Off"
+	},
+	"eakr2": {
+		"zh-cn": "全关",
+		"en": "All Off"
+	},
+	"cp2nep6": {
+		"zh-cn": "四路全部打开",
+		"en": "All 4 On"
+	},
+	"ed942": {
+		"zh-cn": "全开",
+		"en": "All On"
+	},
+	"6931m8c": {
+		"zh-cn": "网络服务断开或设备离线!",
+		"en": "Network service disconnected or device offline!"
+	},
+	"7ki0e26": {
+		"zh-cn": "请输入字段名",
+		"en": "Please enter field name"
+	},
+	"2j8dli5": {
+		"zh-cn": "请输入描述",
+		"en": "Please enter description"
+	},
+	"2egs9l5": {
+		"zh-cn": "请选择类型",
+		"en": "Please select type"
+	},
+	"2j072o5": {
+		"zh-cn": "请输入长度",
+		"en": "Please enter length"
+	},
+	"7kfba56": {
+		"zh-cn": "请输入小数位",
+		"en": "Please enter decimal places"
+	},
+	"7agnix6": {
+		"zh-cn": "请输入默认值",
+		"en": "Please enter default value"
+	},
+	"fx6x3p5": {
+		"zh-cn": "字段名必填",
+		"en": "Field name is required"
+	},
+	"g2i8xi4": {
+		"zh-cn": "类型必填",
+		"en": "Type is required"
+	},
+	"kxl5ae8": {
+		"zh-cn": "数据列信息导出_",
+		"en": "Data Column Info Export_"
+	},
+	"6rp04a5": {
+		"zh-cn": "请添加列!",
+		"en": "Please add a column!"
+	},
+	"sapfz5": {
+		"zh-cn": "校验不通过",
+		"en": "Validation failed"
+	},
+	"ah2ege4": {
+		"zh-cn": "主键ID",
+		"en": "Primary Key ID"
+	},
+	"frr9f74": {
+		"zh-cn": "租户Id",
+		"en": "Tenant ID"
+	},
+	"ltogmi5": {
+		"zh-cn": "创建人Id",
+		"en": "Created By ID"
+	},
+	"chizf3": {
+		"zh-cn": "创建人",
+		"en": "Created By"
+	},
+	"tjkv3q5": {
+		"zh-cn": "修改人Id",
+		"en": "Modified By ID"
+	},
+	"c747j3": {
+		"zh-cn": "修改人",
+		"en": "Modified By"
+	},
+	"q4553p7": {
+		"zh-cn": "创建者机构Id",
+		"en": "Creator Organization ID"
+	},
+	"q3q85p7": {
+		"zh-cn": "创建者机构名称",
+		"en": "Creator Organization Name"
+	},
+	"lf46r3": {
+		"zh-cn": "软删除",
+		"en": "Soft Delete"
+	},
+	"3k4icx5": {
+		"zh-cn": "软删除时间",
+		"en": "Soft Delete Time"
+	},
+	"de2ue3": {
+		"zh-cn": "增加表",
+		"en": "Add Table"
+	},
+	"ggklgo5": {
+		"zh-cn": "数据表信息",
+		"en": "Data Table Information"
+	},
+	"goj06x5": {
+		"zh-cn": "数据列信息",
+		"en": "Data Column Information"
+	},
+	"w317416": {
+		"zh-cn": "新增主键字段",
+		"en": "Add Primary Key Field"
+	},
+	"t1wbc86": {
+		"zh-cn": "新增普通字段",
+		"en": "Add Normal Field"
+	},
+	"qscc646": {
+		"zh-cn": "新增租户字段",
+		"en": "Add Tenant Field"
+	},
+	"uz0mha6": {
+		"zh-cn": "新增基础字段",
+		"en": "Add Basic Field"
+	},
+	"azm9vs4": {
+		"zh-cn": "删除选中",
+		"en": "Delete Selected"
+	},
+	"65tg1i6": {
+		"zh-cn": "编辑代码生成",
+		"en": "Edit Code Generation"
+	},
+	"bft2wp4": {
+		"zh-cn": "场景预览",
+		"en": "Scene Preview"
+	},
+	"kdy6z5a": {
+		"zh-cn": " 值，没有配置效果图",
+		"en": " value, no effect image configured"
+	},
+	"85enzsa": {
+		"zh-cn": "场景预览 - 值: ",
+		"en": "Scene Preview - Value: "
+	},
+	"ke08s3": {
+		"zh-cn": "表单有",
+		"en": "Form has "
+	},
+	"xsaxyid": {
+		"zh-cn": "处验证失败，请修改后再提交",
+		"en": " validation errors, please correct before submitting"
+	},
+	"kx45km7": {
+		"zh-cn": "业务名不能为空",
+		"en": "Business name cannot be empty"
+	},
+	"bfo1b94": {
+		"zh-cn": "场景类型",
+		"en": "Scene Type"
+	},
+	"7xcnxx8": {
+		"zh-cn": "场景类型不能为空",
+		"en": "Scene type cannot be empty"
+	},
+	"fc5ka3": {
+		"zh-cn": "效果图",
+		"en": "Effect Image"
+	},
+	"ajslgs4": {
+		"zh-cn": "作者邮箱",
+		"en": "Author Email"
+	},
+	"ut5ach7": {
+		"zh-cn": "请选择命名空间",
+		"en": "Please select namespace"
+	},
+	"awa1ux4": {
+		"zh-cn": "前端目录",
+		"en": "Frontend Directory"
+	},
+	"d0qsuf8": {
+		"zh-cn": "前端目录不能为空",
+		"en": "Frontend directory cannot be empty"
+	},
+	"27grm16": {
+		"zh-cn": " 前端目录 ",
+		"en": " Frontend Directory "
+	},
+	"ne8fybo": {
+		"zh-cn": "指的是前端相对目录：src/views/main",
+		"en": "Refers to frontend relative directory: src/views/main"
+	},
+	"7i3tk98": {
+		"zh-cn": "生成方式不能为空",
+		"en": "Generation method cannot be empty"
+	},
+	"d6exf34": {
+		"zh-cn": "支持打印",
+		"en": "Support Print"
+	},
+	"n4xmm98": {
+		"zh-cn": "支持打印不能为空",
+		"en": "Support print cannot be empty"
+	},
+	"cr6xz84": {
+		"zh-cn": "打印模版",
+		"en": "Print Template"
+	},
+	"ep2vtg8": {
+		"zh-cn": "打印模版不能为空",
+		"en": "Print template cannot be empty"
+	},
+	"cx910s4": {
+		"zh-cn": "接口模式",
+		"en": "API Mode"
+	},
+	"4nxe2k8": {
+		"zh-cn": "接口模式不能为空",
+		"en": "API mode cannot be empty"
+	},
+	"aegjjg6": {
+		"zh-cn": " 接口模式 ",
+		"en": " API Mode "
+	},
+	"5rom1i2v": {
+		"zh-cn": "接口服务模式是指根据swagger自动生成前端接口请求文件(需要手动双击批处理生成，目录api_build/build.bat)，推荐此模式。传统模式则是指手动根据swagger编写接口请求并进行模型定义。",
+		"en": "API service mode means automatically generating frontend API request files based on swagger (requires manual double-click batch processing generation, directory api_build/build.bat), this mode is recommended. Traditional mode means manually writing API requests and defining models based on swagger."
+	},
+	"cx8fpu4": {
+		"zh-cn": "接口服务",
+		"en": "API Service"
+	},
+	"aidij14": {
+		"zh-cn": "传统模式",
+		"en": "Traditional Mode"
+	},
+	"f6suiy4": {
+		"zh-cn": "生成菜单",
+		"en": "Generate Menu"
+	},
+	"n2urmu8": {
+		"zh-cn": "生成菜单不能为空",
+		"en": "Generate menu cannot be empty"
+	},
+	"exrwfe4": {
+		"zh-cn": "父级菜单",
+		"en": "Parent Menu"
+	},
+	"1uobyq8": {
+		"zh-cn": "菜单图标不能为空",
+		"en": "Menu icon cannot be empty"
+	},
+	"c8vkd14": {
+		"zh-cn": "布局方向",
+		"en": "Layout Direction"
+	},
+	"3arl4c8": {
+		"zh-cn": "水平布局不能为空",
+		"en": "Horizontal layout cannot be empty"
+	},
+	"ix8f2": {
+		"zh-cn": "水平",
+		"en": "Horizontal"
+	},
+	"fjci2": {
+		"zh-cn": "垂直",
+		"en": "Vertical"
+	},
+	"2yi9vg5": {
+		"zh-cn": "树组件配置",
+		"en": "Tree Component Config"
+	},
+	"3gxl4x8": {
+		"zh-cn": "父级字段不能为空",
+		"en": "Parent field cannot be empty"
+	},
+	"c350yz8": {
+		"zh-cn": "查询字段不能为空",
+		"en": "Query field cannot be empty"
+	},
+	"fr9s23": {
+		"zh-cn": "树标题",
+		"en": "Tree Title"
+	},
+	"7i3oeq7": {
+		"zh-cn": "树标题不能为空",
+		"en": "Tree title cannot be empty"
+	},
+	"afwetq4": {
+		"zh-cn": "主表配置",
+		"en": "Main Table Config"
+	},
+	"aii9wb4": {
+		"zh-cn": "从表配置",
+		"en": "Slave Table Config"
+	},
+	"g4la2": {
+		"zh-cn": "字段",
+		"en": "Field"
+	},
+	"cwneu74": {
+		"zh-cn": "控件类型",
+		"en": "Control Type"
+	},
+	"cwr67k4": {
+		"zh-cn": "控件配置",
+		"en": "Control Configuration"
+	},
+	"ax7wz14": {
+		"zh-cn": "列表显示",
+		"en": "List Display"
+	},
+	"blnftl4": {
+		"zh-cn": "增改字段",
+		"en": "Add/Edit Fields"
+	},
+	"by19gn4": {
+		"zh-cn": "导入导出",
+		"en": "Import/Export"
+	},
+	"cg924k4": {
+		"zh-cn": "必填字段",
+		"en": "Required Fields"
+	},
+	"cyeq0r4": {
+		"zh-cn": "排序字段",
+		"en": "Sort Fields"
+	},
+	"gkz0ww4": {
+		"zh-cn": "统计字段",
+		"en": "Statistics Fields"
+	},
+	"doq9cj4": {
+		"zh-cn": "查询方式",
+		"en": "Query Method"
+	},
+	"ds3ycg4": {
+		"zh-cn": "校验规则",
+		"en": "Validation Rules"
+	},
+	"w3u2vt7": {
+		"zh-cn": "请选择库定位器",
+		"en": "Please select database locator"
+	},
+	"bw9w4a4": {
+		"zh-cn": "实体表名",
+		"en": "Entity Table Name"
+	},
+	"vovogh7": {
+		"zh-cn": "请选择实体表名",
+		"en": "Please select entity table name"
+	},
+	"ey95kx12": {
+		"zh-cn": "若找不到在前端生成的实体/表，请检查配置文件中实体所在程序集或重启后台服务。",
+		"en": "If the entity/table generated in the frontend cannot be found, please check the entity's assembly in the configuration file or restart the backend service."
+	},
+	"l72nr3": {
+		"zh-cn": "请选择",
+		"en": "Please select"
+	},
+	"sjtvjyc": {
+		"zh-cn": "与上级组件连表查询的字段",
+		"en": "Field for join query with parent component"
+	},
+	"1610zlc": {
+		"zh-cn": "与下级组件连表查询的字段",
+		"en": "Field for join query with child component"
+	},
+	"2qly497": {
+		"zh-cn": "模块名不能为空",
+		"en": "Module name cannot be empty"
+	},
+	"fg39nxh": {
+		"zh-cn": "对应后端Service接口名称前缀",
+		"en": "Corresponding backend Service interface name prefix"
+	},
+	"4j10jra": {
+		"zh-cn": " 表字段配置    ",
+		"en": " Table Field Configuration "
+	},
+	"b2272y4": {
+		"zh-cn": "同步配置",
+		"en": "Sync Configuration"
+	},
+	"fy272": {
+		"zh-cn": "多选",
+		"en": "Multiple"
+	},
+	"a6n2xj4": {
+		"zh-cn": "上传配置",
+		"en": "Upload Configuration"
+	},
+	"e5fv2": {
+		"zh-cn": "修改",
+		"en": "Modify"
+	},
+	"dozqefa": {
+		"zh-cn": "简介(About) ",
+		"en": "About "
+	},
+	"n5je004p": {
+		"zh-cn": " 🔥基于 .NET 6/8 (Furion/SqlSugar) 实现的通用权限开发框架，前端采用 Vue3/Element-plus，代码简洁、易扩展。整合最新技术，模块插件式开发，前后端分离，开箱即用。集成多租户、缓存、数据校验、鉴权、事件总线、动态API、通讯、远程请求、任务调度、打印等众多黑科技。让开发更简单、更通用、更流行！ ",
+		"en": " 🔥A universal permission development framework based on .NET 6/8 (Furion/SqlSugar), frontend uses Vue3/Element-plus, concise and extensible code. Integrates latest technologies, modular plugin development, frontend-backend separation, out-of-the-box. Includes multi-tenancy, caching, data validation, authentication, event bus, dynamic API, communication, remote requests, task scheduling, printing, and many other advanced features. Making development easier, more universal, and more popular! "
+	},
+	"jyogjii": {
+		"zh-cn": "项目信息(Information) ",
+		"en": "Project Information "
+	},
+	"asaz8w5": {
+		"zh-cn": "名称及作者",
+		"en": "Name and Author"
+	},
+	"dl5elt4": {
+		"zh-cn": "框架描述",
+		"en": "Framework Description"
+	},
+	"h8m1f3": {
+		"zh-cn": "版本号",
+		"en": "Version"
+	},
+	"d8pmmk4": {
+		"zh-cn": "文档地址",
+		"en": "Documentation URL"
+	},
+	"j5xsc6": {
+		"zh-cn": " 文档地址 ",
+		"en": " Documentation URL "
+	},
+	"jt4dlg4": {
+		"zh-cn": "预览地址",
+		"en": "Preview URL"
+	},
+	"a1svo46": {
+		"zh-cn": " 预览地址 ",
+		"en": " Preview URL "
+	},
+	"hhy7ubl": {
+		"zh-cn": "生产环境依赖(Dependencies) ",
+		"en": "Dependencies "
+	},
+	"oefzmzo": {
+		"zh-cn": "开发环境依赖(devDependencies) ",
+		"en": "devDependencies "
+	},
+	"b7b1o7e": {
+		"zh-cn": "关键词(Keywords) ",
+		"en": "Keywords "
+	},
+	"3g7dxm8": {
+		"zh-cn": "禁止删除顶层缓存",
+		"en": "Cannot delete top-level cache"
+	},
+	"zgzy6j8": {
+		"zh-cn": "确定删除缓存：【",
+		"en": "Confirm delete cache: ["
+	},
+	"b0hu7a9": {
+		"zh-cn": "确认清空所有缓存?",
+		"en": "Confirm to clear all caches?"
+	},
+	"lworich": {
+		"zh-cn": "系统缓存数据管理，请慎重操作！！！",
+		"en": "System cache data management, please operate with caution!!!"
+	},
+	"ges7fa4": {
+		"zh-cn": "缓存列表",
+		"en": "Cache List"
+	},
+	"gevalf4": {
+		"zh-cn": "缓存数据",
+		"en": "Cache Data"
+	},
+	"lmy476": {
+		"zh-cn": " 删除缓存 ",
+		"en": " Delete Cache "
+	},
+	"goerhk5": {
+		"zh-cn": "数据关系图",
+		"en": "Data Relationship Diagram"
+	},
+	"gz4q2": {
+		"zh-cn": "弹跳",
+		"en": "Bounce"
+	},
+	"q49j2": {
+		"zh-cn": "闪烁",
+		"en": "Flash"
+	},
+	"euvsn3": {
+		"zh-cn": "拉伸带",
+		"en": "Stretch"
+	},
+	"gvm62": {
+		"zh-cn": "弹簧",
+		"en": "Spring"
+	},
+	"c75d1u4": {
+		"zh-cn": "左右晃动",
+		"en": "Shake Horizontal"
+	},
+	"a69t524": {
+		"zh-cn": "上下晃动",
+		"en": "Shake Vertical"
+	},
+	"hici2": {
+		"zh-cn": "摆动",
+		"en": "Swing"
+	},
+	"2atr3b6": {
+		"zh-cn": "左右扇形摇摆",
+		"en": "Fan Swing Horizontal"
+	},
+	"csp72y4": {
+		"zh-cn": "扇形摇摆",
+		"en": "Fan Swing"
+	},
+	"p6nxh06": {
+		"zh-cn": "上下拉扯晃动",
+		"en": "Tug Shake Vertical"
+	},
+	"axlujq4": {
+		"zh-cn": "向下弹入",
+		"en": "Bounce In Down"
+	},
+	"azxgch4": {
+		"zh-cn": "向左弹入",
+		"en": "Bounce In Left"
+	},
+	"aygzpq4": {
+		"zh-cn": "向右弹入",
+		"en": "Bounce In Right"
+	},
+	"axltt14": {
+		"zh-cn": "向上弹入",
+		"en": "Bounce In Up"
+	},
+	"ja5q2": {
+		"zh-cn": "渐显",
+		"en": "Fade In"
+	},
+	"axu3lv4": {
+		"zh-cn": "向上进入",
+		"en": "Enter Up"
+	},
+	"axu4ck4": {
+		"zh-cn": "向下进入",
+		"en": "Enter Down"
+	},
+	"ayp9ik4": {
+		"zh-cn": "向右进入",
+		"en": "Enter Right"
+	},
+	"m9fw1r5": {
+		"zh-cn": "左上方进入",
+		"en": "Enter Top-Left"
+	},
+	"gn03905": {
+		"zh-cn": "右上方进入",
+		"en": "Enter Top-Right"
+	},
+	"m9gj1a5": {
+		"zh-cn": "左下方进入",
+		"en": "Enter Bottom-Left"
+	},
+	"gmzg9h5": {
+		"zh-cn": "右下方进入",
+		"en": "Enter Bottom-Right"
+	},
+	"kb2mj67": {
+		"zh-cn": "向上长距离进入",
+		"en": "Enter Up Long"
+	},
+	"ju104z7": {
+		"zh-cn": "向下长距离进入",
+		"en": "Enter Down Long"
+	},
+	"fu6j1q7": {
+		"zh-cn": "向左长距离进入",
+		"en": "Enter Left Long"
+	},
+	"e90zq37": {
+		"zh-cn": "向右长距离进入",
+		"en": "Enter Right Long"
+	},
+	"p9geqe7": {
+		"zh-cn": "光速从右侧进入",
+		"en": "Light Speed In Right"
+	},
+	"qimqbn7": {
+		"zh-cn": "光速从左侧进入",
+		"en": "Light Speed In Left"
+	},
+	"e97wxj6": {
+		"zh-cn": "由小变大进入",
+		"en": "Zoom In"
+	},
+	"mxygdb5": {
+		"zh-cn": "左变大进入",
+		"en": "Zoom In Left"
+	},
+	"fyhixg5": {
+		"zh-cn": "右变大进入",
+		"en": "Zoom In Right"
+	},
+	"6u9v1p6": {
+		"zh-cn": "向下变大进入",
+		"en": "Zoom In Down"
+	},
+	"6utnn26": {
+		"zh-cn": "向上变大进入",
+		"en": "Zoom In Up"
+	},
+	"dfwhij4": {
+		"zh-cn": "旋转进入",
+		"en": "Rotate In"
+	},
+	"mlhmj26": {
+		"zh-cn": "中心Y轴旋转",
+		"en": "Rotate Y Center"
+	},
+	"d78vyx6": {
+		"zh-cn": "左顺时针旋转",
+		"en": "Rotate Clockwise Left"
+	},
+	"os0dyr6": {
+		"zh-cn": "左逆时针旋转",
+		"en": "Rotate Counterclockwise Left"
+	},
+	"qd5xae6": {
+		"zh-cn": "右逆时针旋转",
+		"en": "Rotate Counterclockwise Right"
+	},
+	"bm3cna6": {
+		"zh-cn": "右顺时针旋转",
+		"en": "Rotate Clockwise Right"
+	},
+	"3kax848": {
+		"zh-cn": " 页面动画效果 ",
+		"en": " Page Animation Effects "
+	},
+	"bv2bfz4": {
+		"zh-cn": "字典信息",
+		"en": "Dictionary Info"
+	},
+	"d8sxdn4": {
+		"zh-cn": "是否枚举",
+		"en": "Is Enum"
+	},
+	"e7xbk64": {
+		"zh-cn": "添加字典",
+		"en": "Add Dictionary"
+	},
+	"gmirgc4": {
+		"zh-cn": "编辑字典",
+		"en": "Edit Dictionary"
+	},
+	"uxanmv8": {
+		"zh-cn": "确定删除字典：【",
+		"en": "Confirm delete dictionary: ["
+	},
+	"clf6155": {
+		"zh-cn": "字典值信息",
+		"en": "Dictionary Value Info"
+	},
+	"2emgeg5": {
+		"zh-cn": "请选择字典",
+		"en": "Please select dictionary"
+	},
+	"en12d25": {
+		"zh-cn": "添加字典值",
+		"en": "Add Dictionary Value"
+	},
+	"i6dp345": {
+		"zh-cn": "编辑字典值",
+		"en": "Edit Dictionary Value"
+	},
+	"3s7she5": {
+		"zh-cn": "复制字典值",
+		"en": "Copy Dictionary Value"
+	},
+	"yl31r59": {
+		"zh-cn": "确定删除字典值：【",
+		"en": "Confirm delete dictionary value: ["
+	},
+	"drhof3": {
+		"zh-cn": "字典 ",
+		"en": "Dictionary "
+	},
+	"hu2t2": {
+		"zh-cn": "文本",
+		"en": "Text"
+	},
+	"bv1ulh4": {
+		"zh-cn": "字典值 ",
+		"en": "Dictionary Value "
+	},
+	"o6y1": {
+		"zh-cn": "空",
+		"en": "Empty"
+	},
+	"hys32": {
+		"zh-cn": "有值",
+		"en": "Has Value"
+	},
+	"d58wzo4": {
+		"zh-cn": "文件路径",
+		"en": "File Path"
+	},
+	"fwdps3": {
+		"zh-cn": "根节点",
+		"en": "Root Node"
+	},
+	"ma502": {
+		"zh-cn": "联动",
+		"en": "Linkage"
+	},
+	"rz9lbd9": {
+		"zh-cn": "可以配置的快捷入口",
+		"en": "Configurable Quick Access"
+	},
+	"oxhc0h6": {
+		"zh-cn": "设置常用成功",
+		"en": "Set as common successful"
+	},
+	"cihr0q4": {
+		"zh-cn": "快捷入口",
+		"en": "Quick Access"
+	},
+	"n3y5l66": {
+		"zh-cn": " 快捷入口 ",
+		"en": " Quick Access "
+	},
+	"e7y2ft4": {
+		"zh-cn": "添加应用",
+		"en": "Add Application"
+	},
+	"dd4ni4": {
+		"zh-cn": " 取消 ",
+		"en": " Cancel "
+	},
+	"jzldh17": {
+		"zh-cn": "我的常用 ( ",
+		"en": "My Favorites ( "
+	},
+	"1ohu6c7": {
+		"zh-cn": "全部应用 ( ",
+		"en": "All Apps ( "
+	},
+	"io9okp4": {
+		"zh-cn": "通知公告",
+		"en": "Notifications & Announcements"
+	},
+	"ji8opt4": {
+		"zh-cn": "阅读状态",
+		"en": "Read Status"
+	},
+	"cqduw3": {
+		"zh-cn": "发布人",
+		"en": "Publisher"
+	},
+	"2j7m1y5": {
+		"zh-cn": "请输入标题",
+		"en": "Please enter title"
+	},
+	"gqx52": {
+		"zh-cn": "已读",
+		"en": "Read"
+	},
+	"ibdd2": {
+		"zh-cn": "未读",
+		"en": "Unread"
+	},
+	"dluvhh4": {
+		"zh-cn": "查看详情",
+		"en": "View Details"
+	},
+	"dd1c804": {
+		"zh-cn": "日程日期",
+		"en": "Schedule Date"
+	},
+	"x5n4k77": {
+		"zh-cn": "请选择日程日期",
+		"en": "Please select schedule date"
+	},
+	"2ekjhr5": {
+		"zh-cn": "请选择日期",
+		"en": "Please select date"
+	},
+	"w5mcg07": {
+		"zh-cn": "请选择开始时间",
+		"en": "Please select start time"
+	},
+	"yt01wf7": {
+		"zh-cn": "请选择结束时间",
+		"en": "Please select end time"
+	},
+	"dcxt7e4": {
+		"zh-cn": "日程内容",
+		"en": "Schedule Content"
+	},
+	"k657nh7": {
+		"zh-cn": "请输入日程内容",
+		"en": "Please enter schedule content"
+	},
+	"jrfb8r4": {
+		"zh-cn": "飞燕草蓝",
+		"en": "Delphinium Blue"
+	},
+	"aghf564": {
+		"zh-cn": "保存成功",
+		"en": "Save successful"
+	},
+	"sjmq0j6": {
+		"zh-cn": "系统信息配置",
+		"en": "System Information Config"
+	},
+	"vgq71p8": {
+		"zh-cn": " 系统信息配置 ",
+		"en": " System Information Config "
+	},
+	"agpp984": {
+		"zh-cn": "保存配置",
+		"en": "Save Configuration"
+	},
+	"mz3wyb6": {
+		"zh-cn": " 系统图标 ",
+		"en": " System Icon "
+	},
+	"79zdhl6": {
+		"zh-cn": " 租户标识 ",
+		"en": " Tenant Identifier "
+	},
+	"2kcyg55": {
+		"zh-cn": "访问地址：",
+		"en": "Access URL: "
+	},
+	"7sen8o5": {
+		"zh-cn": "系统主标题",
+		"en": "System Main Title"
+	},
+	"u6jvc7": {
+		"zh-cn": " 系统主标题 ",
+		"en": " System Main Title "
+	},
+	"7t0t3w5": {
+		"zh-cn": "系统副标题",
+		"en": "System Subtitle"
+	},
+	"1d9lr87": {
+		"zh-cn": " 系统副标题 ",
+		"en": " System Subtitle "
+	},
+	"gakchx4": {
+		"zh-cn": "系统描述",
+		"en": "System Description"
+	},
+	"n16a8r6": {
+		"zh-cn": " 系统描述 ",
+		"en": " System Description "
+	},
+	"mwkx2o6": {
+		"zh-cn": " 水印内容 ",
+		"en": " Watermark Content "
+	},
+	"fq3ndec": {
+		"zh-cn": "若此处留空，则不显示水印",
+		"en": "If left empty, no watermark will be displayed"
+	},
+	"lmcvn96": {
+		"zh-cn": " 版权说明 ",
+		"en": " Copyright Statement "
+	},
+	"fc0e8d5": {
+		"zh-cn": " 版本号 ",
+		"en": " Version "
+	},
+	"aib1034": {
+		"zh-cn": "主题颜色",
+		"en": "Theme Color"
+	},
+	"e8mi5v6": {
+		"zh-cn": " 主题颜色 ",
+		"en": " Theme Color "
+	},
+	"c8wdij4": {
+		"zh-cn": "布局模式",
+		"en": "Layout Mode"
+	},
+	"vdcs976": {
+		"zh-cn": " 布局模式 ",
+		"en": " Layout Mode "
+	},
+	"km5s2x4": {
+		"zh-cn": "默认布局",
+		"en": "Default Layout"
+	},
+	"gc6i1y4": {
+		"zh-cn": "经典布局",
+		"en": "Classic Layout"
+	},
+	"dqtlhg4": {
+		"zh-cn": "横向布局",
+		"en": "Horizontal Layout"
+	},
+	"as4xly4": {
+		"zh-cn": "分栏布局",
+		"en": "Column Layout"
+	},
+	"jutwww4": {
+		"zh-cn": "页面动画",
+		"en": "Page Animation"
+	},
+	"8kt8tc6": {
+		"zh-cn": " 页面动画 ",
+		"en": " Page Animation "
+	},
+	"lhepj48": {
+		"zh-cn": " ICP备案号 ",
+		"en": " ICP License No. "
+	},
+	"15spvq5": {
+		"zh-cn": "ICP地址",
+		"en": "ICP URL"
+	},
+	"8gmzne7": {
+		"zh-cn": " ICP地址 ",
+		"en": " ICP URL "
+	},
+	"2c79a05": {
+		"zh-cn": "图形验证码",
+		"en": "Graphic Captcha"
+	},
+	"t088aw7": {
+		"zh-cn": " 图形验证码 ",
+		"en": " Graphic Captcha "
+	},
+	"uduaf06": {
+		"zh-cn": "登录二次验证",
+		"en": "Login 2FA"
+	},
+	"jl3sxw8": {
+		"zh-cn": " 登录二次验证 ",
+		"en": " Login 2FA "
+	},
+	"ixmwbk5": {
+		"zh-cn": "首页轮播图",
+		"en": "Homepage Carousel"
+	},
+	"os7d5s7": {
+		"zh-cn": " 首页轮播图 ",
+		"en": " Homepage Carousel "
+	},
+	"ws83q38": {
+		"zh-cn": " 中国传统颜色 ",
+		"en": " Traditional Chinese Colors "
+	},
+	"hzcj0o6": {
+		"zh-cn": "每分钟 00",
+		"en": "Every minute at 00 seconds"
+	},
+	"rqwe0g9": {
+		"zh-cn": "每小时 00:00",
+		"en": "Every hour at 00:00"
+	},
+	"2e5y56b": {
+		"zh-cn": "每天 00:00:00",
+		"en": "Every day at 00:00:00"
+	},
+	"s1656nf": {
+		"zh-cn": "每月 1 号 00:00:00",
+		"en": "Every month on the 1st at 00:00:00"
+	},
+	"ceigbwc": {
+		"zh-cn": "每周日 00:00:00",
+		"en": "Every Sunday at 00:00:00"
+	},
+	"nfmd3aj": {
+		"zh-cn": "每年 1 月 1 号 00:00:00",
+		"en": "Every year on Jan 1st at 00:00:00"
+	},
+	"79al54f": {
+		"zh-cn": "每周一至周五 00:00:00",
+		"en": "Every Monday to Friday at 00:00:00"
+	},
+	"42kwsy8": {
+		"zh-cn": "间隔时间不能为空",
+		"en": "Interval cannot be empty"
+	},
+	"a1e17fb": {
+		"zh-cn": "Cron表达式不能为空",
+		"en": "Cron expression cannot be empty"
+	},
+	"i4ky9u5": {
+		"zh-cn": "触发器编号",
+		"en": "Trigger ID"
+	},
+	"7v305q9": {
+		"zh-cn": "触发器编号不能为空",
+		"en": "Trigger ID cannot be empty"
+	},
+	"i4ldir5": {
+		"zh-cn": "触发器类型",
+		"en": "Trigger Type"
+	},
+	"qbz42": {
+		"zh-cn": "间隔",
+		"en": "Interval"
+	},
+	"prb8qd7": {
+		"zh-cn": "Cron表达式",
+		"en": "Cron Expression"
+	},
+	"efhjbb8": {
+		"zh-cn": "间隔时间(ms)",
+		"en": "Interval (ms)"
+	},
+	"i7zt2q4": {
+		"zh-cn": "起始时间",
+		"en": "Start Time"
+	},
+	"5pd0xr6": {
+		"zh-cn": "最大触发次数",
+		"en": "Max Trigger Count"
+	},
+	"chpwzv6": {
+		"zh-cn": "最大出错次数",
+		"en": "Max Error Count"
+	},
+	"iz11cn4": {
+		"zh-cn": "重试次数",
+		"en": "Retry Count"
+	},
+	"5koe1p8": {
+		"zh-cn": "重试间隔(ms)",
+		"en": "Retry Interval (ms)"
+	},
+	"g9lp5e6": {
+		"zh-cn": "重试间隔ms",
+		"en": "Retry Interval (ms)"
+	},
+	"fu6tep4": {
+		"zh-cn": "立即启动",
+		"en": "Start Immediately"
+	},
+	"71bqoz7": {
+		"zh-cn": "启动时执行一次",
+		"en": "Execute Once on Start"
+	},
+	"3tsybf8": {
+		"zh-cn": " 重置触发次数 ",
+		"en": " Reset Trigger Count "
+	},
+	"rky0sj1g": {
+		"zh-cn": "是否在启动时重置最大触发次数等于一次的作业<br/>解决因持久化数据已完成一次触发但启动时不再执行的问题",
+		"en": "Whether to reset jobs whose max trigger count equals one on startup<br/>Solve the issue where a job that has triggered once due to persistent data does not execute on startup"
+	},
+	"c4g910c": {
+		"zh-cn": " Cron表达式生成器 ",
+		"en": " Cron Expression Generator "
+	},
+	"6osrlg7": {
+		"zh-cn": "编辑/保存布局",
+		"en": "Edit/Save Layout"
+	},
+	"c5aljk5": {
+		"zh-cn": "没有部件啦",
+		"en": "No components"
+	},
+	"euunjh5": {
+		"zh-cn": "添加部件 ",
+		"en": "Add Component "
+	},
+	"cjgauv4": {
+		"zh-cn": "恢复默认",
+		"en": "Restore Default"
+	},
+	"7meykn6": {
+		"zh-cn": "请输入主机！",
+		"en": "Please enter host!"
+	},
+	"7fyj4s6": {
+		"zh-cn": "请输入端口！",
+		"en": "Please enter port!"
+	},
+	"7f7r6u8": {
+		"zh-cn": "请输入搜索基准！",
+		"en": "Please enter search base!"
+	},
+	"yt8g4b8": {
+		"zh-cn": "请输入绑定DN！",
+		"en": "Please enter bind DN!"
+	},
+	"yf9kh88": {
+		"zh-cn": "请输入绑定密码！",
+		"en": "Please enter bind password!"
+	},
+	"yia7l28": {
+		"zh-cn": "请输入过滤规则！",
+		"en": "Please enter filter rule!"
+	},
+	"ujysyba": {
+		"zh-cn": "请输入Ldap版本！",
+		"en": "Please enter LDAP version!"
+	},
+	"t1l7vz8": {
+		"zh-cn": "请输入字段属性！",
+		"en": "Please enter field attribute!"
+	},
+	"d9duaak": {
+		"zh-cn": "请输入绑定用户EmployeeId属性！",
+		"en": "Please enter bound user EmployeeId attribute!"
+	},
+	"7h3ttf6": {
+		"zh-cn": "请输入状态！",
+		"en": "Please enter status!"
+	},
+	"dvfj2": {
+		"zh-cn": "主机",
+		"en": "Host"
+	},
+	"2jc9rs5": {
+		"zh-cn": "请输入主机",
+		"en": "Please enter host"
+	},
+	"ldck2": {
+		"zh-cn": "端口",
+		"en": "Port"
+	},
+	"2j4rur5": {
+		"zh-cn": "请输入端口",
+		"en": "Please enter port"
+	},
+	"d5bcb64": {
+		"zh-cn": "搜索基准",
+		"en": "Search Base"
+	},
+	"kdrojp7": {
+		"zh-cn": "请输入搜索基准",
+		"en": "Please enter search base"
+	},
+	"ilqs2a4": {
+		"zh-cn": "过滤规则",
+		"en": "Filter Rule"
+	},
+	"exc8sl7": {
+		"zh-cn": "请输入过滤规则",
+		"en": "Please enter filter rule"
+	},
+	"gd8rar4": {
+		"zh-cn": "绑定DN",
+		"en": "Bind DN"
+	},
+	"h5u9k47": {
+		"zh-cn": "请输入绑定DN",
+		"en": "Please enter bind DN"
+	},
+	"gdozac4": {
+		"zh-cn": "绑定密码",
+		"en": "Bind Password"
+	},
+	"h5e1kj7": {
+		"zh-cn": "请输入绑定密码",
+		"en": "Please enter bind password"
+	},
+	"byyslj4": {
+		"zh-cn": "字段属性",
+		"en": "Field Attribute"
+	},
+	"lk489c7": {
+		"zh-cn": "请输入字段属性",
+		"en": "Please enter field attribute"
+	},
+	"f6sr144": {
+		"zh-cn": "用户属性",
+		"en": "User Attribute"
+	},
+	"u7qkulj": {
+		"zh-cn": "请输入绑定用户EmployeeId属性",
+		"en": "Please enter bound user EmployeeId attribute"
+	},
+	"xgd3px6": {
+		"zh-cn": "Ldap版本",
+		"en": "LDAP Version"
+	},
+	"7uy2r09": {
+		"zh-cn": "请输入Ldap版本",
+		"en": "Please enter LDAP version"
+	},
+	"ixz9q49": {
+		"zh-cn": "系统域登录信息配置",
+		"en": "System Domain Login Configuration"
+	},
+	"yrvy3j6": {
+		"zh-cn": "用户搜索基准",
+		"en": "User Search Base"
+	},
+	"tbgicf6": {
+		"zh-cn": "用户过滤规则",
+		"en": "User Filter Rule"
+	},
+	"l55q5bb": {
+		"zh-cn": "添加系统域登录信息配置",
+		"en": "Add System Domain Login Configuration"
+	},
+	"qlcz6xb": {
+		"zh-cn": "编辑系统域登录信息配置",
+		"en": "Edit System Domain Login Configuration"
+	},
+	"m9kx7j7": {
+		"zh-cn": "确定要删除吗?",
+		"en": "Confirm deletion?"
+	},
+	"7rk7bke": {
+		"zh-cn": "确定要同步域登录信息配置：【",
+		"en": "Confirm to sync domain login configuration: ["
+	},
+	"y0phwfc": {
+		"zh-cn": "打印系统域登录信息配置表",
+		"en": "Print System Domain Login Configuration Table"
+	},
+	"cnct83": {
+		"zh-cn": "关键字",
+		"en": "Keyword"
+	},
+	"gr1pnxa": {
+		"zh-cn": "请输入模糊查询关键字",
+		"en": "Please enter fuzzy search keyword"
+	},
+	"kjqswc5": {
+		"zh-cn": " 高级查询",
+		"en": " Advanced Search"
+	},
+	"k25dws4": {
+		"zh-cn": "高级查询",
+		"en": "Advanced Search"
+	},
+	"cm04nd5": {
+		"zh-cn": "同步域账户",
+		"en": "Sync Domain Accounts"
+	},
+	"e7yks94": {
+		"zh-cn": "消息日志",
+		"en": "Message Log"
+	},
+	"e7yvvp4": {
+		"zh-cn": "消息时间",
+		"en": "Message Time"
+	},
+	"e7z9204": {
+		"zh-cn": "消息标题",
+		"en": "Message Title"
+	},
+	"f3cac3": {
+		"zh-cn": "接收者",
+		"en": "Receiver"
+	},
+	"c8exs3": {
+		"zh-cn": "作系统",
+		"en": "Operating System"
+	},
+	"o9ah2": {
+		"zh-cn": "设备",
+		"en": "Device"
+	},
+	"cz5px3": {
+		"zh-cn": "发送者",
+		"en": "Sender"
+	},
+	"na2d8p5": {
+		"zh-cn": "接收者名称",
+		"en": "Receiver Name"
+	},
+	"8qlma05": {
+		"zh-cn": "发送者名称",
+		"en": "Sender Name"
+	},
+	"okz62": {
+		"zh-cn": "调试",
+		"en": "Debug"
+	},
+	"j5rb2": {
+		"zh-cn": "消息",
+		"en": "Message"
+	},
+	"q4mu2": {
+		"zh-cn": "错误",
+		"en": "Error"
+	},
+	"h9uty3": {
+		"zh-cn": "状态码",
+		"en": "Status Code"
+	},
+	"l0xnt3": {
+		"zh-cn": "请求头",
+		"en": "Request Headers"
+	},
+	"i3sm6x4": {
+		"zh-cn": "请求参数",
+		"en": "Request Parameters"
+	},
+	"i3vq904": {
+		"zh-cn": "请求明文",
+		"en": "Request Plain Text"
+	},
+	"cvq993": {
+		"zh-cn": "响应头",
+		"en": "Response Headers"
+	},
+	"b3ecps4": {
+		"zh-cn": "响应明文",
+		"en": "Response Plain Text"
+	},
+	"v5w0016": {
+		"zh-cn": "事件日志统计",
+		"en": "Event Log Statistics"
+	},
+	"a8p1254": {
+		"zh-cn": "事件日志",
+		"en": "Event Log"
+	},
+	"ioynpz4": {
+		"zh-cn": "运行ID",
+		"en": "Run ID"
+	},
+	"a877za4": {
+		"zh-cn": "事件ID",
+		"en": "Event ID"
+	},
+	"xnzhx46": {
+		"zh-cn": "事件创建时间",
+		"en": "Event Creation Time"
+	},
+	"nw7l7e5": {
+		"zh-cn": "执行前时间",
+		"en": "Pre-execution Time"
+	},
+	"nvyc9l5": {
+		"zh-cn": "执行后时间",
+		"en": "Post-execution Time"
+	},
+	"dw9vx56": {
+		"zh-cn": "耗时(毫秒)",
+		"en": "Duration (ms)"
+	},
+	"hqx1yf4": {
+		"zh-cn": "触发方法",
+		"en": "Trigger Method"
+	},
+	"i8jqup4": {
+		"zh-cn": "订阅特性",
+		"en": "Subscription Feature"
+	},
+	"cnh8ck5": {
+		"zh-cn": "只消费一次",
+		"en": "Consume Once"
+	},
+	"a8r7km4": {
+		"zh-cn": "事件状态",
+		"en": "Event Status"
+	},
+	"biyzkw4": {
+		"zh-cn": "基本信息",
+		"en": "Basic Information"
+	},
+	"9xks8r7": {
+		"zh-cn": "是否只消费一次",
+		"en": "Consume Once Only"
+	},
+	"a8lz3t4": {
+		"zh-cn": "事件参数",
+		"en": "Event Parameters"
+	},
+	"iz6jil4": {
+		"zh-cn": "重试记录",
+		"en": "Retry Record"
+	},
+	"qgx6445": {
+		"zh-cn": "共享上下文",
+		"en": "Shared Context"
+	},
+	"lja3o3": {
+		"zh-cn": "进度环",
+		"en": "Progress Ring"
+	},
+	"ph29839": {
+		"zh-cn": "进度环原子组件演示",
+		"en": "Progress Ring Atomic Component Demo"
+	},
+	"d1tfy94": {
+		"zh-cn": "操作日志",
+		"en": "Operation Log"
+	},
+	"dr3kux4": {
+		"zh-cn": "模块名称",
+		"en": "Module Name"
+	},
+	"a878064": {
+		"zh-cn": "事件Id",
+		"en": "Event ID"
+	},
+	"ghds9z4": {
+		"zh-cn": "线程Id",
+		"en": "Thread ID"
+	},
+	"4853dd6": {
+		"zh-cn": "请求跟踪Id",
+		"en": "Request Trace ID"
+	},
+	"feqn214": {
+		"zh-cn": "真实姓名",
+		"en": "Real Name"
+	},
+	"d98fll4": {
+		"zh-cn": "日志消息",
+		"en": "Log Message"
+	},
+	"ii6w2m4": {
+		"zh-cn": "返回内容",
+		"en": "Response Content"
+	},
+	"tnezx5a": {
+		"zh-cn": "OpenAPI 使用",
+		"en": "OpenAPI Usage"
+	},
+	"lqsqo4v": {
+		"zh-cn": " 在需要使用 Signature 身份验证的 Api 中贴上 ",
+		"en": " Apply to APIs that require Signature authentication "
+	},
+	"kmxauat": {
+		"zh-cn": " 如果 Api 需要保留 Jwt 方式的身份验证，可贴上 ",
+		"en": " If the API needs to retain JWT authentication, apply "
+	},
+	"4po0cmk": {
+		"zh-cn": " 通过对请求的签名，可以达到以下目的： ",
+		"en": " By signing the request, the following goals can be achieved: "
+	},
+	"eldt9ue": {
+		"zh-cn": "免登录识别访问接口用户的身份",
+		"en": "Identify the user accessing the API without login"
+	},
+	"koy5h59": {
+		"zh-cn": "防止潜在的重放攻击",
+		"en": "Prevent potential replay attacks"
+	},
+	"g4n9l5c": {
+		"zh-cn": "OpenAPI 签名流程",
+		"en": "OpenAPI Signature Process"
+	},
+	"2fqmfe15": {
+		"zh-cn": " 客户端在请求时，需要按照如下步骤生成签名 Signature，并添加公共参数： ",
+		"en": " When making a request, the client needs to generate the signature according to the following steps and add public parameters: "
+	},
+	"mtmgma6": {
+		"zh-cn": "公共请求参数",
+		"en": "Public Request Parameters"
+	},
+	"dbik7kn": {
+		"zh-cn": "在原始请求的基础上添加 Header 请求参数",
+		"en": "Add Header request parameters to the original request"
+	},
+	"lc6z8r5": {
+		"zh-cn": "：身份标识",
+		"en": ": Identity Identifier"
+	},
+	"aa94ir9": {
+		"zh-cn": "：时间戳，精确到秒",
+		"en": ": Timestamp, accurate to second"
+	},
+	"umsk8ai": {
+		"zh-cn": "：唯一随机数，建议为一个6位的随机数",
+		"en": ": Unique nonce, recommended as a 6-digit random number"
+	},
+	"mcinqpg": {
+		"zh-cn": "：签名数据（见“计算签名”部分）",
+		"en": ": Signature data (see 'Calculate Signature' section)"
+	},
+	"i4p7mt4": {
+		"zh-cn": "计算签名",
+		"en": "Calculate Signature"
+	},
+	"br3rqq14": {
+		"zh-cn": " 按照如下顺序对请求中的参数进行排序，各个参数通过&进行拼接（中间不含空格）： ",
+		"en": " Sort the request parameters in the following order, concatenated with '&' (no spaces): "
+	},
+	"v2piklb": {
+		"zh-cn": " 需要大写，如：GET",
+		"en": " Must be uppercase, e.g., GET"
+	},
+	"3457uc14": {
+		"zh-cn": " 去除协议、域名、参数，以 / 开头，如：/api/demo/helloWord",
+		"en": " Remove protocol, domain, parameters, start with /, e.g., /api/demo/helloWord"
+	},
+	"pdr3wd16": {
+		"zh-cn": "使用 HMAC-SHA256 协议创建基于哈希的消息身份验证代码 (HMAC)，以 ",
+		"en": "Use the HMAC-SHA256 protocol to create a Hash-based Message Authentication Code (HMAC), using "
+	},
+	"twsa1h12": {
+		"zh-cn": " 作为密钥，对上面拼接的参数进行计算签名，所得签名进行 Base-64 编码",
+		"en": " as the key, calculate the signature for the concatenated parameters above, and Base-64 encode the resulting signature"
+	},
+	"4aiyxmj": {
+		"zh-cn": " HMAC-SHA256 在线计算： ",
+		"en": " HMAC-SHA256 Online Calculator: "
+	},
+	"cdov484": {
+		"zh-cn": "异常日志",
+		"en": "Exception Log"
+	},
+	"uy5wps6": {
+		"zh-cn": "打印机不存在",
+		"en": "Printer does not exist"
+	},
+	"uu0etz5": {
+		"zh-cn": "打印失败：",
+		"en": "Print failed: "
+	},
+	"19q3s15": {
+		"zh-cn": "PDF文件",
+		"en": "PDF File"
+	},
+	"ff6ycu4": {
+		"zh-cn": "直接打印",
+		"en": "Direct Print"
+	},
+	"eucqdw5": {
+		"zh-cn": "导出PDF",
+		"en": "Export PDF"
+	},
+	"d7exy4": {
+		"zh-cn": " 关闭 ",
+		"en": " Close "
+	},
+	"co6uwd4": {
+		"zh-cn": "微软雅黑",
+		"en": "Microsoft YaHei"
+	},
+	"rg6a2": {
+		"zh-cn": "黑体",
+		"en": "SimHei"
+	},
+	"g0882": {
+		"zh-cn": "宋体",
+		"en": "SimSun"
+	},
+	"au819k4": {
+		"zh-cn": "华为楷体",
+		"en": "Huawei KaiTi"
+	},
+	"spjq0hb": {
+		"zh-cn": "是否确认清空模板信息?",
+		"en": "Confirm to clear template info?"
+	},
+	"cr0rf3": {
+		"zh-cn": "出错：",
+		"en": "Error: "
+	},
+	"jurbskm": {
+		"zh-cn": "测试数据为空，请先输入有效的 JSON 数据",
+		"en": "Test data is empty, please enter valid JSON data first"
+	},
+	"6agjym5": {
+		"zh-cn": "格式化成功",
+		"en": "Formatting successful"
+	},
+	"q120rdb": {
+		"zh-cn": "JSON 格式错误: ",
+		"en": "JSON format error: "
+	},
+	"kmbcxg4": {
+		"zh-cn": "默认纸张",
+		"en": "Default Paper"
+	},
+	"w3xhtga": {
+		"zh-cn": "设置纸张宽高(mm)",
+		"en": "Set Paper Width/Height (mm)"
+	},
+	"mmnro45": {
+		"zh-cn": "自定义宽高",
+		"en": "Custom Size"
+	},
+	"zbkfaa5": {
+		"zh-cn": "宽（mm）",
+		"en": "Width (mm)"
+	},
+	"1o8bev5": {
+		"zh-cn": "高（mm）",
+		"en": "Height (mm)"
+	},
+	"e7n4t3": {
+		"zh-cn": "左对齐",
+		"en": "Left Align"
+	},
+	"g4g82": {
+		"zh-cn": "居中",
+		"en": "Center"
+	},
+	"cr6i23": {
+		"zh-cn": "右对齐",
+		"en": "Right Align"
+	},
+	"msfvx3": {
+		"zh-cn": "顶对齐",
+		"en": "Top Align"
+	},
+	"bj7l4q4": {
+		"zh-cn": "垂直居中",
+		"en": "Vertical Center"
+	},
+	"eb8wc3": {
+		"zh-cn": "底对齐",
+		"en": "Bottom Align"
+	},
+	"dqrlvo4": {
+		"zh-cn": "横向分散",
+		"en": "Horizontal Distribute"
+	},
+	"gc1lw94": {
+		"zh-cn": "纵向分散",
+		"en": "Vertical Distribute"
+	},
+	"i3nl2": {
+		"zh-cn": "旋转",
+		"en": "Rotate"
+	},
+	"ee0h8z4": {
+		"zh-cn": "清空模板",
+		"en": "Clear Template"
+	},
+	"e9ih7e6": {
+		"zh-cn": "模板JSON",
+		"en": "Template JSON"
+	},
+	"g8ll2": {
+		"zh-cn": "属性",
+		"en": "Attribute"
+	},
+	"ed8ep44": {
+		"zh-cn": "测试数据",
+		"en": "Test Data"
+	},
+	"i2aulc6": {
+		"zh-cn": "格式化字符串",
+		"en": "Format String"
+	},
+	"1lxo21c": {
+		"zh-cn": "对整个文档的完整测试数据",
+		"en": "Complete test data for the entire document"
+	},
+	"cr6vuj4": {
+		"zh-cn": "打印模板",
+		"en": "Print Template"
+	},
+	"b8q6sg6": {
+		"zh-cn": " 生成签名 ",
+		"en": " Generate Signature "
+	},
+	"6gpiuf6": {
+		"zh-cn": "接口请求地址",
+		"en": "API Request URL"
+	},
+	"fnol13": {
+		"zh-cn": "时间戳",
+		"en": "Timestamp"
+	},
+	"4xvxse8": {
+		"zh-cn": "输入或获取时间戳",
+		"en": "Enter or get timestamp"
+	},
+	"mv3z2": {
+		"zh-cn": "获取",
+		"en": "Get"
+	},
+	"mk0913": {
+		"zh-cn": "随机数",
+		"en": "Nonce"
+	},
+	"4qzm4e8": {
+		"zh-cn": "输入或获取随机数",
+		"en": "Enter or get nonce"
+	},
+	"lgsv2": {
+		"zh-cn": "签名",
+		"en": "Signature"
+	},
+	"f347hb9": {
+		"zh-cn": "填写信息后自动生成",
+		"en": "Auto-generate after filling info"
+	},
+	"oc8qh08": {
+		"zh-cn": "授权角色菜单 【",
+		"en": "Authorize Role Menu ["
+	},
+	"9p2pi8j": {
+		"zh-cn": "非超管角色禁止授权系统核心模块菜单资源",
+		"en": "Non-admin roles are prohibited from authorizing system core module menu resources"
+	},
+	"5wtht56": {
+		"zh-cn": "在线用户列表",
+		"en": "Online User List"
+	},
+	"fcfxq04": {
+		"zh-cn": "登录时间",
+		"en": "Login Time"
+	},
+	"6eaj5s4": {
+		"zh-cn": "】上线了",
+		"en": "] came online"
+	},
+	"6kjikw4": {
+		"zh-cn": "】离开了",
+		"en": "] left"
+	},
+	"l9122": {
+		"zh-cn": "确认",
+		"en": "Confirm"
+	},
+	"b67b5j4": {
+		"zh-cn": "发送消息",
+		"en": "Send Message"
+	},
+	"cctf0w4": {
+		"zh-cn": "强制下线",
+		"en": "Force Logout"
+	},
+	"ltu4gr6": {
+		"zh-cn": "行政区域名称",
+		"en": "Administrative Region Name"
+	},
+	"93jsgj6": {
+		"zh-cn": "作业创建类型",
+		"en": "Job Creation Type"
+	},
+	"300ll77": {
+		"zh-cn": "扫描特性触发器",
+		"en": "Scan Attribute Triggers"
+	},
+	"e7v9j74": {
+		"zh-cn": "添加作业",
+		"en": "Add Job"
+	},
+	"gmgpfd4": {
+		"zh-cn": "编辑作业",
+		"en": "Edit Job"
+	},
+	"teejok8": {
+		"zh-cn": "确定删除作业：【",
+		"en": "Confirm delete job: ["
+	},
+	"etv01k5": {
+		"zh-cn": "添加触发器",
+		"en": "Add Trigger"
+	},
+	"id7mrm5": {
+		"zh-cn": "编辑触发器",
+		"en": "Edit Trigger"
+	},
+	"3uuyub9": {
+		"zh-cn": "确定删除触发器：【",
+		"en": "Confirm delete trigger: ["
+	},
+	"r9kwww6": {
+		"zh-cn": "启动所有作业",
+		"en": "Start All Jobs"
+	},
+	"xmyrkv6": {
+		"zh-cn": "暂停所有作业",
+		"en": "Pause All Jobs"
+	},
+	"cz5osj4": {
+		"zh-cn": "执行作业",
+		"en": "Execute Job"
+	},
+	"ayqm3b4": {
+		"zh-cn": "启动作业",
+		"en": "Start Job"
+	},
+	"d9ltjs4": {
+		"zh-cn": "暂停作业",
+		"en": "Pause Job"
+	},
+	"b13hv44": {
+		"zh-cn": "取消作业",
+		"en": "Cancel Job"
+	},
+	"f014nw5": {
+		"zh-cn": "启动触发器",
+		"en": "Start Trigger"
+	},
+	"eo9rgd5": {
+		"zh-cn": "暂停触发器",
+		"en": "Pause Trigger"
+	},
+	"c3s7qb9": {
+		"zh-cn": "强制唤醒作业调度器",
+		"en": "Force Wake Job Scheduler"
+	},
+	"7vxdob": {
+		"zh-cn": "强制触发所有作业持久化",
+		"en": "Force Trigger All Jobs Persist"
+	},
+	"czg1m24": {
+		"zh-cn": "执行记录",
+		"en": "Execution Record"
+	},
+	"wispj96": {
+		"zh-cn": "当前运行次数",
+		"en": "Current Run Count"
+	},
+	"43ph116": {
+		"zh-cn": "最近运行时间",
+		"en": "Last Run Time"
+	},
+	"mgyzbu7": {
+		"zh-cn": "下一次运行时间",
+		"en": "Next Run Time"
+	},
+	"i4mzo85": {
+		"zh-cn": "触发器状态",
+		"en": "Trigger Status"
+	},
+	"czdwha4": {
+		"zh-cn": "执行结果",
+		"en": "Execution Result"
+	},
+	"biv69s4": {
+		"zh-cn": "增加作业",
+		"en": "Add Job"
+	},
+	"i39uy56": {
+		"zh-cn": " 集群控制 ",
+		"en": " Cluster Control "
+	},
+	"k9s74q6": {
+		"zh-cn": " 任务看板 ",
+		"en": " Task Dashboard "
+	},
+	"klv6l3": {
+		"zh-cn": "触发器",
+		"en": "Trigger"
+	},
+	"jku4f4": {
+		"zh-cn": " 编号 ",
+		"en": " ID "
+	},
+	"j7pg04": {
+		"zh-cn": " 类型 ",
+		"en": " Type "
+	},
+	"fv7dr4": {
+		"zh-cn": " 描述 ",
+		"en": " Description "
+	},
+	"htmqd4": {
+		"zh-cn": " 状态 ",
+		"en": " Status "
+	},
+	"itlhg4": {
+		"zh-cn": " 积压 ",
+		"en": " Backlogged "
+	},
+	"eo56v4": {
+		"zh-cn": " 就绪 ",
+		"en": " Ready "
+	},
+	"kfvuf36": {
+		"zh-cn": " 正在运行 ",
+		"en": " Running "
+	},
+	"fymg64": {
+		"zh-cn": " 暂停 ",
+		"en": " Paused "
+	},
+	"mzmjh4": {
+		"zh-cn": " 阻塞 ",
+		"en": " Blocked "
+	},
+	"tnjb089": {
+		"zh-cn": " 由失败进入就绪 ",
+		"en": " Failed to Ready "
+	},
+	"f0t734": {
+		"zh-cn": " 归档 ",
+		"en": " Archived "
+	},
+	"eqgna4": {
+		"zh-cn": " 崩溃 ",
+		"en": " Crashed "
+	},
+	"m08ad4": {
+		"zh-cn": " 超限 ",
+		"en": " Over Limit "
+	},
+	"e9b4k77": {
+		"zh-cn": " 无触发时间 ",
+		"en": " No Trigger Time "
+	},
+	"duqt255": {
+		"zh-cn": " 未启动 ",
+		"en": " Not Started "
+	},
+	"yiwk3g9": {
+		"zh-cn": " 未知作业触发器 ",
+		"en": " Unknown Job Trigger "
+	},
+	"uzvvupa": {
+		"zh-cn": " 未知作业处理程序 ",
+		"en": " Unknown Job Handler "
+	},
+	"2w8lju6": {
+		"zh-cn": " 触发次数 ",
+		"en": " Trigger Count "
+	},
+	"z6mt5r8": {
+		"zh-cn": " 最大触发次数 ",
+		"en": " Max Trigger Count "
+	},
+	"801fy6": {
+		"zh-cn": " 出错次数 ",
+		"en": " Error Count "
+	},
+	"x68oph8": {
+		"zh-cn": " 最大出错次数 ",
+		"en": " Max Error Count "
+	},
+	"z2fmq16": {
+		"zh-cn": " 重试次数 ",
+		"en": " Retry Count "
+	},
+	"84dtim8": {
+		"zh-cn": " 重试间隔ms ",
+		"en": " Retry Interval ms "
+	},
+	"bsdi6m6": {
+		"zh-cn": " 起始时间 ",
+		"en": " Start Time "
+	},
+	"k4g1": {
+		"zh-cn": "无",
+		"en": "None"
+	},
+	"rac6mu6": {
+		"zh-cn": " 结束时间 ",
+		"en": " End Time "
+	},
+	"qtzhmu6": {
+		"zh-cn": " 运行时间 ",
+		"en": " Run Time "
+	},
+	"qxe2c08": {
+		"zh-cn": " 下次运行时间 ",
+		"en": " Next Run Time "
+	},
+	"4ki5rs8": {
+		"zh-cn": " 是否立即启动 ",
+		"en": " Start Immediately "
+	},
+	"i1gx3": {
+		"zh-cn": " 是 ",
+		"en": " Yes "
+	},
+	"ez163": {
+		"zh-cn": " 否 ",
+		"en": " No "
+	},
+	"iagz9wb": {
+		"zh-cn": " 是否启动时执行一次 ",
+		"en": " Execute Once on Start "
+	},
+	"kkxojya": {
+		"zh-cn": " 是否重置触发次数 ",
+		"en": " Reset Trigger Count "
+	},
+	"dae2v4": {
+		"zh-cn": " 启动 ",
+		"en": " Start "
+	},
+	"juz394": {
+		"zh-cn": " 编辑 ",
+		"en": " Edit "
+	},
+	"ei8otj5": {
+		"zh-cn": "删除触发器",
+		"en": "Delete Trigger"
+	},
+	"f1pgq4": {
+		"zh-cn": " 并行 ",
+		"en": " Parallel "
+	},
+	"cnxt24": {
+		"zh-cn": " 串行 ",
+		"en": " Serial "
+	},
+	"d3yjb4": {
+		"zh-cn": " 内置 ",
+		"en": " Built-in "
+	},
+	"jyqcu4": {
+		"zh-cn": " 脚本 ",
+		"en": " Script "
+	},
+	"vxskod8": {
+		"zh-cn": " HTTP请求 ",
+		"en": " HTTP Request "
+	},
+	"866ksn6": {
+		"zh-cn": " 请求参数 ",
+		"en": " Request Parameters "
+	},
+	"htw9in9": {
+		"zh-cn": "Http 请求参数",
+		"en": "Http Request Parameters"
+	},
+	"ia0wpb4": {
+		"zh-cn": "超时时间",
+		"en": "Timeout"
+	},
+	"2bw8wr5": {
+		"zh-cn": "增加触发器",
+		"en": "Add Trigger"
+	},
+	"azb9tu4": {
+		"zh-cn": "删除作业",
+		"en": "Delete Job"
+	},
+	"8kzyaoa": {
+		"zh-cn": " 作业触发器运行记录",
+		"en": " Job Trigger Run Record"
+	},
+	"gk5by65": {
+		"zh-cn": "数据源类型",
+		"en": "Data Source Type"
+	},
+	"fceaa3": {
+		"zh-cn": "数据源",
+		"en": "Data Source"
+	},
+	"avf4w14": {
+		"zh-cn": "分组名称",
+		"en": "Group Name"
+	},
+	"eeszxy5": {
+		"zh-cn": "确定复制？",
+		"en": "Confirm copy?"
+	},
+	"f837ft5": {
+		"zh-cn": "发布到菜单",
+		"en": "Publish to Menu"
+	},
+	"dzz9z4": {
+		"zh-cn": " 复制 ",
+		"en": " Copy "
+	},
+	"nk2ws4": {
+		"zh-cn": " 预览 ",
+		"en": " Preview "
+	},
+	"2a2bg77": {
+		"zh-cn": " 发布到菜单 ",
+		"en": " Publish to Menu "
+	},
+	"ephlejj": {
+		"zh-cn": "非超管角色禁止授权系统核心模块字段资源",
+		"en": "Non-admin roles are prohibited from authorizing system core module field resources"
+	},
+	"axo00ya": {
+		"zh-cn": "系统更新日志不能为空",
+		"en": "System update log cannot be empty"
+	},
+	"mmpr5i5": {
+		"zh-cn": "自定义查询",
+		"en": "Custom Query"
+	},
+	"gyks5tb": {
+		"zh-cn": "自定义查询方案加载成功",
+		"en": "Custom query scheme loaded successfully"
+	},
+	"cqhyf1d": {
+		"zh-cn": "自定义查询方案文件格式错误",
+		"en": "Custom query scheme file format error"
+	},
+	"tz37r16": {
+		"zh-cn": "请先进行配置",
+		"en": "Please configure first"
+	},
+	"pbe0va8": {
+		"zh-cn": "自定义查询方案_",
+		"en": "Custom Query Scheme_"
+	},
+	"bm7dxu8": {
+		"zh-cn": " 显示列表配置 ",
+		"en": " Display List Configuration "
+	},
+	"f9er808": {
+		"zh-cn": " 连接关系配置 ",
+		"en": " Join Configuration "
+	},
+	"eg54d3": {
+		"zh-cn": "左连接",
+		"en": "Left Join"
+	},
+	"czohm3": {
+		"zh-cn": "右连接",
+		"en": "Right Join"
+	},
+	"cmv9o3": {
+		"zh-cn": "内连接",
+		"en": "Inner Join"
+	},
+	"xvih3h8": {
+		"zh-cn": " 查询条件配置 ",
+		"en": " Query Condition Configuration "
+	},
+	"ff81": {
+		"zh-cn": "且",
+		"en": "AND"
+	},
+	"jdi1": {
+		"zh-cn": "或",
+		"en": "OR"
+	},
+	"leg52": {
+		"zh-cn": "等于",
+		"en": "Equal"
+	},
+	"c0ylu3": {
+		"zh-cn": "不等于",
+		"en": "Not Equal"
+	},
+	"flfr2": {
+		"zh-cn": "大于",
+		"en": "Greater Than"
+	},
+	"g38f2": {
+		"zh-cn": "小于",
+		"en": "Less Than"
+	},
+	"bkwnvw4": {
+		"zh-cn": "大于等于",
+		"en": "Greater Than or Equal"
+	},
+	"by3q4k4": {
+		"zh-cn": "小于等于",
+		"en": "Less Than or Equal"
+	},
+	"ekzq2": {
+		"zh-cn": "包含",
+		"en": "Contains"
+	},
+	"kjgwqs8": {
+		"zh-cn": " 数据排序配置 ",
+		"en": " Data Sorting Configuration "
+	},
+	"pkdlli5": {
+		"zh-cn": "预览SQL",
+		"en": "Preview SQL"
+	},
+	"cza78i4": {
+		"zh-cn": "执行查询",
+		"en": "Execute Query"
+	},
+	"csv3wc4": {
+		"zh-cn": "打开方案",
+		"en": "Open Scheme"
+	},
+	"agi5u24": {
+		"zh-cn": "保存方案",
+		"en": "Save Scheme"
+	},
+	"dd3fwa6": {
+		"zh-cn": " 查询结果 ",
+		"en": " Query Results "
+	},
+	"frze388": {
+		"zh-cn": " 授权租户菜单 ",
+		"en": " Authorize Tenant Menu "
+	},
+	"en402": {
+		"zh-cn": "全部",
+		"en": "All"
+	},
+	"d73zsc4": {
+		"zh-cn": "新增分组",
+		"en": "Add Group"
+	},
+	"radl108": {
+		"zh-cn": "请选择分组后编辑",
+		"en": "Please select a group to edit"
+	},
+	"1w3oira": {
+		"zh-cn": "请选择有效的分组节点",
+		"en": "Please select a valid group node"
+	},
+	"gmhfcp4": {
+		"zh-cn": "编辑分组",
+		"en": "Edit Group"
+	},
+	"8ddcgr5": {
+		"zh-cn": "确认删除？",
+		"en": "Confirm deletion?"
+	},
+	"azbzr64": {
+		"zh-cn": "删除分组",
+		"en": "Delete Group"
+	},
+	"2eh64x5": {
+		"zh-cn": "请选择租户",
+		"en": "Please select tenant"
+	},
+	"dr0qbcx": {
+		"zh-cn": "接口压测会占用服务器大量的系统资源（内存、带宽），请慎重操作！！！",
+		"en": "API stress testing will consume a large amount of server system resources (memory, bandwidth), please operate with caution!!!"
+	},
+	"cx53oc4": {
+		"zh-cn": "接口分组",
+		"en": "API Group"
+	},
+	"cx5f4x4": {
+		"zh-cn": "接口名称",
+		"en": "API Name"
+	},
+	"cx59j24": {
+		"zh-cn": "接口压测",
+		"en": "API Stress Test"
+	},
+	"jywjzj5": {
+		"zh-cn": "⚡压测参数",
+		"en": "⚡ Test Parameters"
+	},
+	"jz3w4q5": {
+		"zh-cn": "⚡压测结果",
+		"en": "⚡ Test Results"
+	},
+	"a9iqga6": {
+		"zh-cn": "总用时（秒）",
+		"en": "Total Time (s)"
+	},
+	"9xbu216": {
+		"zh-cn": "成功请求次数",
+		"en": "Successful Requests"
+	},
+	"fv2e3y6": {
+		"zh-cn": "失败请求次数",
+		"en": "Failed Requests"
+	},
+	"s2ahgqa": {
+		"zh-cn": "每秒查询率（QPS）",
+		"en": "Queries Per Second (QPS)"
+	},
+	"jmql4ia": {
+		"zh-cn": "最小响应时间（毫秒）",
+		"en": "Min Response Time (ms)"
+	},
+	"cnvg4aa": {
+		"zh-cn": "最大响应时间（毫秒）",
+		"en": "Max Response Time (ms)"
+	},
+	"1nb0i5a": {
+		"zh-cn": "平均响应时间（毫秒）",
+		"en": "Average Response Time (ms)"
+	},
+	"9k1wy8c": {
+		"zh-cn": "P10 响应时间（毫秒）",
+		"en": "P10 Response Time (ms)"
+	},
+	"ymb8fgc": {
+		"zh-cn": "P25 响应时间（毫秒）",
+		"en": "P25 Response Time (ms)"
+	},
+	"wqueqcc": {
+		"zh-cn": "P50 响应时间（毫秒）",
+		"en": "P50 Response Time (ms)"
+	},
+	"s38to1c": {
+		"zh-cn": "P75 响应时间（毫秒）",
+		"en": "P75 Response Time (ms)"
+	},
+	"f3h5goc": {
+		"zh-cn": "P90 响应时间（毫秒）",
+		"en": "P90 Response Time (ms)"
+	},
+	"qon7e7c": {
+		"zh-cn": "P99 响应时间（毫秒）",
+		"en": "P99 Response Time (ms)"
+	},
+	"fky2nqd": {
+		"zh-cn": "P999 响应时间（毫秒）",
+		"en": "P999 Response Time (ms)"
+	},
+	"gr9cs5": {
+		"zh-cn": "横向/纵向",
+		"en": "Horizontal/Vertical"
+	},
+	"gysf2r4": {
+		"zh-cn": "获取失败",
+		"en": "Retrieval failed"
+	},
+	"gala6i4": {
+		"zh-cn": "系统概览",
+		"en": "System Overview"
+	},
+	"iphe414": {
+		"zh-cn": "运行正常",
+		"en": "Running Normally"
+	},
+	"dll463": {
+		"zh-cn": "处理器",
+		"en": "Processor"
+	},
+	"hq7c2": {
+		"zh-cn": "核 ",
+		"en": " Cores "
+	},
+	"m88c2": {
+		"zh-cn": "线程",
+		"en": "Threads"
+	},
+	"ed832": {
+		"zh-cn": "内存",
+		"en": "Memory"
+	},
+	"aio0xu4": {
+		"zh-cn": "使用率 ",
+		"en": "Usage "
+	},
+	"iv8u3": {
+		"zh-cn": " 架构",
+		"en": " Architecture"
+	},
+	"ipgwx84": {
+		"zh-cn": "运行框架",
+		"en": "Runtime Framework"
+	},
+	"ipgrwa4": {
+		"zh-cn": "运行时间",
+		"en": "Uptime"
+	},
+	"xv2taf6": {
+		"zh-cn": "系统稳定运行",
+		"en": "System Running Stably"
+	},
+	"x007ri6": {
+		"zh-cn": "CPU 性能",
+		"en": "CPU Performance"
+	},
+	"xbq8ie6": {
+		"zh-cn": "CPU使用率",
+		"en": "CPU Usage"
+	},
+	"vme2cm6": {
+		"zh-cn": "处理器架构：",
+		"en": "Processor Architecture: "
+	},
+	"4mvx4u5": {
+		"zh-cn": "基础频率：",
+		"en": "Base Frequency: "
+	},
+	"bjd3t95": {
+		"zh-cn": "缓存大小：",
+		"en": "Cache Size: "
+	},
+	"anx6po4": {
+		"zh-cn": "内存使用",
+		"en": "Memory Usage"
+	},
+	"chcu7g4": {
+		"zh-cn": "总内存：",
+		"en": "Total Memory: "
+	},
+	"c6t0u74": {
+		"zh-cn": "已使用：",
+		"en": "Used: "
+	},
+	"cvwo13": {
+		"zh-cn": "可用：",
+		"en": "Available: "
+	},
+	"hw6zcg6": {
+		"zh-cn": "磁盘使用情况",
+		"en": "Disk Usage"
+	},
+	"e5jaz3": {
+		"zh-cn": "已使用",
+		"en": "Used"
+	},
+	"cj3wjt4": {
+		"zh-cn": "总容量：",
+		"en": "Total Capacity: "
+	},
+	"bohno95": {
+		"zh-cn": "可用空间：",
+		"en": "Free Space: "
+	},
+	"d8uifl4": {
+		"zh-cn": "显卡信息",
+		"en": "Graphics Card Info"
+	},
+	"fg22o3": {
+		"zh-cn": "显存：",
+		"en": "VRAM: "
+	},
+	"oie3nl5": {
+		"zh-cn": "驱动版本：",
+		"en": "Driver Version: "
+	},
+	"ay2a8l4": {
+		"zh-cn": "分辨率：",
+		"en": "Resolution: "
+	},
+	"h6z73m5": {
+		"zh-cn": "网络适配器",
+		"en": "Network Adapter"
+	},
+	"cjy424": {
+		"zh-cn": " 个活跃",
+		"en": " active"
+	},
+	"fc6613": {
+		"zh-cn": "描述：",
+		"en": "Description: "
+	},
+	"yvgv6b5": {
+		"zh-cn": "物理地址：",
+		"en": "Physical Address: "
+	},
+	"llg2b3": {
+		"zh-cn": "速度：",
+		"en": "Speed: "
+	},
+	"oy7h8b7": {
+		"zh-cn": "IPv4地址：",
+		"en": "IPv4 Address: "
+	},
+	"glapal4": {
+		"zh-cn": "网络统计",
+		"en": "Network Statistics"
+	},
+	"czq22k4": {
+		"zh-cn": "接收字节",
+		"en": "Bytes Received"
+	},
+	"b64ehn4": {
+		"zh-cn": "发送字节",
+		"en": "Bytes Sent"
+	},
+	"czohdo4": {
+		"zh-cn": "接收包数",
+		"en": "Packets Received"
+	},
+	"b62tsr4": {
+		"zh-cn": "发送包数",
+		"en": "Packets Sent"
+	},
+	"aarkuq4": {
+		"zh-cn": "主板信息",
+		"en": "Motherboard Info"
+	},
+	"ayu9by4": {
+		"zh-cn": "制造商：",
+		"en": "Manufacturer: "
+	},
+	"ygokgk5": {
+		"zh-cn": "产品型号：",
+		"en": "Product Model: "
+	},
+	"h9jue3": {
+		"zh-cn": "版本：",
+		"en": "Version: "
+	},
+	"c9tawb4": {
+		"zh-cn": "序列号：",
+		"en": "Serial No.: "
+	},
+	"gagp2q4": {
+		"zh-cn": "系统信息",
+		"en": "System Information"
+	},
+	"lir6m15": {
+		"zh-cn": "操作系统：",
+		"en": "Operating System: "
+	},
+	"7xp5o25": {
+		"zh-cn": "系统版本：",
+		"en": "System Version: "
+	},
+	"7w5h8o5": {
+		"zh-cn": "系统架构：",
+		"en": "System Architecture: "
+	},
+	"bopb725": {
+		"zh-cn": "运行框架：",
+		"en": "Runtime Framework: "
+	},
+	"i5czij6": {
+		"zh-cn": "数据库类型：",
+		"en": "Database Type: "
+	},
+	"bbbpkn5": {
+		"zh-cn": "机器名称：",
+		"en": "Machine Name: "
+	},
+	"sfjzv55": {
+		"zh-cn": "当前用户：",
+		"en": "Current User: "
+	},
+	"nkqeu97": {
+		"zh-cn": "系统启动时间：",
+		"en": "System Boot Time: "
+	},
+	"6spg8d7": {
+		"zh-cn": "进程启动时间：",
+		"en": "Process Start Time: "
+	},
+	"1ukiwy9": {
+		"zh-cn": "NuGet 包信息",
+		"en": "NuGet Package Info"
+	},
+	"eerf3": {
+		"zh-cn": " 个包",
+		"en": " packages"
+	},
+	"sb377ob": {
+		"zh-cn": "确定修改个人基础信息？",
+		"en": "Confirm to modify personal basic info?"
+	},
+	"degm154": {
+		"zh-cn": "更换头像",
+		"en": "Change Avatar"
+	},
+	"m9ab2": {
+		"zh-cn": "组织",
+		"en": "Organization"
+	},
+	"m9a92": {
+		"zh-cn": "职位",
+		"en": "Position"
+	},
+	"f65vt64": {
+		"zh-cn": "电子签名",
+		"en": "Electronic Signature"
+	},
+	"l2yj3h6": {
+		"zh-cn": "上传手写签名",
+		"en": "Upload Handwritten Signature"
+	},
+	"1cljtb8": {
+		"zh-cn": "出生日期不能为空",
+		"en": "Date of birth cannot be empty"
+	},
+	"xhrbjv6": {
+		"zh-cn": "保存基本信息",
+		"en": "Save Basic Info"
+	},
+	"gio0nh4": {
+		"zh-cn": "组织机构",
+		"en": "Organization"
+	},
+	"hxp82": {
+		"zh-cn": "撤销",
+		"en": "Undo"
+	},
+	"j7xm2": {
+		"zh-cn": "清屏",
+		"en": "Clear Screen"
+	},
+	"faxmvc4": {
+		"zh-cn": "画笔粗细",
+		"en": "Brush Thickness"
+	},
+	"fb2f674": {
+		"zh-cn": "画笔颜色",
+		"en": "Brush Color"
+	},
+	"tl2kzx6": {
+		"zh-cn": "当前租户Id",
+		"en": "Current Tenant ID"
+	},
+	"sznvtw6": {
+		"zh-cn": "当前用户Id",
+		"en": "Current User ID"
+	},
+	"bz135b4": {
+		"zh-cn": "字段标题",
+		"en": "Field Title"
+	},
+	"d8pxo04": {
+		"zh-cn": "是否合计",
+		"en": "Total"
+	},
+	"d8sxjn4": {
+		"zh-cn": "是否显示",
+		"en": "Visible"
+	},
+	"avip9r4": {
+		"zh-cn": "分组标题",
+		"en": "Group Title"
+	},
+	"egsm2": {
+		"zh-cn": "列宽",
+		"en": "Column Width"
+	},
+	"rcdezj7": {
+		"zh-cn": "字段名不能为空",
+		"en": "Field name cannot be empty"
+	},
+	"azonhb4": {
+		"zh-cn": "参数标题",
+		"en": "Parameter Title"
+	},
+	"o1ecxb6": {
+		"zh-cn": "输入控件类型",
+		"en": "Input Control Type"
+	},
+	"lfhas3": {
+		"zh-cn": "输入框",
+		"en": "Input"
+	},
+	"e69upe5": {
+		"zh-cn": "日期选择器",
+		"en": "Date Picker"
+	},
+	"lksiw3": {
+		"zh-cn": "选择器",
+		"en": "Selector"
+	},
+	"s9smtt7": {
+		"zh-cn": "参数名不能为空",
+		"en": "Parameter name cannot be empty"
+	},
+	"gnlj818": {
+		"zh-cn": "参数标题不能为空",
+		"en": "Parameter title cannot be empty"
+	},
+	"og5x0fa": {
+		"zh-cn": "输入控件类型不能为空",
+		"en": "Input control type cannot be empty"
+	},
+	"p28tda9": {
+		"zh-cn": "数据源类型不能为空",
+		"en": "Data source type cannot be empty"
+	},
+	"8lgo0u7": {
+		"zh-cn": "数据源不能为空",
+		"en": "Data source cannot be empty"
+	},
+	"ma137i8": {
+		"zh-cn": "接口地址不能为空",
+		"en": "API URL cannot be empty"
+	},
+	"j6t7e9a": {
+		"zh-cn": "接口请求方式不能为空",
+		"en": "API request method cannot be empty"
+	},
+	"htqhr04": {
+		"zh-cn": "解析成功",
+		"en": "Parsing successful"
+	},
+	"enb22": {
+		"zh-cn": "分组",
+		"en": "Group"
+	},
+	"gpzip64": {
+		"zh-cn": "脚本语句",
+		"en": "Script Statement"
+	},
+	"g1si2n5": {
+		"zh-cn": "解析Sql",
+		"en": "Parse SQL"
+	},
+	"cx5rhq4": {
+		"zh-cn": "接口地址",
+		"en": "API URL"
+	},
+	"6gn0ap6": {
+		"zh-cn": "接口请求方式",
+		"en": "API Request Method"
+	},
+	"cx59ak4": {
+		"zh-cn": "接口参数",
+		"en": "API Parameters"
+	},
+	"hfbn2": {
+		"zh-cn": "插入",
+		"en": "Insert"
+	},
+	"yds6f4c": {
+		"zh-cn": "连接已断开  >>>>>",
+		"en": "Connection disconnected >>>>>"
+	},
+	"iirlvcc": {
+		"zh-cn": "连接已恢复  >>>>>",
+		"en": "Connection restored >>>>>"
+	},
+	"2j98rh5": {
+		"zh-cn": "树联表字段",
+		"en": "Tree Join Field"
+	},
+	"h013hb6": {
+		"zh-cn": "主表联表字段",
+		"en": "Main Table Join Field"
+	},
+	"fkjhgs6": {
+		"zh-cn": "从表联表字段",
+		"en": "Slave Table Join Field"
+	},
+	"c4ffd3": {
+		"zh-cn": "二维码",
+		"en": "QR Code"
+	},
+	"me4hw3": {
+		"zh-cn": "长文本",
+		"en": "Long Text"
+	},
+	"p624py6": {
+		"zh-cn": "测试商品01",
+		"en": "Test Product 01"
+	},
+	"p624pz6": {
+		"zh-cn": "测试商品02",
+		"en": "Test Product 02"
+	},
+	"p624q06": {
+		"zh-cn": "测试商品03",
+		"en": "Test Product 03"
+	},
+	"p624q16": {
+		"zh-cn": "测试商品04",
+		"en": "Test Product 04"
+	},
+	"p624q26": {
+		"zh-cn": "测试商品05",
+		"en": "Test Product 05"
+	},
+	"p624q36": {
+		"zh-cn": "测试商品06",
+		"en": "Test Product 06"
+	},
+	"p624q46": {
+		"zh-cn": "测试商品07",
+		"en": "Test Product 07"
+	},
+	"p624q56": {
+		"zh-cn": "测试商品08",
+		"en": "Test Product 08"
+	},
+	"p624q66": {
+		"zh-cn": "测试商品09",
+		"en": "Test Product 09"
+	},
+	"p624qs6": {
+		"zh-cn": "测试商品10",
+		"en": "Test Product 10"
+	},
+	"p624qt6": {
+		"zh-cn": "测试商品11",
+		"en": "Test Product 11"
+	},
+	"p624qu6": {
+		"zh-cn": "测试商品12",
+		"en": "Test Product 12"
+	},
+	"p624qv6": {
+		"zh-cn": "测试商品13",
+		"en": "Test Product 13"
+	},
+	"p624qw6": {
+		"zh-cn": "测试商品14",
+		"en": "Test Product 14"
+	},
+	"p624qx6": {
+		"zh-cn": "测试商品15",
+		"en": "Test Product 15"
+	},
+	"p624qy6": {
+		"zh-cn": "测试商品16",
+		"en": "Test Product 16"
+	},
+	"p624qz6": {
+		"zh-cn": "测试商品17",
+		"en": "Test Product 17"
+	},
+	"p624r06": {
+		"zh-cn": "测试商品18",
+		"en": "Test Product 18"
+	},
+	"p624r16": {
+		"zh-cn": "测试商品19",
+		"en": "Test Product 19"
+	},
+	"p624rn6": {
+		"zh-cn": "测试商品20",
+		"en": "Test Product 20"
+	},
+	"p624ro6": {
+		"zh-cn": "测试商品21",
+		"en": "Test Product 21"
+	},
+	"p624rp6": {
+		"zh-cn": "测试商品22",
+		"en": "Test Product 22"
+	},
+	"p624rq6": {
+		"zh-cn": "测试商品23",
+		"en": "Test Product 23"
+	},
+	"p624rr6": {
+		"zh-cn": "测试商品24",
+		"en": "Test Product 24"
+	},
+	"p624rs6": {
+		"zh-cn": "测试商品25",
+		"en": "Test Product 25"
+	},
+	"p624rt6": {
+		"zh-cn": "测试商品26",
+		"en": "Test Product 26"
+	},
+	"p624ru6": {
+		"zh-cn": "测试商品27",
+		"en": "Test Product 27"
+	},
+	"p624rv6": {
+		"zh-cn": "测试商品28",
+		"en": "Test Product 28"
+	},
+	"p624rw6": {
+		"zh-cn": "测试商品29",
+		"en": "Test Product 29"
+	},
+	"p624si6": {
+		"zh-cn": "测试商品30",
+		"en": "Test Product 30"
+	},
+	"owsmc66": {
+		"zh-cn": "【公共组件】",
+		"en": "[Common Components]"
+	},
+	"jhxmsc4": {
+		"zh-cn": "静态表格",
+		"en": "Static Table"
+	},
+	"pi03q219r": {
+		"zh-cn": "function(t, e, d) {\n              var html =  `<head><style>\n                 .htmlprint {\n                   width: 100%;\n                   height: 100%;\n                   padding: 10px;\n                 }\n                 table {\n                   width: 100%;\n                   border-collapse: collapse;\n                 }\n                 th, td {\n                   border: 1px solid black;\n                   padding: 8px;\n                   text-align: center;\n                   font-size: 12px;\n                 }\n              }\n             </style>\n           </head>\n            <body>\n            <div class=\"htmlprint\">\n               <table>\n                 <tr>\n                  <td colspan=\"2\">Merge 2 Columns</td>\n                  <td rowspan=\"2\">Merge 2 Rows</td>\n                  <td>Row 1 Col 4</td>\n                  <td>Row 1 Col 5</td>\n                </tr>\n                <tr>\n                  <td>\\${d.col21}</td>\n                  <td>Row 2 Col 3</td>\n                  <td>Row 2 Col 4</td>\n                  <td>Row 2 Col 5</td>\n                </tr>\n                <tr>\n                  <td>\\${d.col31}</td>\n                  <td>Row 3 Col 2</td>\n                  <td>Row 3 Col 3</td>\n                  <td>Row 3 Col 4</td>\n                  <td>Row 3 Col 5</td>\n                </tr>\n             </table>\n            </div>\n            </body>`\n              // ! Critical handling here\n              if (d) {\n                  return html.replace(/\\${(\\S+)}/g, (match, key) => {\n                      return eval(key);\n                  });\n              } else {\n               return html;\n              }\n              // ! Critical handling here\n           }",
+		"en": "function(t, e, d) {\n              var html =  `<head><style>\n                 .htmlprint {\n                   width: 100%;\n                   height: 100%;\n                   padding: 10px;\n                 }\n                 table {\n                   width: 100%;\n                   border-collapse: collapse;\n                 }\n                 th, td {\n                   border: 1px solid black;\n                   padding: 8px;\n                   text-align: center;\n                   font-size: 12px;\n                 }\n              }\n             </style>\n           </head>\n            <body>\n            <div class=\"htmlprint\">\n               <table>\n                 <tr>\n                  <td colspan=\"2\">Merge 2 Columns</td>\n                  <td rowspan=\"2\">Merge 2 Rows</td>\n                  <td>Row 1 Col 4</td>\n                  <td>Row 1 Col 5</td>\n                </tr>\n                <tr>\n                  <td>\\${d.col21}</td>\n                  <td>Row 2 Col 3</td>\n                  <td>Row 2 Col 4</td>\n                  <td>Row 2 Col 5</td>\n                </tr>\n                <tr>\n                  <td>\\${d.col31}</td>\n                  <td>Row 3 Col 2</td>\n                  <td>Row 3 Col 3</td>\n                  <td>Row 3 Col 4</td>\n                  <td>Row 3 Col 5</td>\n                </tr>\n             </table>\n            </div>\n            </body>`\n              // ! Critical handling here\n              if (d) {\n                  return html.replace(/\\${(\\S+)}/g, (match, key) => {\n                      return eval(key);\n                  });\n              } else {\n               return html;\n              }\n              // ! Critical handling here\n           }"
+	},
+	"mhqc2": {
+		"zh-cn": "网页",
+		"en": "Web Page"
+	},
+	"1aa63pq4": {
+		"zh-cn": "function(t, e, d) {\n              var html =  `<head><style>\n                 .htmlprint {\n                   width: 100%;\n                   height: 100%;\n                   padding: 10px;\n                 }\n              }\n             </style>\n             <script>\n                function onIframeClick(event) {\n                event.preventDefault(); // 阻止默认行为\n                console.log(\"Iframe 被点击\");\n                }\n             </script>\n           </head>\n            <body>\n\n               <p>温馨提示：内嵌网页需自适应，记得把我删掉</p>\n            <div class=\"htmlprint\">\n         \n             <iframe\n                src=\"https://lisaisai.blog.csdn.net/?type=blog\"\n                frameborder=\"0\"\n                width=\"100%\"\n                height=\"100%\"\n                onload=\"onIframeLoad(event)\"\n               ></iframe>\n    \n            </div>\n            </body>`\n            return html;\n           }",
+		"en": "function(t, e, d) {\n              var html =  `<head><style>\n                 .htmlprint {\n                   width: 100%;\n                   height: 100%;\n                   padding: 10px;\n                 }\n              }\n             </style>\n             <script>\n                function onIframeClick(event) {\n                event.preventDefault(); // Prevent default behavior\n                console.log(\"Iframe clicked\");\n                }\n             </script>\n           </head>\n            <body>\n\n               <p>Tip: Embedded web page needs to be responsive, remember to delete me</p>\n            <div class=\"htmlprint\">\n         \n             <iframe\n                src=\"https://lisaisai.blog.csdn.net/?type=blog\"\n                frameborder=\"0\"\n                width=\"100%\"\n                height=\"100%\"\n                onload=\"onIframeLoad(event)\"\n               ></iframe>\n    \n            </div>\n            </body>`\n            return html;\n           }"
+	},
+	"flzwg3": {
+		"zh-cn": "条形码",
+		"en": "Barcode"
+	},
+	"nrv82": {
+		"zh-cn": "表格",
+		"en": "Table"
+	},
+	"i1y72": {
+		"zh-cn": "数量",
+		"en": "Quantity"
+	},
+	"o06w2": {
+		"zh-cn": "规格",
+		"en": "Specification"
+	},
+	"i8qo2": {
+		"zh-cn": "条码",
+		"en": "Barcode"
+	},
+	"elvm2": {
+		"zh-cn": "单价",
+		"en": "Unit Price"
+	},
+	"mmp5em5": {
+		"zh-cn": "自定义文本",
+		"en": "Custom Text"
+	},
+	"k3c1ib": {
+		"zh-cn": "长文本分页/不分页测试",
+		"en": "Long Text Pagination/Non-pagination Test"
+	},
+	"ir4l2": {
+		"zh-cn": "横线",
+		"en": "Horizontal Line"
+	},
+	"ll7t2": {
+		"zh-cn": "竖线",
+		"en": "Vertical Line"
+	},
+	"kx3t2": {
+		"zh-cn": "矩形",
+		"en": "Rectangle"
+	},
+	"id892": {
+		"zh-cn": "椭圆",
+		"en": "Ellipse"
+	},
+	"h3zcs56": {
+		"zh-cn": "【视图字段】",
+		"en": "[View Fields]"
+	},
+	"cp4p43": {
+		"zh-cn": "制表人",
+		"en": "Prepared By"
+	},
+	"cr6fi34": {
+		"zh-cn": "打印时间",
+		"en": "Print Time"
+	},
+	"cg4ps74": {
+		"zh-cn": "库管签字",
+		"en": "Warehouse Keeper Signature"
+	},
+	"ghdptc4": {
+		"zh-cn": "经理签字",
+		"en": "Manager Signature"
+	},
+	"6gowz94": {
+		"zh-cn": "【常规】",
+		"en": "[General]"
+	},
+	"axlmit4": {
+		"zh-cn": "单据表头",
+		"en": "Document Header"
+	},
+	"axjl614": {
+		"zh-cn": "单据类型",
+		"en": "Document Type"
+	},
+	"hyu6l04": {
+		"zh-cn": "订单编号",
+		"en": "Order Number"
+	},
+	"a7899d4": {
+		"zh-cn": "业务日期",
+		"en": "Business Date"
+	},
+	"c9kg804": {
+		"zh-cn": "平台名称",
+		"en": "Platform Name"
+	},
+	"6g4jws4": {
+		"zh-cn": "【客户】",
+		"en": "[Customer]"
+	},
+	"byvcwo4": {
+		"zh-cn": "客户名称",
+		"en": "Customer Name"
+	},
+	"k232lg4": {
+		"zh-cn": "高级客户",
+		"en": "Premium Customer"
+	},
+	"bz13h94": {
+		"zh-cn": "客户电话",
+		"en": "Customer Phone"
+	},
+	"11svju7": {
+		"zh-cn": "【表格/其他】",
+		"en": "[Table/Other]"
+	},
+	"hypwkx4": {
+		"zh-cn": "订单数据",
+		"en": "Order Data"
+	},
+	"6nni654": {
+		"zh-cn": "【辅助】",
+		"en": "[Auxiliary]"
+	},
+	"pvhg3": {
+		"zh-cn": "A设计",
+		"en": "Design A"
+	},
+	"pw853": {
+		"zh-cn": "B设计",
+		"en": "Design B"
+	},
+	"i20s2": {
+		"zh-cn": "显示",
+		"en": "Show"
+	},
+	"bxm6h3": {
+		"zh-cn": "不显示",
+		"en": "Hide"
+	},
+	"xtaert8": {
+		"zh-cn": "确定删除账号：【",
+		"en": "Confirm deletion of account: ["
+	},
+	"i8y56v4": {
+		"zh-cn": "请输入【",
+		"en": "Please enter ["
+	},
+	"rzgtuyh": {
+		"zh-cn": "】的新密码，如果不填将使用默认密码",
+		"en": "] new password. If left blank, the default password will be used."
+	},
+	"f0l3wqa": {
+		"zh-cn": "确定解除登录锁定：【",
+		"en": "Confirm unlocking login for: ["
+	},
+	"odlht96": {
+		"zh-cn": "账号已被移除",
+		"en": "Account has been removed"
+	},
+	"n4zurz6": {
+		"zh-cn": " 选择账号 ",
+		"en": "Select Account"
+	},
+	"i4ju2": {
+		"zh-cn": "机构",
+		"en": "Organization"
+	},
+	"i5lwg24": {
+		"zh-cn": "账号列表",
+		"en": "Account List"
+	},
+	"d66pr4": {
+		"zh-cn": " 全选 ",
+		"en": "Select All"
+	},
+	"gphnfh4": {
+		"zh-cn": "联系方式",
+		"en": "Contact Information"
+	},
+	"g6mu2": {
+		"zh-cn": "岗位",
+		"en": "Position"
+	},
+	"unyxd35": {
+		"zh-cn": "已选中列表",
+		"en": "Selected List"
+	},
+	"rc6n421w": {
+		"zh-cn": " 温馨提示：建议使用谷歌、火狐、Microsoft Edge版本 146.0.3856.84 及以上浏览器，360浏览器请使用极速模式 ",
+		"en": "Reminder: It is recommended to use Google Chrome, Firefox, or Microsoft Edge version 146.0.3856.84 or above. For 360 Browser, please use the 'Extreme Speed' mode."
+	},
+	"vukd8j170": {
+		"zh-cn": "// Admin.NET 项目的版权、商标、专利和其他相关权利均受相应法律法规的保护。使用本项目应遵守相关法律法规和许可证的要求。\n//\n// 本项目主要遵循 MIT 许可证和 Apache 许可证（版本 2.0）进行分发和使用。许可证位于源代码树根目录中的 LICENSE-MIT 和 LICENSE-APACHE 文件。\n//\n// 不得利用本项目从事危害国家安全、扰乱社会秩序、侵犯他人合法权益等法律法规禁止的活动！任何基于本项目二次开发而产生的一切法律纠纷和责任，我们不承担任何责任！\n\n#region using\n\nusing Furion;\nusing Furion.HttpRemote;\nusing Furion.Logging;\nusing Furion.Schedule;\nusing Microsoft.Extensions.DependencyInjection;\nusing System;\nusing System.Data;\nusing System.Linq.Dynamic.Core;\nusing System.Linq.Expressions;\nusing System.Text;\nusing System.Threading;\nusing System.Threading.Tasks;\nusing Yitter.IdGenerator;\n\n#endregion\n\nnamespace Admin.NET.Core;\n\n/// <summary>\n/// 动态作业任务\n/// </summary>\n[JobDetail(\"你的作业编号\")]\npublic class DynamicJob : IJob\n{\n    private readonly IServiceProvider _serviceProvider;\n\n    public DynamicJob(IServiceProvider serviceProvider)\n    {\n        _serviceProvider = serviceProvider;\n    }\n\n    public async Task ExecuteAsync(JobExecutingContext context, CancellationToken stoppingToken)\n    {\n        using var serviceScope = _serviceProvider.CreateScope();\n        \n        // 获取用户仓储\n        // var rep = serviceScope.ServiceProvider.GetService<SqlSugarRepository<SysUser>>();\n\n        // 请求网址\n        // var url = \"http://www.baidu.com\";\n        // var httpRemoteService = App.GetRequiredService<IHttpRemoteService>();\n        // var result = await httpRemoteService.GetAsStringAsync(url);\n        // Console.WriteLine(result);\n\n        // 日志\n        // Log.Information(\"日志消息\");\n    }\n}",
+		"en": ""
+	},
+	"d8ajef4": {
+		"zh-cn": "新建表单",
+		"en": ""
+	},
+	"fz3dgn7": {
+		"zh-cn": "请输入表单名称",
+		"en": ""
+	},
+	"doodpt4": {
+		"zh-cn": "查询失败",
+		"en": ""
+	},
+	"gmqfs84": {
+		"zh-cn": "编辑表单",
+		"en": ""
+	},
+	"q73iq66": {
+		"zh-cn": "获取详情失败",
+		"en": ""
+	},
+	"ar737y4": {
+		"zh-cn": "创建成功",
+		"en": ""
+	},
+	"d1rj434": {
+		"zh-cn": "操作失败",
+		"en": ""
+	},
+	"6vfgie": {
+		"zh-cn": "表单设计稿为空，请先设计表单",
+		"en": ""
+	},
+	"agg8dr4": {
+		"zh-cn": "保存失败",
+		"en": ""
+	},
+	"ayshk64": {
+		"zh-cn": "发布失败",
+		"en": ""
+	},
+	"bcvfph9": {
+		"zh-cn": "确认取消发布表单「",
+		"en": ""
+	},
+	"7h2np3": {
+		"zh-cn": "」吗？",
+		"en": ""
+	},
+	"hbpeey6": {
+		"zh-cn": "取消发布确认",
+		"en": ""
+	},
+	"hbla6r6": {
+		"zh-cn": "取消发布成功",
+		"en": ""
+	},
+	"hbk3fc6": {
+		"zh-cn": "取消发布失败",
+		"en": ""
+	},
+	"iwj3gb7": {
+		"zh-cn": "确认删除表单「",
+		"en": ""
+	},
+	"azilh64": {
+		"zh-cn": "删除确认",
+		"en": ""
+	},
+	"azdahk4": {
+		"zh-cn": "删除失败",
+		"en": ""
+	},
+	"flsaxi6": {
+		"zh-cn": "状态更新成功",
+		"en": ""
+	},
+	"flr4636": {
+		"zh-cn": "状态更新失败",
+		"en": ""
+	},
+	"slfacs9": {
+		"zh-cn": "表单名称 / 编码",
+		"en": ""
+	},
+	"2jbici5": {
+		"zh-cn": "请输入分类",
+		"en": ""
+	},
+	"aywkwt4": {
+		"zh-cn": "发布状态",
+		"en": ""
+	},
+	"avez634": {
+		"zh-cn": "全部状态",
+		"en": ""
+	},
+	"eb7w2": {
+		"zh-cn": "停用",
+		"en": ""
+	},
+	"hjzne84": {
+		"zh-cn": "表单名称",
+		"en": ""
+	},
+	"hk6yjc4": {
+		"zh-cn": "表单编码",
+		"en": ""
+	},
+	"ojab2": {
+		"zh-cn": "设计",
+		"en": ""
+	},
+	"b14cas4": {
+		"zh-cn": "取消发布",
+		"en": ""
+	},
+	"fuin0w6": {
+		"zh-cn": "留空自动生成",
+		"en": ""
+	},
+	"hk97ww4": {
+		"zh-cn": "表单设计",
+		"en": ""
+	},
+	"8nipu86": {
+		"zh-cn": " 表单设计 ",
+		"en": ""
+	},
+	"agotmm4": {
+		"zh-cn": "保存设计",
+		"en": ""
+	},
+	"az079b4": {
+		"zh-cn": "发布表单",
+		"en": ""
+	},
+	"51vs16": {
+		"zh-cn": " 发布表单 ",
+		"en": ""
+	},
+	"cdfvzy4": {
+		"zh-cn": "当前版本",
+		"en": ""
+	},
+	"f7w8ps5": {
+		"zh-cn": "发布后版本",
+		"en": ""
+	},
+	"aysa6r4": {
+		"zh-cn": "发布备注",
+		"en": ""
+	},
+	"qktdtpb": {
+		"zh-cn": "请输入发布备注（可选）",
+		"en": ""
+	},
+	"j6yhu3": {
+		"zh-cn": "缩略图",
+		"en": ""
+	},
+	"i3slel4": {
+		"zh-cn": "该流程「",
+		"en": ""
+	},
+	"7iwas3": {
+		"zh-cn": "」有 ",
+		"en": ""
+	},
+	"fjz0j4i": {
+		"zh-cn": " 个发布版本，无法直接删除。\n\n",
+		"en": ""
+	},
+	"xkk0s0a": {
+		"zh-cn": "请选择操作方式：\n",
+		"en": ""
+	},
+	"uaggfox": {
+		"zh-cn": "• 点击\"查看版本\"：前往版本管理，先删除所有版本后再删除流程\n",
+		"en": ""
+	},
+	"yi1ifzt": {
+		"zh-cn": "• 点击\"强制删除\"：同时删除流程及其所有版本（不可恢复）",
+		"en": ""
+	},
+	"azezla4": {
+		"zh-cn": "删除提示",
+		"en": ""
+	},
+	"ccu8ow4": {
+		"zh-cn": "强制删除",
+		"en": ""
+	},
+	"j0bons7": {
+		"zh-cn": "确认删除流程「",
+		"en": ""
+	},
+	"eu0px64": {
+		"zh-cn": "版本 v",
+		"en": ""
+	},
+	"gd1k3": {
+		"zh-cn": " 吗？",
+		"en": ""
+	},
+	"go7ocxb": {
+		"zh-cn": "请先停用该版本后再删除",
+		"en": ""
+	},
+	"khbo5o8": {
+		"zh-cn": "确认删除版本 v",
+		"en": ""
+	},
+	"8ywz8x9": {
+		"zh-cn": "流程名称 / 编码",
+		"en": ""
+	},
+	"d864s44": {
+		"zh-cn": "新建流程",
+		"en": ""
+	},
+	"eaddyl4": {
+		"zh-cn": "流程名称",
+		"en": ""
+	},
+	"eakp3p4": {
+		"zh-cn": "流程编码",
+		"en": ""
+	},
+	"eak2qi4": {
+		"zh-cn": "流程类型",
+		"en": ""
+	},
+	"17g83u6": {
+		"zh-cn": "业务模块表单",
+		"en": ""
+	},
+	"mmuz2e5": {
+		"zh-cn": "自定义表单",
+		"en": ""
+	},
+	"gdwdcm4": {
+		"zh-cn": "绑定表单",
+		"en": ""
+	},
+	"az0tpz4": {
+		"zh-cn": "发布记录",
+		"en": ""
+	},
+	"5l84p6": {
+		"zh-cn": " 发布记录 ",
+		"en": ""
+	},
+	"mfwzlh5": {
+		"zh-cn": "工作流编码",
+		"en": ""
+	},
+	"4o1sp1i": {
+		"zh-cn": "[workflow] 未找到模块: ",
+		"en": ""
+	},
+	"kk1jwb5": {
+		"zh-cn": "（解析为 ",
+		"en": ""
+	},
+	"clpu7ti": {
+		"zh-cn": "[workflow] API 模块 ",
+		"en": ""
+	},
+	"5cejy78": {
+		"zh-cn": " 未导出函数: ",
+		"en": ""
+	},
+	"j8pmwa7": {
+		"zh-cn": "请输入流程名称",
+		"en": ""
+	},
+	"ahfj4i8": {
+		"zh-cn": "获取表单信息失败",
+		"en": ""
+	},
+	"gmm15x4": {
+		"zh-cn": "编辑流程",
+		"en": ""
+	},
+	"o7z99x6": {
+		"zh-cn": "流程更新成功",
+		"en": ""
+	},
+	"lkc2d46": {
+		"zh-cn": "流程创建成功",
+		"en": ""
+	},
+	"i3yq4f7": {
+		"zh-cn": "可留空自动生成",
+		"en": ""
+	},
+	"hk6c654": {
+		"zh-cn": "表单类型",
+		"en": ""
+	},
+	"xobxgs7": {
+		"zh-cn": "请选择表单类型",
+		"en": ""
+	},
+	"2i57hi8": {
+		"zh-cn": "请选择已发布表单",
+		"en": ""
+	},
+	"o5e62": {
+		"zh-cn": "解绑",
+		"en": ""
+	},
+	"a78w2l4": {
+		"zh-cn": "业务模块",
+		"en": ""
+	},
+	"tzuoes7": {
+		"zh-cn": "请选择业务模块",
+		"en": ""
+	},
+	"kz9v14": {
+		"zh-cn": " 表单：",
+		"en": ""
+	},
+	"bsseyh5": {
+		"zh-cn": "未命名表单",
+		"en": ""
+	},
+	"fdpy295": {
+		"zh-cn": " 状态： ",
+		"en": ""
+	},
+	"jjbkwy7": {
+		"zh-cn": "流程 JSON",
+		"en": ""
+	},
+	"wr5avk": {
+		"zh-cn": "设计器保存后会在此展示 flowJson",
+		"en": ""
+	},
+	"luhiz7": {
+		"zh-cn": "表单 JSON",
+		"en": ""
+	},
+	"j9yx16l": {
+		"zh-cn": "如已绑定表单，这里会展示 formJson",
+		"en": ""
+	},
+	"eamyh94": {
+		"zh-cn": "流程设计",
+		"en": ""
+	},
+	"ob5u9m7": {
+		"zh-cn": "流程设计 - ",
+		"en": ""
+	},
+	"nx12n47": {
+		"zh-cn": "流程设计已保存",
+		"en": ""
+	},
+	"4x84jg10": {
+		"zh-cn": "修改节点属性后请先点击右侧面板的'保存属性'按钮，再点击此处'保存流程'",
+		"en": ""
+	},
+	"b1bz1p4": {
+		"zh-cn": "取消编辑",
+		"en": ""
+	},
+	"agjjgl4": {
+		"zh-cn": "保存流程",
+		"en": ""
+	},
+	"dr0vzm4": {
+		"zh-cn": "框选开启",
+		"en": ""
+	},
+	"dqyxzx4": {
+		"zh-cn": "框选关闭",
+		"en": ""
+	},
+	"d8i9o3": {
+		"zh-cn": "图数据",
+		"en": ""
+	},
+	"f6m9hk5": {
+		"zh-cn": "发布工作流",
+		"en": ""
+	},
+	"1b6yzrd": {
+		"zh-cn": "请先在设计器中保存流程设计",
+		"en": ""
+	},
+	"htrk0gb": {
+		"zh-cn": "发布成功，工作流编码：",
+		"en": ""
+	},
+	"fxcp4o6": {
+		"zh-cn": "是否立即启用",
+		"en": ""
+	},
+	"mkaqo47": {
+		"zh-cn": "请输入发布备注",
+		"en": ""
+	},
+	"fmh22": {
+		"zh-cn": "基础",
+		"en": ""
+	},
+	"gngr2": {
+		"zh-cn": "开始",
+		"en": ""
+	},
+	"n6a6p86": {
+		"zh-cn": "流程开始节点",
+		"en": ""
+	},
+	"m50s2": {
+		"zh-cn": "结束",
+		"en": ""
+	},
+	"r8rubx6": {
+		"zh-cn": "流程结束节点",
+		"en": ""
+	},
+	"bz3xin4": {
+		"zh-cn": "审批节点",
+		"en": ""
+	},
+	"3bjng0g": {
+		"zh-cn": "人工审批节点（支持多种审批模式）",
+		"en": ""
+	},
+	"cx5pnq4": {
+		"zh-cn": "控制节点",
+		"en": ""
+	},
+	"ddl0hj4": {
+		"zh-cn": "条件网关",
+		"en": ""
+	},
+	"jtbxku8": {
+		"zh-cn": "根据条件分支流转",
+		"en": ""
+	},
+	"chhlco4": {
+		"zh-cn": "并行网关",
+		"en": ""
+	},
+	"9ei5k8": {
+		"zh-cn": "同时执行多个分支",
+		"en": ""
+	},
+	"jnuv03": {
+		"zh-cn": "节点库",
+		"en": ""
+	},
+	"igkrzte": {
+		"zh-cn": "请先配置完整的第一条连线条件",
+		"en": ""
+	},
+	"f27ts0n": {
+		"zh-cn": "输入或选择成员（user:1001），可自定义",
+		"en": ""
+	},
+	"kdgxztn": {
+		"zh-cn": "输入或选择角色编码（role:manager）",
+		"en": ""
+	},
+	"hinwksj": {
+		"zh-cn": "输入或选择部门编码（dept:100）",
+		"en": ""
+	},
+	"ljz5ce7": {
+		"zh-cn": "请输入审批范围",
+		"en": ""
+	},
+	"wqyczhp": {
+		"zh-cn": "输入或选择抄送成员（user:1001），可自定义",
+		"en": ""
+	},
+	"2oqescp": {
+		"zh-cn": "输入或选择抄送角色编码（role:manager）",
+		"en": ""
+	},
+	"voguwfl": {
+		"zh-cn": "输入或选择抄送部门编码（dept:100）",
+		"en": ""
+	},
+	"ki1ceh7": {
+		"zh-cn": "请输入抄送范围",
+		"en": ""
+	},
+	"c52zsd8": {
+		"zh-cn": "获取用户列表失败",
+		"en": ""
+	},
+	"9l5v8c8": {
+		"zh-cn": "获取角色列表失败",
+		"en": ""
+	},
+	"1zeuh08": {
+		"zh-cn": "获取部门列表失败",
+		"en": ""
+	},
+	"4fo24a7": {
+		"zh-cn": "获取部门树失败",
+		"en": ""
+	},
+	"lxl403": {
+		"zh-cn": "部门 ",
+		"en": ""
+	},
+	"cg4u0e4": {
+		"zh-cn": "已选择 ",
+		"en": ""
+	},
+	"cq26i4": {
+		"zh-cn": " 个部门",
+		"en": ""
+	},
+	"ft0ve3": {
+		"zh-cn": "未选择",
+		"en": ""
+	},
+	"bst99r5": {
+		"zh-cn": "未命名节点",
+		"en": ""
+	},
+	"661mwhb": {
+		"zh-cn": "请选择节点后再编辑属性",
+		"en": ""
+	},
+	"2c5ru98": {
+		"zh-cn": "显示名称不能为空",
+		"en": ""
+	},
+	"rvp6647": {
+		"zh-cn": "请填写显示名称",
+		"en": ""
+	},
+	"b1eim8j": {
+		"zh-cn": "节点编码仅限字母、数字、下划线或中划线",
+		"en": ""
+	},
+	"5lexgj9": {
+		"zh-cn": "节点编码格式不正确",
+		"en": ""
+	},
+	"ck8vup7": {
+		"zh-cn": "请配置审批范围",
+		"en": ""
+	},
+	"hprkp8": {
+		"zh-cn": "审批范围不能为空",
+		"en": ""
+	},
+	"scyc7h7": {
+		"zh-cn": "请填写接口地址",
+		"en": ""
+	},
+	"iipjdw5": {
+		"zh-cn": "属性已保存",
+		"en": ""
+	},
+	"ro75k05": {
+		"zh-cn": "节点属性 ",
+		"en": ""
+	},
+	"ftw21w6": {
+		"zh-cn": " 保存属性 ",
+		"en": ""
+	},
+	"22111l8": {
+		"zh-cn": "请选择节点或连线",
+		"en": ""
+	},
+	"io85ic4": {
+		"zh-cn": "连线名称",
+		"en": ""
+	},
+	"j89gi29": {
+		"zh-cn": "显示在连线上的名称",
+		"en": ""
+	},
+	"pkmn3f6": {
+		"zh-cn": "获取连线条件",
+		"en": ""
+	},
+	"gxprhe4": {
+		"zh-cn": "节点编码",
+		"en": ""
+	},
+	"1ring3f": {
+		"zh-cn": "英文或数字，接口/审批取值使用",
+		"en": ""
+	},
+	"t2jw4n6": {
+		"zh-cn": "画布显示名称",
+		"en": ""
+	},
+	"gfpgod4": {
+		"zh-cn": "结束配置",
+		"en": ""
+	},
+	"gflo6z4": {
+		"zh-cn": "结束策略",
+		"en": ""
+	},
+	"gqm1624": {
+		"zh-cn": "自动结束",
+		"en": ""
+	},
+	"fy7d934": {
+		"zh-cn": "等待回写",
+		"en": ""
+	},
+	"gfp7uf4": {
+		"zh-cn": "结束通知",
+		"en": ""
+	},
+	"z208g16": {
+		"zh-cn": "选择通知方式",
+		"en": ""
+	},
+	"fu9yur4": {
+		"zh-cn": "站内消息",
+		"en": ""
+	},
+	"p1jc2": {
+		"zh-cn": "邮件",
+		"en": ""
+	},
+	"ku502": {
+		"zh-cn": "短信",
+		"en": ""
+	},
+	"gffsfh4": {
+		"zh-cn": "结束备注",
+		"en": ""
+	},
+	"40no829": {
+		"zh-cn": "结束节点可附加说明",
+		"en": ""
+	},
+	"chkwk74": {
+		"zh-cn": "并行配置",
+		"en": ""
+	},
+	"vwqfin5": {
+		"zh-cn": "并行组编号",
+		"en": ""
+	},
+	"chh42t4": {
+		"zh-cn": "并行策略",
+		"en": ""
+	},
+	"c81ymb7": {
+		"zh-cn": "全部完成后汇聚",
+		"en": ""
+	},
+	"j3u6u96": {
+		"zh-cn": "任意分支完成",
+		"en": ""
+	},
+	"byzoqu4": {
+		"zh-cn": "审批模式",
+		"en": ""
+	},
+	"aucw594": {
+		"zh-cn": "单人审批",
+		"en": ""
+	},
+	"qahq7y8": {
+		"zh-cn": "会签（全部同意）",
+		"en": ""
+	},
+	"zhc8328": {
+		"zh-cn": "或签（任意同意）",
+		"en": ""
+	},
+	"fvb0z65": {
+		"zh-cn": "审批人类型",
+		"en": ""
+	},
+	"cvje2j4": {
+		"zh-cn": "指定成员",
+		"en": ""
+	},
+	"cvqemr4": {
+		"zh-cn": "指定角色",
+		"en": ""
+	},
+	"cvrpv74": {
+		"zh-cn": "指定部门",
+		"en": ""
+	},
+	"5h1id79": {
+		"zh-cn": "提交人上级部门审批",
+		"en": ""
+	},
+	"bz3vih4": {
+		"zh-cn": "审批范围",
+		"en": ""
+	},
+	"dzie33": {
+		"zh-cn": "将根据",
+		"en": ""
+	},
+	"gsyvcs5": {
+		"zh-cn": "流程提交人",
+		"en": ""
+	},
+	"ufe3qc5": {
+		"zh-cn": "所在部门的",
+		"en": ""
+	},
+	"adlqxp4": {
+		"zh-cn": "上级部门",
+		"en": ""
+	},
+	"nz9yoip": {
+		"zh-cn": "自动获取全部成员作为审批人，无需手动配置审批范围。",
+		"en": ""
+	},
+	"d5ledi4": {
+		"zh-cn": "搜索部门",
+		"en": ""
+	},
+	"iu5d48s": {
+		"zh-cn": "user:1,2 或 role:1001，多值用逗号隔开",
+		"en": ""
+	},
+	"juojxc4": {
+		"zh-cn": "驳回规则",
+		"en": ""
+	},
+	"gfxfk44": {
+		"zh-cn": "终止流程",
+		"en": ""
+	},
+	"5qas9v8": {
+		"zh-cn": "回退到上一个节点",
+		"en": ""
+	},
+	"qoqd2t7": {
+		"zh-cn": "回退到发起节点",
+		"en": ""
+	},
+	"ceb96j4": {
+		"zh-cn": "待办提醒",
+		"en": ""
+	},
+	"ie2s53": {
+		"zh-cn": "站内信",
+		"en": ""
+	},
+	"d14by64": {
+		"zh-cn": "抄送配置",
+		"en": ""
+	},
+	"jlf2": {
+		"zh-cn": " 当",
+		"en": ""
+	},
+	"psf93d6": {
+		"zh-cn": "当前审批节点",
+		"en": ""
+	},
+	"jnnek4k": {
+		"zh-cn": "审批通过后，根据下面配置为指定人员生成 ",
+		"en": ""
+	},
+	"hb457g8": {
+		"zh-cn": "抄送(CC)任务",
+		"en": ""
+	},
+	"qvamk9n": {
+		"zh-cn": "，仅用于查看流程和表单详情，不影响流程流转。 ",
+		"en": ""
+	},
+	"mhp3sj5": {
+		"zh-cn": "抄送人类型",
+		"en": ""
+	},
+	"fc9i727": {
+		"zh-cn": "不选择则不抄送",
+		"en": ""
+	},
+	"m0qmt97": {
+		"zh-cn": "提交人上级部门",
+		"en": ""
+	},
+	"d11oge4": {
+		"zh-cn": "抄送范围",
+		"en": ""
+	},
+	"h8fruo8": {
+		"zh-cn": " 当抄送人类型为",
+		"en": ""
+	},
+	"agu7f7": {
+		"zh-cn": "时，系统会根据",
+		"en": ""
+	},
+	"scqx0ye": {
+		"zh-cn": "自动获取全部成员作为抄送人，",
+		"en": ""
+	},
+	"nei6i4a": {
+		"zh-cn": "无需手动配置抄送范围",
+		"en": ""
+	},
+	"kg7xq43g": {
+		"zh-cn": "根据抄送人类型填写范围，多个用逗号分隔：\nuser 类型：user:1001,user:1002\nrole 类型：role:manager,role:leader\ndept 类型：dept:100,dept:200\n提交人上级部门类型可留空",
+		"en": ""
+	},
+	"3qxjxb6": {
+		"zh-cn": "审批完成回调",
+		"en": ""
+	},
+	"yhir3b6": {
+		"zh-cn": "选择请求方法",
+		"en": ""
+	},
+	"a0h84k1z": {
+		"zh-cn": "请输入HTTP接口地址，如：\n/api/workflow/callback\nhttp://example.com/api/callback",
+		"en": ""
+	},
+	"6ef5g8": {
+		"zh-cn": " 支持两种格式：",
+		"en": ""
+	},
+	"fecjee4": {
+		"zh-cn": "相对路径",
+		"en": ""
+	},
+	"ttuovgz": {
+		"zh-cn": "：以 / 开头的路径，如 /api/xxx（系统会自动拼接基础URL）",
+		"en": ""
+	},
+	"ge6zw14": {
+		"zh-cn": "绝对路径",
+		"en": ""
+	},
+	"hx40f717": {
+		"zh-cn": "：完整的URL，如 http://example.com/api/xxx（直接使用） ",
+		"en": ""
+	},
+	"vno6se2h": {
+		"zh-cn": "请输入请求头，格式：Key: Value，每行一个，如：\nContent-Type: application/json\nAuthorization: Bearer token",
+		"en": ""
+	},
+	"rilc93m": {
+		"zh-cn": "格式：Key: Value，每行一个（可选）",
+		"en": ""
+	},
+	"hcsi351m": {
+		"zh-cn": "请输入请求体（JSON格式），支持变量替换，如：\n{\n    \"id\": \"{{businessId}}\"\n}",
+		"en": ""
+	},
+	"p57rym8": {
+		"zh-cn": " 支持变量替换：",
+		"en": ""
+	},
+	"w0fxfp5": {
+		"zh-cn": "业务信息：",
+		"en": ""
+	},
+	"xavw91h": {
+		"zh-cn": " - 业务流程表单ID（特殊变量）",
+		"en": ""
+	},
+	"u16n0z9": {
+		"zh-cn": " - 业务模块名称",
+		"en": ""
+	},
+	"gq5r7m5": {
+		"zh-cn": "流程信息：",
+		"en": ""
+	},
+	"jhqb9n9": {
+		"zh-cn": " - 流程实例编码",
+		"en": ""
+	},
+	"8gfrb17": {
+		"zh-cn": " - 步骤编码",
+		"en": ""
+	},
+	"8g8g5x7": {
+		"zh-cn": " - 步骤名称",
+		"en": ""
+	},
+	"xx0cgv6": {
+		"zh-cn": "操作人信息：",
+		"en": ""
+	},
+	"dkmmsz8": {
+		"zh-cn": " - 操作人ID",
+		"en": ""
+	},
+	"dl2bn68": {
+		"zh-cn": " - 操作人姓名",
+		"en": ""
+	},
+	"68hhod7": {
+		"zh-cn": " - 审批意见",
+		"en": ""
+	},
+	"jmqj8lt": {
+		"zh-cn": " - 审批结果（approve=通过，reject=驳回）",
+		"en": ""
+	},
+	"nyq1ip5": {
+		"zh-cn": "表单数据：",
+		"en": ""
+	},
+	"w3vaoi": {
+		"zh-cn": " - 完整表单数据（JSON字符串）",
+		"en": ""
+	},
+	"552uyqb": {
+		"zh-cn": " - 表单字段值（如：",
+		"en": ""
+	},
+	"feej6g11": {
+		"zh-cn": "注意：GET请求不支持Body，会自动忽略此配置,参数值需要使用双引号包裹",
+		"en": ""
+	},
+	"v56agy6": {
+		"zh-cn": "任务节点配置",
+		"en": ""
+	},
+	"bedurd2m": {
+		"zh-cn": "请输入HTTP接口地址，每行一个，如：\n/api/workflow/task/execute\n/superapi/xxx/yyy\nhttp://example.com/api/xxx",
+		"en": ""
+	},
+	"gvhnyfn": {
+		"zh-cn": " 支持配置多个接口地址，每行一个，将按顺序执行",
+		"en": ""
+	},
+	"w34ks7": {
+		"zh-cn": "支持两种格式：",
+		"en": ""
+	},
+	"h2fb621d": {
+		"zh-cn": "：以 / 开头的路径，如 /api/xxx、/superapi/xxx（系统会自动拼接基础URL）",
+		"en": ""
+	},
+	"til8gi": {
+		"zh-cn": "格式：Key: Value，每行一个",
+		"en": ""
+	},
+	"lahwyp4p": {
+		"zh-cn": "请输入请求体（JSON格式），支持变量替换，如：\n{\n  \"instanceCode\": \"{{instanceCode}}\",\n  \"formData\": {{formData}},\n  \"id\": {{formData.studentId}},\n  \"name\": \"{{formData.studentName}}\"\n}",
+		"en": ""
+	},
+	"tyt9001q": {
+		"zh-cn": " 支持变量替换：{{instanceCode}}、{{formData}}、{{formData.fieldName}} 等",
+		"en": ""
+	},
+	"2zayoio": {
+		"zh-cn": "请求体为可选配置，如果接口不需要请求体，可以留空",
+		"en": ""
+	},
+	"yrkhb6": {
+		"zh-cn": "条件网关说明",
+		"en": ""
+	},
+	"uf4oiyf": {
+		"zh-cn": " 条件网关的条件表达式应配置在",
+		"en": ""
+	},
+	"cp4vf3": {
+		"zh-cn": "出边上",
+		"en": ""
+	},
+	"bwwwsq9": {
+		"zh-cn": "，而不是节点本身。",
+		"en": ""
+	},
+	"naof5t": {
+		"zh-cn": " 请点击从该节点出发的连线，在连线属性中配置条件表达式。 ",
+		"en": ""
+	},
+	"ddobp24": {
+		"zh-cn": "条件配置",
+		"en": ""
+	},
+	"iob7di4": {
+		"zh-cn": "连线条件",
+		"en": ""
+	},
+	"bfxv185": {
+		"zh-cn": "条件表达式",
+		"en": ""
+	},
+	"od5m2": {
+		"zh-cn": "说明",
+		"en": ""
+	},
+	"jm289aa": {
+		"zh-cn": "可填写节点说明或提示",
+		"en": ""
+	},
+	"hpk92": {
+		"zh-cn": "放大",
+		"en": ""
+	},
+	"m4ue2": {
+		"zh-cn": "缩小",
+		"en": ""
+	},
+	"bmzhcq4": {
+		"zh-cn": "大小适应",
+		"en": ""
+	},
+	"bw8h6i4": {
+		"zh-cn": "定位还原",
+		"en": ""
+	},
+	"my43y19": {
+		"zh-cn": "还原(大小&定位)",
+		"en": ""
+	},
+	"wplujab": {
+		"zh-cn": "上一步(ctrl+z)",
+		"en": ""
+	},
+	"2zqxywb": {
+		"zh-cn": "下一步(ctrl+y)",
+		"en": ""
+	},
+	"aft4634": {
+		"zh-cn": "下载图片",
+		"en": ""
+	},
+	"dlochw4": {
+		"zh-cn": "查看数据",
+		"en": ""
+	},
+	"4eueec5": {
+		"zh-cn": "查看缩略图",
+		"en": ""
+	},
+	"ab8xtgd": {
+		"zh-cn": "结束节点不能作为连线的起点",
+		"en": ""
+	},
+	"i0mt2": {
+		"zh-cn": "条件",
+		"en": ""
+	},
+	"fw5adgd": {
+		"zh-cn": "开始节点不能作为连线的终点",
+		"en": ""
+	},
+	"l2fny68": {
+		"zh-cn": "会签(全部同意)",
+		"en": ""
+	},
+	"u9a5ta8": {
+		"zh-cn": "或签(任意同意)",
+		"en": ""
+	},
+	"su8hg56": {
+		"zh-cn": "上级部门审批",
+		"en": ""
+	},
+	"fte973": {
+		"zh-cn": "未配置",
+		"en": ""
+	},
+	"jgk1": {
+		"zh-cn": "抄",
+		"en": ""
+	},
+	"eaejqa4": {
+		"zh-cn": "流程审批",
+		"en": ""
+	},
+	"5hrma4a": {
+		"zh-cn": "加载业务模块字段失败",
+		"en": ""
+	},
+	"dz7k2": {
+		"zh-cn": "为空",
+		"en": ""
+	},
+	"btjd93": {
+		"zh-cn": "不为空",
+		"en": ""
+	},
+	"bu55f3": {
+		"zh-cn": "不包含",
+		"en": ""
+	},
+	"bt19pz4": {
+		"zh-cn": "多行文本",
+		"en": ""
+	},
+	"hr6v2": {
+		"zh-cn": "数字",
+		"en": ""
+	},
+	"hta42": {
+		"zh-cn": "整数",
+		"en": ""
+	},
+	"g7r52": {
+		"zh-cn": "小数",
+		"en": ""
+	},
+	"hwbe2": {
+		"zh-cn": "日期",
+		"en": ""
+	},
+	"da9tzs4": {
+		"zh-cn": "日期时间",
+		"en": ""
+	},
+	"i5z22": {
+		"zh-cn": "时间",
+		"en": ""
+	},
+	"dtem2": {
+		"zh-cn": "下拉",
+		"en": ""
+	},
+	"eyqc2": {
+		"zh-cn": "单选",
+		"en": ""
+	},
+	"gltf2": {
+		"zh-cn": "开关",
+		"en": ""
+	},
+	"o81u2": {
+		"zh-cn": "评分",
+		"en": ""
+	},
+	"w36yetz": {
+		"zh-cn": "当前流程未绑定表单，无法使用可视化条件配置。请先在流程设置中绑定表单。",
+		"en": ""
+	},
+	"9yc7kr12": {
+		"zh-cn": "例如：amount > 10000 && dept == 'Finance'",
+		"en": ""
+	},
+	"ikxzr24": {
+		"zh-cn": "选择字段",
+		"en": ""
+	},
+	"lo0n33": {
+		"zh-cn": "运算符",
+		"en": ""
+	},
+	"i8ybjn4": {
+		"zh-cn": "请输入值",
+		"en": ""
+	},
+	"isbswu4": {
+		"zh-cn": "逻辑关系",
+		"en": ""
+	},
+	"ghum2": {
+		"zh-cn": "并且",
+		"en": ""
+	},
+	"hdwv2": {
+		"zh-cn": "或者",
+		"en": ""
+	},
+	"e7zcsa4": {
+		"zh-cn": "添加条件",
+		"en": ""
+	},
+	"hsve874": {
+		"zh-cn": "表达式 ",
+		"en": ""
+	},
+	"gd4idf5": {
+		"zh-cn": "表达式预览",
+		"en": ""
+	},
+	"7bs0fru": {
+		"zh-cn": "提示：可以直接编辑表达式，或通过上方可视化配置自动生成表达式",
+		"en": ""
+	},
+	"hzssxy4": {
+		"zh-cn": "请假模块",
+		"en": ""
+	},
+	"hzvxcw4": {
+		"zh-cn": "请假类型",
+		"en": ""
+	},
+	"hzpztj4": {
+		"zh-cn": "请假天数",
+		"en": ""
+	},
+	"hu87q3": {
+		"zh-cn": "申请人",
+		"en": ""
+	},
+	"pgxs2": {
+		"zh-cn": "部门",
+		"en": ""
+	},
+	"d28v4h4": {
+		"zh-cn": "报销模块",
+		"en": ""
+	},
+	"d2bzjf4": {
+		"zh-cn": "报销类型",
+		"en": ""
+	},
+	"d2517g4": {
+		"zh-cn": "报销原因",
+		"en": ""
+	},
+	"o5vw9ve": {
+		"zh-cn": "请填写合法的 JSON 格式",
+		"en": ""
+	},
+	"a7e0ok4": {
+		"zh-cn": "业务表单",
+		"en": ""
+	},
+	"rmitmm7": {
+		"zh-cn": "在业务页面发起",
+		"en": ""
+	},
+	"b5u0j44": {
+		"zh-cn": "发起流程",
+		"en": ""
+	},
+	"dryt47w": {
+		"zh-cn": "业务表单流程请在对应业务页面中发起，本页面仅支持自定义表单流程。",
+		"en": ""
+	},
+	"5zu9ega": {
+		"zh-cn": "获取流程表单信息失败",
+		"en": ""
+	},
+	"et16ruc": {
+		"zh-cn": "该流程尚未发布，无法发起",
+		"en": ""
+	},
+	"u3x55x6": {
+		"zh-cn": "请先选择流程",
+		"en": ""
+	},
+	"tbs8qh7m": {
+		"zh-cn": "<div style=\"text-align: left; line-height: 1.8;\">\n\t\t\t\t\t<p style=\"margin: 0 0 12px 0; font-size: 14px; color: #303133;\"><strong>流程已成功发起！</strong></p>\n\t\t\t\t\t<p style=\"margin: 0 0 8px 0; font-size: 13px; color: #606266;\">流程实例编码：<span style=\"color: #409eff; font-weight: 600;\">",
+		"en": ""
+	},
+	"fltweu2y": {
+		"zh-cn": "</span></p>\n\t\t\t\t\t<p style=\"margin: 8px 0 0 0; font-size: 12px; color: #909399;\">请选择下一步操作：</p>\n\t\t\t\t</div>",
+		"en": ""
+	},
+	"b5rw7p4": {
+		"zh-cn": "发起成功",
+		"en": ""
+	},
+	"28nb998": {
+		"zh-cn": "查看我发起的流程",
+		"en": ""
+	},
+	"gj820c4": {
+		"zh-cn": "继续发起",
+		"en": ""
+	},
+	"oc9lmuk": {
+		"zh-cn": "表单已清空，您可以继续填写信息发起新流程",
+		"en": ""
+	},
+	"gs55ou5": {
+		"zh-cn": "流程已发起",
+		"en": ""
+	},
+	"12ntxg6": {
+		"zh-cn": "发起流程失败",
+		"en": ""
+	},
+	"4nl4u35": {
+		"zh-cn": "未设置编码",
+		"en": ""
+	},
+	"df4tck4": {
+		"zh-cn": "最新版本",
+		"en": ""
+	},
+	"cs5r044": {
+		"zh-cn": "所属模块",
+		"en": ""
+	},
+	"io06ns4": {
+		"zh-cn": "通用流程",
+		"en": ""
+	},
+	"fq1zn3": {
+		"zh-cn": "未绑定",
+		"en": ""
+	},
+	"xq4jk86": {
+		"zh-cn": "创建时间未知",
+		"en": ""
+	},
+	"rtkmmj6": {
+		"zh-cn": "发布时间未知",
+		"en": ""
+	},
+	"dcwljc4": {
+		"zh-cn": "暂无流程",
+		"en": ""
+	},
+	"wwt5dv7": {
+		"zh-cn": "发起流程 - ",
+		"en": ""
+	},
+	"9f3w63b": {
+		"zh-cn": "发起流程（自定义表单）",
+		"en": ""
+	},
+	"60q3806": {
+		"zh-cn": " 发起流程 ",
+		"en": ""
+	},
+	"k06c2": {
+		"zh-cn": "版本",
+		"en": ""
+	},
+	"hjyst74": {
+		"zh-cn": "表单信息",
+		"en": ""
+	},
+	"uyfk0j6": {
+		"zh-cn": "表单版本：v",
+		"en": ""
+	},
+	"isnjzno": {
+		"zh-cn": "当前流程未绑定表单，仍可手动填写 JSON 数据",
+		"en": ""
+	},
+	"ap03io": {
+		"zh-cn": "{\"reason\":\"请假\",\"days\":3}",
+		"en": ""
+	},
+	"lk4n7x7": {
+		"zh-cn": "请输入审批意见",
+		"en": ""
+	},
+	"m5mxch9": {
+		"zh-cn": "请选择转办目标用户",
+		"en": ""
+	},
+	"bz6ew54": {
+		"zh-cn": "审批通过",
+		"en": ""
+	},
+	"byym9v4": {
+		"zh-cn": "审批拒绝",
+		"en": ""
+	},
+	"ouk22": {
+		"zh-cn": "转办",
+		"en": ""
+	},
+	"32fsqc6": {
+		"zh-cn": "审批通过成功",
+		"en": ""
+	},
+	"2pn5ym6": {
+		"zh-cn": "审批拒绝成功",
+		"en": ""
+	},
+	"ifsu694": {
+		"zh-cn": "转办成功",
+		"en": ""
+	},
+	"tnm78rk": {
+		"zh-cn": "确认删除该抄送记录吗？删除后将不再显示。",
+		"en": ""
+	},
+	"kc9cc8a": {
+		"zh-cn": "获取全部节点信息失败",
+		"en": ""
+	},
+	"x7dsd8c": {
+		"zh-cn": "标题/流程名称/实例编码",
+		"en": ""
+	},
+	"efg7b3": {
+		"zh-cn": "待处理",
+		"en": ""
+	},
+	"e75dg3": {
+		"zh-cn": "已处理",
+		"en": ""
+	},
+	"e8vjx3": {
+		"zh-cn": "已拒绝",
+		"en": ""
+	},
+	"avglbk4": {
+		"zh-cn": "全部类型",
+		"en": ""
+	},
+	"gp892": {
+		"zh-cn": "待办",
+		"en": ""
+	},
+	"hjp92": {
+		"zh-cn": "抄送",
+		"en": ""
+	},
+	"bzkvr3": {
+		"zh-cn": "优先级",
+		"en": ""
+	},
+	"i8xlvt5": {
+		"zh-cn": "全部优先级",
+		"en": ""
+	},
+	"ul41": {
+		"zh-cn": "高",
+		"en": ""
+	},
+	"ffx1": {
+		"zh-cn": "中",
+		"en": ""
+	},
+	"fny1": {
+		"zh-cn": "低",
+		"en": ""
+	},
+	"ead21r4": {
+		"zh-cn": "流程分类",
+		"en": ""
+	},
+	"cdezzt4": {
+		"zh-cn": "当前步骤",
+		"en": ""
+	},
+	"eltx2": {
+		"zh-cn": "单人",
+		"en": ""
+	},
+	"hd0o2": {
+		"zh-cn": "或签",
+		"en": ""
+	},
+	"e4ro2": {
+		"zh-cn": "会签",
+		"en": ""
+	},
+	"e4o42": {
+		"zh-cn": "依次",
+		"en": ""
+	},
+	"cygfo3": {
+		"zh-cn": "发起人",
+		"en": ""
+	},
+	"b608cm4": {
+		"zh-cn": "发起部门",
+		"en": ""
+	},
+	"yhcffw1x": {
+		"zh-cn": "优先级定义：普通审批和抄送默认中；驳回重办、驳回到发起人等需要立即处理的任务为高；低为预留值，当前系统不会自动生成；转办继承原任务优先级。",
+		"en": ""
+	},
+	"e8x2n3": {
+		"zh-cn": "已抄送",
+		"en": ""
+	},
+	"eg7xg3": {
+		"zh-cn": "已转办",
+		"en": ""
+	},
+	"b5sxdw4": {
+		"zh-cn": "发起时间",
+		"en": ""
+	},
+	"ettv2": {
+		"zh-cn": "同意",
+		"en": ""
+	},
+	"hi6j2": {
+		"zh-cn": "拒绝",
+		"en": ""
+	},
+	"lf0br3": {
+		"zh-cn": "转办给",
+		"en": ""
+	},
+	"byydmy4": {
+		"zh-cn": "审批意见",
+		"en": ""
+	},
+	"hk2hez4": {
+		"zh-cn": "表单数据",
+		"en": ""
+	},
+	"ceht084": {
+		"zh-cn": "待办详情",
+		"en": ""
+	},
+	"qjwg0o6": {
+		"zh-cn": " 待办详情 ",
+		"en": ""
+	},
+	"avhr7b4": {
+		"zh-cn": "全部节点",
+		"en": ""
+	},
+	"gxruq94": {
+		"zh-cn": "节点说明",
+		"en": ""
+	},
+	"m9tqqrp": {
+		"zh-cn": "此页面展示流程设计中的所有节点，包括未执行的节点。",
+		"en": ""
+	},
+	"e7hbq3": {
+		"zh-cn": "已完成",
+		"en": ""
+	},
+	"f2hhk3": {
+		"zh-cn": "执行中",
+		"en": ""
+	},
+	"eh5oq3": {
+		"zh-cn": "待执行",
+		"en": ""
+	},
+	"gx3jde4": {
+		"zh-cn": "节点ID",
+		"en": ""
+	},
+	"gxp5474": {
+		"zh-cn": "节点类型",
+		"en": ""
+	},
+	"gxigca4": {
+		"zh-cn": "节点名称",
+		"en": ""
+	},
+	"czbssw4": {
+		"zh-cn": "执行状态",
+		"en": ""
+	},
+	"egazq3": {
+		"zh-cn": "已跳过",
+		"en": ""
+	},
+	"flgtr3": {
+		"zh-cn": "未执行",
+		"en": ""
+	},
+	"cvmpqa4": {
+		"zh-cn": "指定用户",
+		"en": ""
+	},
+	"fvc4ur5": {
+		"zh-cn": "审批人范围",
+		"en": ""
+	},
+	"gfk59p6": {
+		"zh-cn": "暂无节点数据",
+		"en": ""
+	},
+	"gxrtcm4": {
+		"zh-cn": "节点详情",
+		"en": ""
+	},
+	"s0i9au6": {
+		"zh-cn": " 节点详情 ",
+		"en": ""
+	},
+	"bj115pb": {
+		"zh-cn": "单人审批（仅一人审批）",
+		"en": ""
+	},
+	"wdgxdwc": {
+		"zh-cn": "或签（任意一人同意即可）",
+		"en": ""
+	},
+	"jjwteeb": {
+		"zh-cn": "会签（所有人都需同意）",
+		"en": ""
+	},
+	"z58o0vb": {
+		"zh-cn": "依次审批（按顺序审批）",
+		"en": ""
+	},
+	"pke2pk5": {
+		"zh-cn": "提交时间：",
+		"en": ""
+	},
+	"hjynu54": {
+		"zh-cn": "表单为空",
+		"en": ""
+	},
+	"mnn9z1g": {
+		"zh-cn": "表单结构已加载，但未包含任何字段",
+		"en": ""
+	},
+	"fswgsw6": {
+		"zh-cn": "暂无表单记录",
+		"en": ""
+	},
+	"r6jqv49": {
+		"zh-cn": "暂不支持业务模块：",
+		"en": ""
+	},
+	"n3oqi9a": {
+		"zh-cn": "获取业务模块详情失败",
+		"en": ""
+	},
+	"17gw586": {
+		"zh-cn": "业务模块详情",
+		"en": ""
+	},
+	"r1go9wg": {
+		"zh-cn": "标题 / 流程名称 / 实例编码",
+		"en": ""
+	},
+	"d11qgk4": {
+		"zh-cn": "抄送节点",
+		"en": ""
+	},
+	"d0x30b4": {
+		"zh-cn": "抄送时间",
+		"en": ""
+	},
+	"73fu1o6": {
+		"zh-cn": " 抄送详情 ",
+		"en": ""
+	},
+	"bpplnl4": {
+		"zh-cn": "处理步骤",
+		"en": ""
+	},
+	"bpongg4": {
+		"zh-cn": "处理时间",
+		"en": ""
+	},
+	"bpnr104": {
+		"zh-cn": "处理意见",
+		"en": ""
+	},
+	"bz5fvb4": {
+		"zh-cn": "审批详情",
+		"en": ""
+	},
+	"v9kaq16": {
+		"zh-cn": " 审批详情 ",
+		"en": ""
+	},
+	"j4672": {
+		"zh-cn": "步骤",
+		"en": ""
+	},
+	"awqq1d4": {
+		"zh-cn": "办理结果",
+		"en": ""
+	},
+	"cz9maf4": {
+		"zh-cn": "执行日志",
+		"en": ""
+	},
+	"6jire76": {
+		"zh-cn": " 操作人： ",
+		"en": ""
+	},
+	"jo73l4": {
+		"zh-cn": " 结果：",
+		"en": ""
+	},
+	"mje1w3": {
+		"zh-cn": "错误：",
+		"en": ""
+	},
+	"kdvtcb6": {
+		"zh-cn": "暂无执行日志",
+		"en": ""
+	},
+	"lpxkh3": {
+		"zh-cn": "运行中",
+		"en": ""
+	},
+	"edix83": {
+		"zh-cn": "已终止",
+		"en": ""
+	},
+	"e98y43": {
+		"zh-cn": "已暂停",
+		"en": ""
+	},
+	"egcb43": {
+		"zh-cn": "已退回",
+		"en": ""
+	},
+	"b18tlo4": {
+		"zh-cn": "取消流程",
+		"en": ""
+	},
+	"d9r5ac4": {
+		"zh-cn": "暂停流程",
+		"en": ""
+	},
+	"cj7rpx4": {
+		"zh-cn": "恢复流程",
+		"en": ""
+	},
+	"j10szz9": {
+		"zh-cn": "请输入备注（可选）",
+		"en": ""
+	},
+	"haojcp8": {
+		"zh-cn": "可填写原因或备注",
+		"en": ""
+	},
+	"cj7nol9": {
+		"zh-cn": "确认删除流程实例「",
+		"en": ""
+	},
+	"5tgehwc": {
+		"zh-cn": "」吗？\n\n当前状态：",
+		"en": ""
+	},
+	"gxy5rbc": {
+		"zh-cn": "\n\n⚠️ 该流程正在",
+		"en": ""
+	},
+	"lyodq4f": {
+		"zh-cn": "，删除前系统会自动取消该流程。",
+		"en": ""
+	},
+	"mf988xj": {
+		"zh-cn": "\n\n删除后将无法恢复，请谨慎操作！",
+		"en": ""
+	},
+	"fknink4": {
+		"zh-cn": "确定删除",
+		"en": ""
+	},
+	"hd91537": {
+		"zh-cn": "删除前自动取消",
+		"en": ""
+	},
+	"ty35l0b": {
+		"zh-cn": "流程名称 / 实例编码",
+		"en": ""
+	},
+	"bw9no84": {
+		"zh-cn": "实例编码",
+		"en": ""
+	},
+	"f3sz94": {
+		"zh-cn": " 恢复 ",
+		"en": ""
+	},
+	"eamqyx4": {
+		"zh-cn": "流程详情",
+		"en": ""
+	},
+	"w4csuv6": {
+		"zh-cn": " 流程详情 ",
+		"en": ""
+	},
+	"a785qd4": {
+		"zh-cn": "业务数据",
+		"en": ""
+	},
+	"e6zcy24": {
+		"zh-cn": "步骤进度",
+		"en": ""
+	},
+	"lzlxuq6": {
+		"zh-cn": "待办任务详情",
+		"en": ""
+	},
+	"fy2v9s5": {
+		"zh-cn": "审批意见：",
+		"en": ""
+	},
+	"3dke5h8": {
+		"zh-cn": "该步骤无待办任务",
+		"en": ""
+	},
+	"e6pc4i4": {
+		"zh-cn": "步骤名称",
+		"en": ""
+	},
+	"ce7fcf4": {
+		"zh-cn": "待办人数",
+		"en": ""
+	},
+	"de3q2": {
+		"zh-cn": "人 ",
+		"en": ""
+	},
+	"l0aquwp": {
+		"zh-cn": "此页面展示流程设计中的所有节点，包括待执行的节点。",
+		"en": ""
+	},
+	"fubds3": {
+		"zh-cn": "根目录",
+		"en": ""
+	},
+	"dw29s3": {
+		"zh-cn": "将在\"",
+		"en": ""
+	},
+	"wzru2yd": {
+		"zh-cn": "\"下创建新的分类（文件夹）",
+		"en": ""
+	},
+	"d81iin4": {
+		"zh-cn": "新建分类",
+		"en": ""
+	},
+	"mnzxr37": {
+		"zh-cn": "请输入分类名称",
+		"en": ""
+	},
+	"fjqf7c8": {
+		"zh-cn": "分类名称不能为空",
+		"en": ""
+	},
+	"uv080dg": {
+		"zh-cn": "分类名称长度不能超过128个字符",
+		"en": ""
+	},
+	"6u9d826": {
+		"zh-cn": "新建分类成功",
+		"en": ""
+	},
+	"6uajzh6": {
+		"zh-cn": "新建分类失败",
+		"en": ""
+	},
+	"h94f4i9": {
+		"zh-cn": "请选择要删除的文档",
+		"en": ""
+	},
+	"9kg3rb9": {
+		"zh-cn": "确定要删除选中的 ",
+		"en": ""
+	},
+	"l537826": {
+		"zh-cn": " 个文档吗？",
+		"en": ""
+	},
+	"f758k9": {
+		"zh-cn": "请选择要下载的文档",
+		"en": ""
+	},
+	"ccwgd94": {
+		"zh-cn": "开始下载",
+		"en": ""
+	},
+	"aftmxy4": {
+		"zh-cn": "下载失败",
+		"en": ""
+	},
+	"7t5tjl9": {
+		"zh-cn": "请选择要分享的文档",
+		"en": ""
+	},
+	"us89ax9": {
+		"zh-cn": "请选择要转移的文档",
+		"en": ""
+	},
+	"afutpd4": {
+		"zh-cn": "下载成功",
+		"en": ""
+	},
+	"k55m3x8": {
+		"zh-cn": "确定要删除文档\"",
+		"en": ""
+	},
+	"geiy3": {
+		"zh-cn": "\"吗？",
+		"en": ""
+	},
+	"dphy2": {
+		"zh-cn": "上传",
+		"en": ""
+	},
+	"lcw8gni": {
+		"zh-cn": "在当前分类下创建新的子分类（文件夹）",
+		"en": ""
+	},
+	"edt12": {
+		"zh-cn": "分享",
+		"en": ""
+	},
+	"p2bz2": {
+		"zh-cn": "转移",
+		"en": ""
+	},
+	"g5ptyd4": {
+		"zh-cn": "筛选标签",
+		"en": ""
+	},
+	"d5drr64": {
+		"zh-cn": "搜索文档",
+		"en": ""
+	},
+	"hpqe2": {
+		"zh-cn": "搜索",
+		"en": ""
+	},
+	"epm92": {
+		"zh-cn": "列表",
+		"en": ""
+	},
+	"et522": {
+		"zh-cn": "卡片",
+		"en": ""
+	},
+	"av9sai4": {
+		"zh-cn": "分类管理",
+		"en": ""
+	},
+	"lnyd2": {
+		"zh-cn": "管理",
+		"en": ""
+	},
+	"avcs3g4": {
+		"zh-cn": "全部文档",
+		"en": ""
+	},
+	"m2sh2": {
+		"zh-cn": "编号",
+		"en": ""
+	},
+	"fo3s2": {
+		"zh-cn": "大小",
+		"en": ""
+	},
+	"fim733": {
+		"zh-cn": "未分类",
+		"en": ""
+	},
+	"idef2": {
+		"zh-cn": "标签",
+		"en": ""
+	},
+	"ffk1j3": {
+		"zh-cn": "无标签",
+		"en": ""
+	},
+	"f1rvo3": {
+		"zh-cn": "排序码",
+		"en": ""
+	},
+	"ie0d2": {
+		"zh-cn": "权限",
+		"en": ""
+	},
+	"i0122": {
+		"zh-cn": "更多",
+		"en": ""
+	},
+	"g2gii4": {
+		"zh-cn": " 更多 ",
+		"en": ""
+	},
+	"smsrf77": {
+		"zh-cn": "加载分类树失败",
+		"en": ""
+	},
+	"gmjwui4": {
+		"zh-cn": "编辑成功",
+		"en": ""
+	},
+	"gmiq334": {
+		"zh-cn": "编辑失败",
+		"en": ""
+	},
+	"gmkmd34": {
+		"zh-cn": "编辑文档",
+		"en": ""
+	},
+	"d8pa9r4": {
+		"zh-cn": "文档名称",
+		"en": ""
+	},
+	"7m7r5d8": {
+		"zh-cn": "文档名称不能为空",
+		"en": ""
+	},
+	"kadql47": {
+		"zh-cn": "请输入文档名称",
+		"en": ""
+	},
+	"d8yzht4": {
+		"zh-cn": "文档路径",
+		"en": ""
+	},
+	"f2avlr6": {
+		"zh-cn": "暂无路径信息",
+		"en": ""
+	},
+	"cs1uqb4": {
+		"zh-cn": "所属分类",
+		"en": ""
+	},
+	"2ensyc5": {
+		"zh-cn": "请选择分类",
+		"en": ""
+	},
+	"wbg3urd": {
+		"zh-cn": "请选择标签（可选，可多选）",
+		"en": ""
+	},
+	"kceqgy7": {
+		"zh-cn": "请输入描述内容",
+		"en": ""
+	},
+	"7jcnfp6": {
+		"zh-cn": "请输入排序码",
+		"en": ""
+	},
+	"dqzcrnc": {
+		"zh-cn": "数字越小越靠前，默认为0",
+		"en": ""
+	},
+	"6nklnua": {
+		"zh-cn": "文件正在上传，请稍后",
+		"en": ""
+	},
+	"9s4rw0c": {
+		"zh-cn": " 大小不能超过500MB",
+		"en": ""
+	},
+	"u3yozk6": {
+		"zh-cn": "请先选择文件",
+		"en": ""
+	},
+	"si45338": {
+		"zh-cn": "上传完成，成功 ",
+		"en": ""
+	},
+	"1u0d866": {
+		"zh-cn": " 个，失败 ",
+		"en": ""
+	},
+	"g7e2": {
+		"zh-cn": " 个",
+		"en": ""
+	},
+	"wzu1fl7": {
+		"zh-cn": "上传完成，共 ",
+		"en": ""
+	},
+	"ciajd4": {
+		"zh-cn": " 个文件",
+		"en": ""
+	},
+	"a6dm224": {
+		"zh-cn": "上传失败",
+		"en": ""
+	},
+	"anz11m5": {
+		"zh-cn": " 上传失败",
+		"en": ""
+	},
+	"a6fic24": {
+		"zh-cn": "上传文档",
+		"en": ""
+	},
+	"ogrkuq6": {
+		"zh-cn": " 上传文档 ",
+		"en": ""
+	},
+	"btcrz3": {
+		"zh-cn": "上一步",
+		"en": ""
+	},
+	"btdio3": {
+		"zh-cn": "下一步",
+		"en": ""
+	},
+	"ccw3mp4": {
+		"zh-cn": "开始上传",
+		"en": ""
+	},
+	"ikzkgf4": {
+		"zh-cn": "选择文件",
+		"en": ""
+	},
+	"i5owd94": {
+		"zh-cn": "设置权限",
+		"en": ""
+	},
+	"60qynn9": {
+		"zh-cn": "请选择分类（可选）",
+		"en": ""
+	},
+	"tbis5vb": {
+		"zh-cn": "请输入文档描述（可选）",
+		"en": ""
+	},
+	"21goy418": {
+		"zh-cn": "支持多种格式：Word、Excel、PPT、PDF、图片、压缩包等，单文件最大500MB",
+		"en": ""
+	},
+	"ekj84i4": {
+		"zh-cn": "点击选择",
+		"en": ""
+	},
+	"8s41738": {
+		"zh-cn": "加载权限列表失败",
+		"en": ""
+	},
+	"i41bvr8": {
+		"zh-cn": "文档ID不能为空",
+		"en": ""
+	},
+	"ik84k46": {
+		"zh-cn": "权限设置成功",
+		"en": ""
+	},
+	"ik9bbj6": {
+		"zh-cn": "权限设置失败",
+		"en": ""
+	},
+	"dnkgil4": {
+		"zh-cn": "权限设置",
+		"en": ""
+	},
+	"c9dssj6": {
+		"zh-cn": " 权限设置 ",
+		"en": ""
+	},
+	"tk03i4a": {
+		"zh-cn": "无法获取文档预览地址",
+		"en": ""
+	},
+	"gytsnj8": {
+		"zh-cn": "加载文档预览失败",
+		"en": ""
+	},
+	"d910n44": {
+		"zh-cn": "文档预览",
+		"en": ""
+	},
+	"9cvb46": {
+		"zh-cn": " 文档预览 ",
+		"en": ""
+	},
+	"dcv6qi4": {
+		"zh-cn": "暂无文档",
+		"en": ""
+	},
+	"k37o69a": {
+		"zh-cn": "请先选择要转移的文档",
+		"en": ""
+	},
+	"z89h1h7": {
+		"zh-cn": "请选择目标分类",
+		"en": ""
+	},
+	"vqqs5a5": {
+		"zh-cn": "成功转移 ",
+		"en": ""
+	},
+	"cifk64": {
+		"zh-cn": " 个文档",
+		"en": ""
+	},
+	"ilj7mr4": {
+		"zh-cn": "转移失败",
+		"en": ""
+	},
+	"n2ief56": {
+		"zh-cn": "批量转移文档",
+		"en": ""
+	},
+	"33a5heh": {
+		"zh-cn": " 个文档，请选择要转移至的目标分类",
+		"en": ""
+	},
+	"ffnopa4": {
+		"zh-cn": "目标分类",
+		"en": ""
+	},
+	"vupj7k5": {
+		"zh-cn": "成功生成 ",
+		"en": ""
+	},
+	"np4s4q6": {
+		"zh-cn": " 个分享链接",
+		"en": ""
+	},
+	"avjmcdi": {
+		"zh-cn": "未能生成分享链接，请检查文档是否存在",
+		"en": ""
+	},
+	"zfr9738": {
+		"zh-cn": "生成分享链接失败",
+		"en": ""
+	},
+	"uoh9846": {
+		"zh-cn": "分享链接为空",
+		"en": ""
+	},
+	"10eakn9": {
+		"zh-cn": "链接已复制到剪贴板",
+		"en": ""
+	},
+	"4zvafic": {
+		"zh-cn": "确定要取消该分享链接吗？",
+		"en": ""
+	},
+	"n77mtl5": {
+		"zh-cn": "已取消分享",
+		"en": ""
+	},
+	"h163sb6": {
+		"zh-cn": "取消分享失败",
+		"en": ""
+	},
+	"aoge754": {
+		"zh-cn": "分享文档",
+		"en": ""
+	},
+	"8y05356": {
+		"zh-cn": " 分享文档 ",
+		"en": ""
+	},
+	"f6kcfq4": {
+		"zh-cn": "生成分享",
+		"en": ""
+	},
+	"3iegon6": {
+		"zh-cn": "请选择有效期",
+		"en": ""
+	},
+	"is82": {
+		"zh-cn": "1天",
+		"en": ""
+	},
+	"ixe2": {
+		"zh-cn": "7天",
+		"en": ""
+	},
+	"1kks3": {
+		"zh-cn": "30天",
+		"en": ""
+	},
+	"iu4t2": {
+		"zh-cn": "永久",
+		"en": ""
+	},
+	"aoetk04": {
+		"zh-cn": "分享密码",
+		"en": ""
+	},
+	"h0hfpzc": {
+		"zh-cn": "可选，设置后访问需要密码",
+		"en": ""
+	},
+	"aogxw24": {
+		"zh-cn": "分享权限",
+		"en": ""
+	},
+	"c1oaz3": {
+		"zh-cn": "仅查看",
+		"en": ""
+	},
+	"con413": {
+		"zh-cn": "可下载",
+		"en": ""
+	},
+	"aoofws4": {
+		"zh-cn": "分享链接",
+		"en": ""
+	},
+	"cejp83": {
+		"zh-cn": "分享码",
+		"en": ""
+	},
+	"i90khq4": {
+		"zh-cn": "访问次数",
+		"en": ""
+	},
+	"dzch7w4": {
+		"zh-cn": "永久有效",
+		"en": ""
+	},
+	"ibpi2": {
+		"zh-cn": "查看",
+		"en": ""
+	},
+	"kgsv2": {
+		"zh-cn": "用户",
+		"en": ""
+	},
+	"cziikj4": {
+		"zh-cn": "授权对象",
+		"en": ""
+	},
+	"ikya2w4": {
+		"zh-cn": "选择对象",
+		"en": ""
+	},
+	"2zn7t96": {
+		"zh-cn": " 全部权限 ",
+		"en": ""
+	},
+	"dcvqff4": {
+		"zh-cn": "暂无权限",
+		"en": ""
+	},
+	"c6rxfc4": {
+		"zh-cn": "对象类型",
+		"en": ""
+	},
+	"c6l8nf4": {
+		"zh-cn": "对象名称",
+		"en": ""
+	},
+	"2ecyvd5": {
+		"zh-cn": "请选择部门",
+		"en": ""
+	},
+	"ldfcw36": {
+		"zh-cn": "部门已被选中",
+		"en": ""
+	},
+	"ldipoe6": {
+		"zh-cn": "部门已被移除",
+		"en": ""
+	},
+	"n5uvwg6": {
+		"zh-cn": " 选择部门 ",
+		"en": ""
+	},
+	"iwbvap4": {
+		"zh-cn": "部门列表",
+		"en": ""
+	},
+	"iwc4g34": {
+		"zh-cn": "部门名称",
+		"en": ""
+	},
+	"emqwes7": {
+		"zh-cn": "请输入部门名称",
+		"en": ""
+	},
+	"g85z2": {
+		"zh-cn": "子级",
+		"en": ""
+	},
+	"wy02lf6": {
+		"zh-cn": "角色已被选中",
+		"en": ""
+	},
+	"wy3fdq6": {
+		"zh-cn": "角色已被移除",
+		"en": ""
+	},
+	"n4q7mo6": {
+		"zh-cn": " 选择角色 ",
+		"en": ""
+	},
+	"hxayvl4": {
+		"zh-cn": "角色列表",
+		"en": ""
+	},
+	"2j42eu5": {
+		"zh-cn": "请输入编号",
+		"en": ""
+	},
+	"csrbui4": {
+		"zh-cn": "扩展信息",
+		"en": ""
+	},
+	"adawuq4": {
+		"zh-cn": "上级分类",
+		"en": ""
+	},
+	"u5wp6x7": {
+		"zh-cn": "请选择上级分类",
+		"en": ""
+	},
+	"av333s4": {
+		"zh-cn": "分类名称",
+		"en": ""
+	},
+	"avae8w4": {
+		"zh-cn": "分类编码",
+		"en": ""
+	},
+	"avesln4": {
+		"zh-cn": "分类颜色",
+		"en": ""
+	},
+	"gfq3v9d": {
+		"zh-cn": "未设置颜色，将使用默认颜色",
+		"en": ""
+	},
+	"en5n385": {
+		"zh-cn": "添加审批流",
+		"en": ""
+	},
+	"i6i9ta5": {
+		"zh-cn": "编辑审批流",
+		"en": ""
+	},
+	"4k4unx5": {
+		"zh-cn": "查看审批流",
+		"en": ""
+	},
+	"2jb6fo5": {
+		"zh-cn": "请输入名称",
+		"en": ""
+	},
+	"nnql2": {
+		"zh-cn": "表单",
+		"en": ""
+	},
+	"kxvhv4": {
+		"zh-cn": " 表单 ",
+		"en": ""
+	},
+	"j94a2": {
+		"zh-cn": "流程",
+		"en": ""
+	},
+	"h5aae4": {
+		"zh-cn": " 流程 ",
+		"en": ""
+	},
+	"gcika4": {
+		"zh-cn": " 查看 ",
+		"en": ""
+	},
+	"d8oycx4": {
+		"zh-cn": "文档分类",
+		"en": ""
+	},
+	"d73zc34": {
+		"zh-cn": "新增分类",
+		"en": ""
+	},
+	"gmhewg4": {
+		"zh-cn": "编辑分类",
+		"en": ""
+	},
+	"k2e6s48": {
+		"zh-cn": "确定要删除分类\"",
+		"en": ""
+	},
+	"qxumqm8": {
+		"zh-cn": "查询文档列表失败",
+		"en": ""
+	},
+	"d0scy67": {
+		"zh-cn": "文档权限管理 ",
+		"en": ""
+	},
+	"8oltypa": {
+		"zh-cn": "请输入文档名称或编号",
+		"en": ""
+	},
+	"d8weal4": {
+		"zh-cn": "文档编号",
+		"en": ""
+	},
+	"d8sowj4": {
+		"zh-cn": "文档标签",
+		"en": ""
+	},
+	"dmuom24": {
+		"zh-cn": "标签名称",
+		"en": ""
+	},
+	"dn6e3x4": {
+		"zh-cn": "标签颜色",
+		"en": ""
+	},
+	"ain5iw4": {
+		"zh-cn": "使用次数",
+		"en": ""
+	},
+	"d77pvp4": {
+		"zh-cn": "新增标签",
+		"en": ""
+	},
+	"gml5g24": {
+		"zh-cn": "编辑标签",
+		"en": ""
+	},
+	"k5m1o28": {
+		"zh-cn": "确定要删除标签\"",
+		"en": ""
+	},
+	"icwrvu8": {
+		"zh-cn": "标签名称不能为空",
+		"en": ""
+	},
+	"a9g2pb8": {
+		"zh-cn": "加载统计数据失败",
+		"en": ""
+	},
+	"d8vz1o4": {
+		"zh-cn": "文档类型",
+		"en": ""
+	},
+	"d8sdgb4": {
+		"zh-cn": "文档数量",
+		"en": ""
+	},
+	"d8r8sx4": {
+		"zh-cn": "文档总数",
+		"en": ""
+	},
+	"ej39f3": {
+		"zh-cn": "总大小",
+		"en": ""
+	},
+	"ad219t4": {
+		"zh-cn": "今日上传",
+		"en": ""
+	},
+	"adcx4a4": {
+		"zh-cn": "今日访问",
+		"en": ""
+	},
+	"aogltw4": {
+		"zh-cn": "分享数量",
+		"en": ""
+	},
+	"d7xs13": {
+		"zh-cn": "回收站",
+		"en": ""
+	},
+	"mvwmsl5": {
+		"zh-cn": "按类型统计",
+		"en": ""
+	},
+	"s39zhc5": {
+		"zh-cn": "按分类统计",
+		"en": ""
+	},
+	"xd2s6p6": {
+		"zh-cn": "类型统计详情",
+		"en": ""
+	},
+	"3rixrq6": {
+		"zh-cn": "分类统计详情",
+		"en": ""
+	},
+	"i2ik2": {
+		"zh-cn": "更新",
+		"en": ""
+	},
+	"hl692l4": {
+		"zh-cn": "表定位器",
+		"en": ""
+	},
+	"khnrwj8": {
+		"zh-cn": "表定位器不能为空",
+		"en": ""
+	},
+	"xszold6": {
+		"zh-cn": "操作不能为空",
+		"en": ""
+	},
+	"xl3ink7": {
+		"zh-cn": "不能以数字开头",
+		"en": ""
+	},
+	"ckmie36": {
+		"zh-cn": "状态不能为空",
+		"en": ""
+	},
+	"2j2hgq5": {
+		"zh-cn": "请输入表单",
+		"en": ""
+	},
+	"2j6w315": {
+		"zh-cn": "请输入流程",
+		"en": ""
+	},
+	"2vk53u8": {
+		"zh-cn": "确定要恢复文档\"",
+		"en": ""
+	},
+	"cj5nei4": {
+		"zh-cn": "恢复成功",
+		"en": ""
+	},
+	"cj4gn34": {
+		"zh-cn": "恢复失败",
+		"en": ""
+	},
+	"dskki5a": {
+		"zh-cn": "确定要彻底删除文档\"",
+		"en": ""
+	},
+	"e0eqnpb": {
+		"zh-cn": "\"吗？此操作不可恢复！",
+		"en": ""
+	},
+	"b5e7nr4": {
+		"zh-cn": "危险操作",
+		"en": ""
+	},
+	"cfsz7i4": {
+		"zh-cn": "彻底删除",
+		"en": ""
+	},
+	"kq3s5p6": {
+		"zh-cn": "彻底删除成功",
+		"en": ""
+	},
+	"kq2lea6": {
+		"zh-cn": "彻底删除失败",
+		"en": ""
+	},
+	"5rlc399": {
+		"zh-cn": "请选择要恢复的文档",
+		"en": ""
+	},
+	"cvhzog9": {
+		"zh-cn": "确定要恢复选中的 ",
+		"en": ""
+	},
+	"h02xww6": {
+		"zh-cn": "批量恢复成功",
+		"en": ""
+	},
+	"h01r5h6": {
+		"zh-cn": "批量恢复失败",
+		"en": ""
+	},
+	"g2zpd4b": {
+		"zh-cn": "请选择要彻底删除的文档",
+		"en": ""
+	},
+	"3up0vnb": {
+		"zh-cn": "确定要彻底删除选中的 ",
+		"en": ""
+	},
+	"3sp3ype": {
+		"zh-cn": " 个文档吗？此操作不可恢复！",
+		"en": ""
+	},
+	"gd1zgd8": {
+		"zh-cn": "批量彻底删除成功",
+		"en": ""
+	},
+	"gd367s8": {
+		"zh-cn": "批量彻底删除失败",
+		"en": ""
+	},
+	"d0yajl4": {
+		"zh-cn": "批量恢复",
+		"en": ""
+	},
+	"gwq9pw6": {
+		"zh-cn": "批量彻底删除",
+		"en": ""
+	},
+	"260ck010": {
+		"zh-cn": "回收站中的文档已被删除，您可以选择恢复或彻底删除。彻底删除后将无法恢复。",
+		"en": ""
+	},
+	"azfif64": {
+		"zh-cn": "删除时间",
+		"en": ""
+	},
+	"gvsb2": {
+		"zh-cn": "恢复",
+		"en": ""
+	},
+	"mhwx0cc": {
+		"zh-cn": "确认要关闭当前属性编辑?",
+		"en": ""
+	},
+	"csvrdc4": {
+		"zh-cn": "打开框选",
+		"en": ""
+	},
+	"awayfx4": {
+		"zh-cn": "关闭框选",
+		"en": ""
+	},
+	"hsse2": {
+		"zh-cn": "数据",
+		"en": ""
+	},
+	"mmfvi18": {
+		"zh-cn": "查询分享列表失败",
+		"en": ""
+	},
+	"u6xbqqt": {
+		"zh-cn": "确定要取消该分享链接吗？取消后链接将失效，但记录仍会保留。",
+		"en": ""
+	},
+	"gtu9bcv": {
+		"zh-cn": "确定要删除该分享记录吗？删除后无法恢复，且分享链接将永久失效。",
+		"en": ""
+	},
+	"ul8ebn6": {
+		"zh-cn": "删除分享失败",
+		"en": ""
+	},
+	"w14qv17": {
+		"zh-cn": "我的分享管理 ",
+		"en": ""
+	},
+	"7lzvm56": {
+		"zh-cn": "请输入分享码",
+		"en": ""
+	},
+	"cebjp3": {
+		"zh-cn": "分享人",
+		"en": ""
+	},
+	"flrm2b5": {
+		"zh-cn": "是否有密码",
+		"en": ""
+	},
+	"fjkjo3": {
+		"zh-cn": "有密码",
+		"en": ""
+	},
+	"fdgbf3": {
+		"zh-cn": "无密码",
+		"en": ""
+	},
+	"e68dg3": {
+		"zh-cn": "已取消",
+		"en": ""
+	},
+	"o9sb2": {
+		"zh-cn": "视频",
+		"en": ""
+	},
+	"qola2": {
+		"zh-cn": "音频",
+		"en": ""
+	},
+	"ff9l2": {
+		"zh-cn": "图片",
+		"en": ""
+	},
+	"1hca0k7": {
+		"zh-cn": "分享码不能为空",
+		"en": ""
+	},
+	"g9ob2": {
+		"zh-cn": "密码",
+		"en": ""
+	},
+	"9w2bbk5": {
+		"zh-cn": "未提供密码",
+		"en": ""
+	},
+	"c30egh4": {
+		"zh-cn": "密码错误",
+		"en": ""
+	},
+	"4tvmws8": {
+		"zh-cn": "加载分享信息失败",
+		"en": ""
+	},
+	"muo7av7": {
+		"zh-cn": "请输入分享密码",
+		"en": ""
+	},
+	"kbo2cke": {
+		"zh-cn": "验证失败，请检查分享码和密码",
+		"en": ""
+	},
+	"iq4hf88": {
+		"zh-cn": "加载文档详情失败",
+		"en": ""
+	},
+	"umo77v7": {
+		"zh-cn": "文档信息不完整",
+		"en": ""
+	},
+	"97gjgw6": {
+		"zh-cn": "访问分享文档",
+		"en": ""
+	},
+	"ralh8vb": {
+		"zh-cn": "正在检查分享信息...",
+		"en": ""
+	},
+	"6uliok6": {
+		"zh-cn": "检测中...",
+		"en": ""
+	},
+	"gz17m85": {
+		"zh-cn": "验证并访问",
+		"en": ""
+	},
+	"olcf2": {
+		"zh-cn": "访问",
+		"en": ""
+	},
+	"lxd2": {
+		"zh-cn": " 次",
+		"en": ""
+	},
+	"rzzxg89": {
+		"zh-cn": "暂无法加载预览地址",
+		"en": ""
+	},
+	"m3pe2": {
+		"zh-cn": "网关",
+		"en": ""
+	},
+	"dvye2": {
+		"zh-cn": "任务",
+		"en": ""
+	},
+	"19afgd6": {
+		"zh-cn": "我的分享管理",
+		"en": ""
+	},
+	"xyhtjta": {
+		"zh-cn": "新建文件夹功能待实现",
+		"en": ""
+	},
+	"966dgv9": {
+		"zh-cn": "批量下载功能待实现",
+		"en": ""
+	},
+	"prunhsa": {
+		"zh-cn": "确定要删除该文档吗？",
+		"en": ""
+	},
+	"lz9hfg8": {
+		"zh-cn": "重命名功能待实现",
+		"en": ""
+	},
+	"g6psjk5": {
+		"zh-cn": "新建文件夹",
+		"en": ""
+	},
+	"d0w7cq4": {
+		"zh-cn": "批量删除",
+		"en": ""
+	},
+	"d0vgzs4": {
+		"zh-cn": "批量下载",
+		"en": ""
+	},
+	"d0vskb4": {
+		"zh-cn": "批量分享",
+		"en": ""
+	},
+	"qlgt508": {
+		"zh-cn": "获取业务流程失败",
+		"en": ""
+	},
+	"2ej6ov5": {
+		"zh-cn": "请选择流程",
+		"en": ""
+	},
+	"1xl9egd": {
+		"zh-cn": "缺少业务ID，无法发起流程",
+		"en": ""
+	},
+	"xr9cqcb": {
+		"zh-cn": "已提交审批，实例编码：",
+		"en": ""
+	},
+	"p3a20u5": {
+		"zh-cn": "已提交审批",
+		"en": ""
+	},
+	"cr3j1c6": {
+		"zh-cn": "提交审批失败",
+		"en": ""
+	},
+	"cx6dho4": {
+		"zh-cn": "提交审批",
+		"en": ""
+	},
+	"agqszw6": {
+		"zh-cn": " 提交审批 ",
+		"en": ""
+	},
+	"il14a24": {
+		"zh-cn": "选择流程",
+		"en": ""
+	},
+	"ogwkpkc": {
+		"zh-cn": "当前业务模块暂无可用流程",
+		"en": ""
+	},
+	"8u347xc": {
+		"zh-cn": "可填写提交审批的说明信息",
+		"en": ""
+	},
+	"27k1ha6": {
+		"zh-cn": "加载中...",
+		"en": ""
+	},
+	"konscse": {
+		"zh-cn": "流程定义ID不存在，无法提交",
+		"en": ""
+	},
+	"wgri456": {
+		"zh-cn": "表单未初始化",
+		"en": ""
+	},
+	"enyetj7e": {
+		"zh-cn": "<div style=\"text-align: left; line-height: 1.8;\">\n\t\t\t\t\t<p style=\"margin: 0 0 12px 0; font-size: 14px; color: #303133;\"><strong>流程已成功发起！</strong></p>\n\t\t\t\t\t<p style=\"margin: 0; font-size: 13px; color: #606266;\">流程实例编码：<span style=\"color: #409eff; font-weight: 600;\">",
+		"en": ""
+	},
+	"cx66zs4": {
+		"zh-cn": "提交失败",
+		"en": ""
+	},
+	"d8elbj8": {
+		"zh-cn": "该流程未绑定表单",
+		"en": ""
+	},
+	"bi2xa34": {
+		"zh-cn": "填写表单",
+		"en": ""
+	},
+	"ppetz9d": {
+		"zh-cn": "起始节点不能作为连线的终点",
+		"en": ""
+	},
+	"o341hob": {
+		"zh-cn": "只允许从右边的锚点连出",
+		"en": ""
+	},
+	"jolkfca": {
+		"zh-cn": "只允许连接左边的锚点",
+		"en": ""
+	},
+	"gvafcqd": {
+		"zh-cn": "终止节点不能作为连线的起点",
+		"en": ""
+	}
+}

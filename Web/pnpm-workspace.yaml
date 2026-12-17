@@ -1,0 +1,10 @@
+allowBuilds:
+  '@formily/vue': true
+  '@logicflow/core': true
+  '@parcel/watcher': true
+  core-js: true
+  es5-ext: true
+  json-editor-vue: true
+  vue-demi: true
+minimumReleaseAgeExclude:
+  - '@types/node@22.19.21'

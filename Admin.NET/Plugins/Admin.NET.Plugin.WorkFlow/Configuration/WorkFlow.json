@@ -1,0 +1,40 @@
+{
+  "$schema": "https://gitee.com/dotnetchina/Furion/raw/v4/schemas/v4/furion-schema.json",
+
+  "[openapi:WorkFlow]": {
+    "Group": "WorkFlow",
+    "Title": "WorkFlow",
+    "Description": "WorkFlow 是一款基于LogicFlow设计器 + WorkflowCore引擎的工作流插件。",
+    "Version": "1.0.1",
+    "Order": 90
+  },
+  "WorkFlow": {
+    "Name": "AdminWorkFlow", // 工作流名称标识
+    "BaseUrl": "http://localhost:5005", // 基础URL
+    "BusinessModuleCallbackRouteTemplate": "/api/demo/{businessModuleLower}/workflow/callback", // 业务模块回调路由模板，支持 {businessModule} / {businessModuleLower}
+    "BusinessModuleAssemblyPrefix": "Admin.NET.Application", // 业务模块所在应用程序集当前缀
+    "BusinessModuleEntityNamespaceSuffix": "", // 业务模块实体命名空间后缀
+    "AdditionalEntityNamespaces": [], // 额外可搜索的业务实体命名空间列表（完整命名空间）
+    "ConditionExpression": {
+      "DefaultWhenEmpty": true, // 默认为空时
+      "DefaultWhenFormDataEmpty": false, // 有条件表达式但表单数据为空时拒绝，避免误入分支
+      "DefaultWhenFieldNotFound": false, // 条件字段缺失时拒绝，避免脏数据误通过
+      "DefaultWhenParseFailed": false, // 条件解析失败时拒绝，避免配置错误误通过
+      "EnableDetailedLogging": true // 是否启用详细日志记录
+    },
+    "Callback": {
+      "TimeoutSeconds": 30, // 超时秒数
+      "RetryCount": 0, // 重试次数
+      "RetryIntervalSeconds": 5, // 重试间隔秒数
+      "IgnoreFailure": true, // 是否忽略失败
+      "EnableDetailedLogging": true // 是否启用详细日志记录
+    },
+    "Notification": {
+      "IgnoreFailure": true, // 通知失败时不阻塞流程
+      "TitleTemplate": "工作流待办：{flowName}-{stepName}", // 待办提醒标题模板
+      "EmailContentTemplate": "", // 邮件内容模板，留空则使用默认内容
+      "SmsTemplateId": "", // 短信模板Id，留空则跳过短信发送
+      "SmsTemplateParamTemplate": "{\"title\":\"{title}\",\"flowName\":\"{flowName}\",\"stepName\":\"{stepName}\",\"starterName\":\"{starterName}\"}" // 阿里云可用JSON对象，腾讯云可改为JSON数组
+    }
+  }
+}
